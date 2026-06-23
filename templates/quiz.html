@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="quiz-header">
+            <a href="/" class="back-btn">← Zurück</a>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressBar"></div>
+            </div>
+            <span id="questionCounter" class="question-counter">1/10</span>
+        </div>
+
+        <div class="quiz-content">
+            <div class="question-container" id="questionContainer">
+                <div class="loading-spinner">
+                    <div class="spinner"></div>
+                    <p>Frage wird geladen...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentQuestion = null;
+        let totalQuestions = 0;
+        let currentIndex = 0;
+        let answered = false;
+        
+        // Lade die erste Frage
+        async function loadFirstQuestion() {
+            try {
+                const response = await fetch('/api/start-quiz', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({})
+                });
+                
+                if (response.ok) {
+                    currentQuestion = await response.json();
+                    totalQuestions = currentQuestion.total;
+                    currentIndex = currentQuestion.current;
+                    displayQuestion();
+                } else {
+                    showError('Fehler beim Laden der Frage');
+                }
+            } catch (error) {
+                console.error('Fehler:', error);
+                showError('Fehler beim Laden der Frage');
+            }
+        }
+        
+        function displayQuestion() {
+            if (!currentQuestion) return;
+            
+            const container = document.getElementById('questionContainer');
+            
+            // Aktualisiere Progress Bar
+            const percentage = (currentIndex / totalQuestions) * 100;
+            document.getElementById('progressBar').style.width = percentage + '%';
+            document.getElementById('questionCounter').textContent = 
+                `${currentIndex}/${totalQuestions}`;
+            
+            // HTML für die Frage
+            let answersHTML = '';
+            if (currentQuestion.answers && Array.isArray(currentQuestion.answers)) {
+                answersHTML = currentQuestion.answers.map(answer => `
+                    <button 
+                        class="answer-btn" 
+                        onclick="selectAnswer('${answer.letter}')"
+                        id="answer-${answer.letter}"
+                        ${answered ? 'disabled' : ''}
+                    >
+                        <span class="answer-letter">${answer.letter.toUpperCase()})</span>
+                        <span class="answer-text">${answer.text}</span>
+                    </button>
+                `).join('');
+            }
+            
+            container.innerHTML = `
+                <div class="question">
+                    <h2>Frage ${currentIndex}</h2>
+                    <p class="question-text">${currentQuestion.question}</p>
+                </div>
+                <div class="answers">
+                    ${answersHTML}
+                </div>
+                <div id="feedbackContainer"></div>
+            `;
+            
+            answered = false;
+        }
+        
+        async function selectAnswer(letter) {
+            if (answered) return;
+            answered = true;
+            
+            try {
+                const response = await fetch('/api/answer', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        answer: letter
+                    })
+                });
+                
+                if (response.ok) {
+                    const data = await response.json();
+                    showFeedback(data, letter);
+                    
+                    // Warten bevor die nächste Frage geladen wird
+                    setTimeout(() => {
+                        if (data.quiz_finished) {
+                            goToResults(data);
+                        } else if (data.next_question) {
+                            currentQuestion = data.next_question;
+                            currentIndex = data.next_question.current;
+                            displayQuestion();
+                        }
+                    }, 2000);
+                } else {
+                    showError('Fehler beim Verarbeiten der Antwort');
+                }
+            } catch (error) {
+                console.error('Fehler:', error);
+                showError('Fehler beim Verarbeiten der Antwort');
+            }
+        }
+        
+        function showFeedback(data, selectedLetter) {
+            const feedbackContainer = document.getElementById('feedbackContainer');
+            const isCorrect = data.is_correct;
+            
+            // Markiere die ausgewählte Antwort
+            const selectedBtn = document.getElementById(`answer-${selectedLetter}`);
+            if (selectedBtn) {
+                if (isCorrect) {
+                    selectedBtn.classList.add('correct');
+                    selectedBtn.innerHTML += ' ✓';
+                } else {
+                    selectedBtn.classList.add('incorrect');
+                    selectedBtn.innerHTML += ' ✗';
+                }
+            }
+            
+            // Markiere die richtige Antwort
+            if (!isCorrect && data.correct_answer) {
+                const correctBtn = document.getElementById(`answer-${data.correct_answer}`);
+                if (correctBtn) {
+                    correctBtn.classList.add('correct-highlighted');
+                }
+            }
+            
+            // Zeige Feedback-Nachricht
+            const feedbackClass = isCorrect ? 'feedback-correct' : 'feedback-incorrect';
+            const feedbackMessage = isCorrect ? 
+                '<strong>✓ Richtig!</strong>' : 
+                `<strong>✗ Falsch!</strong><br>Richtige Antwort: ${data.correct_answer.toUpperCase()})<br>${data.correct_answer_text}`;
+            
+            feedbackContainer.innerHTML = `
+                <div class="feedback ${feedbackClass}">
+                    ${feedbackMessage}
+                </div>
+            `;
+            
+            // Deaktiviere alle Antwort-Buttons
+            document.querySelectorAll('.answer-btn').forEach(btn => {
+                btn.disabled = true;
+            });
+        }
+        
+        function goToResults(data) {
+            window.location.href = '/results';
+        }
+        
+        function showError(message) {
+            const container = document.getElementById('questionContainer');
+            container.innerHTML = `
+                <div class="error-message">
+                    <p>${message}</p>
+                    <a href="/" class="btn">Zurück zur Startseite</a>
+                </div>
+            `;
+        }
+        
+        // Starte beim Laden der Seite
+        loadFirstQuestion();
+    </script>
+</body>
+</html>

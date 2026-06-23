@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz-App - Prüfungsfragen</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📚 Quiz-App</h1>
+            <p class="subtitle">Prüfungsfragen zum Sportbootführerschein</p>
+        </div>
+
+        <div class="content">
+            <div class="welcome-card">
+                <h2>Wähle ein Lerngebiet</h2>
+                <p>Du kannst aus verschiedenen Themen lernen oder alle Fragen gemischt üben.</p>
+            </div>
+
+            <div class="categories-grid" id="categories">
+                <div class="loading">Lade Kategorien...</div>
+            </div>
+
+            <div class="info-section">
+                <div class="info-card">
+                    <h3>💡 Wie es funktioniert:</h3>
+                    <ul>
+                        <li>Wähle ein Lerngebiet oder "Alle Fragen"</li>
+                        <li>Die Fragen werden in zufälliger Reihenfolge angezeigt</li>
+                        <li>Die Antworten werden auch gemischt</li>
+                        <li>Am Ende siehst du dein Ergebnis</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3>🎯 Tipps zum Lernen:</h3>
+                    <ul>
+                        <li>Fange mit einer Kategorie an</li>
+                        <li>Wiederhole die Fragen mehrfach</li>
+                        <li>Versuche 80% oder mehr zu erreichen</li>
+                        <li>Nutze "Alle Fragen" zum finalen Test</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Lade Kategorien beim Seitenaufruf
+        async function loadCategories() {
+            try {
+                const response = await fetch('/api/stats');
+                const stats = await response.json();
+                
+                const categoriesDiv = document.getElementById('categories');
+                categoriesDiv.innerHTML = '';
+                
+                // Zeige "Alle Fragen" zuerst
+                const allCard = createCategoryCard('Alle Fragen', stats['all'].count, null);
+                categoriesDiv.appendChild(allCard);
+                
+                // Zeige einzelne Kategorien
+                for (const [key, stat] of Object.entries(stats)) {
+                    if (key !== 'all') {
+                        const card = createCategoryCard(stat.name, stat.count, key);
+                        categoriesDiv.appendChild(card);
+                    }
+                }
+            } catch (error) {
+                console.error('Fehler beim Laden der Kategorien:', error);
+                document.getElementById('categories').innerHTML = 
+                    '<p style="color: red;">Fehler beim Laden der Kategorien</p>';
+            }
+        }
+        
+        function createCategoryCard(name, count, categoryKey) {
+            const card = document.createElement('div');
+            card.className = 'category-card';
+            
+            const icon = categoryKey === null ? '📖' : 
+                        categoryKey === 'basisfragen' ? '🔤' : 
+                        categoryKey === 'speziell' ? '🌊' : '📋';
+            
+            card.innerHTML = `
+                <div class="category-icon">${icon}</div>
+                <h3>${name}</h3>
+                <p class="question-count">${count} Fragen</p>
+                <button class="start-btn" onclick="startQuiz('${categoryKey || 'all'}')">
+                    Starten →
+                </button>
+            `;
+            
+            return card;
+        }
+        
+        async function startQuiz(category) {
+            try {
+                const response = await fetch('/api/start-quiz', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        category: category === 'all' ? null : category
+                    })
+                });
+                
+                if (response.ok) {
+                    window.location.href = '/quiz';
+                } else {
+                    alert('Fehler beim Starten des Quiz');
+                }
+            } catch (error) {
+                console.error('Fehler:', error);
+                alert('Fehler beim Starten des Quiz');
+            }
+        }
+        
+        // Lade Kategorien beim Seitenaufruf
+        loadCategories();
+    </script>
+</body>
+</html>
