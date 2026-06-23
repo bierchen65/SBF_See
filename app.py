@@ -1,16 +1,15 @@
 #!/usr/bin/env python3
 """
-Flask Quiz-App für Prüfungsfragen
+Flask Quiz-App für Prüfungsfragen mit Lernstands-Tracking und Wackelkandidaten-Fokus
 """
 
-from flask import Flask, render_template, request, jsonify, session
+from flask import Flask, render_template, request, jsonify, session, redirect
 import json
 from pathlib import Path
 import random
-from functools import wraps
 import uuid
-
 import os
+
 app = Flask(__name__)
 app.secret_key = 'quiz_app_secret_key_change_in_production'
 
@@ -20,6 +19,9 @@ QUESTION_FILES = {
     'basisfragen': QUESTIONS_DIR / 'basisfragen.json',
     'speziell': QUESTIONS_DIR / 'Spezifische Fragen See.json',
 }
+
+# Pfad für die persistente Statistik-Datenbank
+STATS_FILE = QUESTIONS_DIR / 'user_stats.json'
 
 def load_questions():
     """Lade alle Fragen aus den JSON-Dateien"""
@@ -36,33 +38,78 @@ def load_questions():
     
     return all_questions
 
+def load_user_stats():
+    """Lädt die permanenten User-Statistiken aus der JSON-Datei"""
+    if STATS_FILE.exists():
+        try:
+            with open(STATS_FILE, 'r', encoding='utf-8') as f:
+                return json.load(f)
+        except Exception:
+            return {}
+    return {}
+
+def save_user_stats(stats):
+    """Speichert die User-Statistiken in die JSON-Datei"""
+    with open(STATS_FILE, 'w', encoding='utf-8') as f:
+        json.dump(stats, f, ensure_ascii=False, indent=4)
+
+def update_question_stat(question_id, is_correct):
+    """Erhöht den Richtig-/Falsch-Zähler für eine spezifische Frage"""
+    stats = load_user_stats()
+    q_id = str(question_id)
+    
+    if q_id not in stats:
+        stats[q_id] = {'correct': 0, 'wrong': 0}
+        
+    if is_correct:
+        stats[q_id]['correct'] += 1
+    else:
+        stats[q_id]['wrong'] += 1
+        
+    save_user_stats(stats)
+
 # Lade Fragen beim Start
 QUESTIONS = load_questions()
 
+# Globales Dictionary für blitzschnellen Zugriff auf Fragen via ID (als String-Key!)
+QUESTIONS_BY_ID = {}
+for cat_questions in QUESTIONS.values():
+    for q in cat_questions:
+        if 'id' in q:
+            QUESTIONS_BY_ID[str(q['id'])] = q
+
+def get_struggling_ids():
+    """Hilfsfunktion: Holt alle IDs der echten Wackelkandidaten als Strings"""
+    user_stats = load_user_stats()
+    struggling_ids = []
+    for q_id, s in user_stats.items():
+        correct = s.get('correct', 0)
+        wrong = s.get('wrong', 0)
+        if wrong > correct:
+            struggling_ids.append(str(q_id))
+    return struggling_ids
+
 def shuffle_answers(question):
-    """
-    Mische die Antworten und merke die neue Position der richtigen Antwort.
-    Die richtige Antwort ist immer 'a' in der original Datei.
-    """
+    """Mische die Antworten und merke die neue Position der richtigen Antwort."""
     question = question.copy()
     answers = question['answers'].copy()
-    original_correct = question['correct_answer']
     
-    # Finde den Index der richtigen Antwort (a = index 0)
-    correct_index = ord(original_correct) - ord('a')
+    original_correct = question.get('correct_answer') or question.get('correct') or 'a'
+    
+    correct_index = ord(str(original_correct).lower()) - ord('a')
+    if correct_index >= len(answers) or correct_index < 0:
+        correct_index = 0
+        
     correct_answer_text = answers[correct_index]['text']
     
-    # Mische die Antworten
     random.shuffle(answers)
     
-    # Finde die neue Position der richtigen Antwort
-    new_correct_letter = None
+    new_correct_letter = 'a'
     for idx, ans in enumerate(answers):
         if ans['text'] == correct_answer_text:
             new_correct_letter = chr(ord('a') + idx)
             break
     
-    # Aktualisiere die Antwort-Buchstaben
     for idx, ans in enumerate(answers):
         ans['letter'] = chr(ord('a') + idx)
     
@@ -70,28 +117,6 @@ def shuffle_answers(question):
     question['correct_answer'] = new_correct_letter
     
     return question
-
-def get_shuffled_questions(category=None, shuffle_answers_flag=True):
-    """
-    Hole Fragen aus einer Kategorie oder alle Fragen,
-    mische ihre Reihenfolge und optional ihre Antworten.
-    """
-    if category and category in QUESTIONS:
-        questions = QUESTIONS[category].copy()
-    else:
-        # Alle Fragen kombinieren
-        questions = []
-        for cat_questions in QUESTIONS.values():
-            questions.extend(cat_questions)
-    
-    # Mische die Reihenfolge der Fragen
-    random.shuffle(questions)
-    
-    # Mische die Antworten innerhalb jeder Frage
-    if shuffle_answers_flag:
-        questions = [shuffle_answers(q) for q in questions]
-    
-    return questions
 
 @app.route('/')
 def index():
@@ -105,33 +130,61 @@ def index():
 
 @app.route('/api/start-quiz', methods=['POST'])
 def start_quiz():
-    """Starte ein neues Quiz"""
-    data = request.json
-    category = data.get('category')  # None = alle Fragen
+    """Starte ein neues Quiz - Garantiert gefiltert nach Wackelkandidaten"""
+    data = request.json or {}
+    category = data.get('category')
     
-    # Lade und mische Fragen
-    questions = get_shuffled_questions(category=category, shuffle_answers_flag=True)
+    if category == 'struggling':
+        # Holen AUSSCHLIESSLICH die IDs der Wackelkandidaten
+        s_ids = get_struggling_ids()
+        chosen_questions = []
+        for qid in s_ids:
+            # Hier sichern wir ab, dass sowohl String- als auch Int-IDs gefunden werden
+            if str(qid) in QUESTIONS_BY_ID:
+                chosen_questions.append(QUESTIONS_BY_ID[str(qid)])
+        display_category_name = 'Wackelkandidaten'
+        
+        # Sicherheitsanker: Wenn die Liste leer ist, brechen wir ab und laden NICHT alle Fragen!
+        if not chosen_questions:
+            return jsonify({'error': 'Keine Wackelkandidaten zum Lernen vorhanden!'}), 400
+            
+    elif category and category in QUESTIONS:
+        chosen_questions = QUESTIONS[category].copy()
+        display_category_name = category
+    else:
+        chosen_questions = []
+        for cat_questions in QUESTIONS.values():
+            chosen_questions.extend(cat_questions)
+        display_category_name = 'alle'
+            
+    if not chosen_questions:
+        return jsonify({'error': 'Keine Fragen gefunden!'}), 400
+        
+    question_ids = [str(q['id']) for q in chosen_questions]
+    random.shuffle(question_ids)
     
-    if not questions:
-        return jsonify({'error': 'Keine Fragen gefunden'}), 400
-    
-    # Speichere die Quiz-Sitzung
-    quiz_id = str(uuid.uuid4())
-    session['quiz_id'] = quiz_id
-    session['questions'] = questions
+    session['quiz_id'] = str(uuid.uuid4())
+    session['questions'] = question_ids  
     session['current_index'] = 0
     session['score'] = 0
     session['answers'] = []
-    session['category'] = category or 'alle'
+    session['category'] = display_category_name
     
-    # Gebe die erste Frage zurück
-    first_question = questions[0].copy()
-    # Entferne die richtige Antwort vom Response (für Sicherheit)
+    first_id = question_ids[0]
+    orig_q = QUESTIONS_BY_ID[first_id]
+    shuffled_q = shuffle_answers(orig_q)
+    
+    session['current_shuffled_question'] = {
+        'id': first_id,
+        'answers': shuffled_q['answers'],
+        'correct_answer': shuffled_q['correct_answer']
+    }
+    
     first_question_safe = {
-        'id': first_question.get('id'),
-        'question': first_question['question'],
-        'answers': first_question['answers'],
-        'total': len(questions),
+        'id': shuffled_q.get('id'),
+        'question': shuffled_q['question'],
+        'answers': shuffled_q['answers'],
+        'total': len(question_ids),
         'current': 1
     }
     
@@ -139,68 +192,77 @@ def start_quiz():
 
 @app.route('/api/answer', methods=['POST'])
 def submit_answer():
-    """Verarbeite eine Antwort und gebe die nächste Frage zurück"""
-    data = request.json
+    """Verarbeite eine Antwort, tracke Statistik und gebe die nächste Frage zurück"""
+    data = request.json or {}
     user_answer = data.get('answer', '').lower()
     
-    # Prüfe ob eine Quiz-Sitzung existiert
-    if 'questions' not in session:
+    if 'questions' not in session or 'current_shuffled_question' not in session:
         return jsonify({'error': 'Quiz-Sitzung nicht gefunden'}), 400
-    
-    questions = session['questions']
+        
+    question_ids = session['questions']
     current_index = session.get('current_index', 0)
     
-    if current_index >= len(questions):
+    if current_index >= len(question_ids):
         return jsonify({'error': 'Quiz beendet'}), 400
+        
+    current_shuffled = session['current_shuffled_question']
+    q_id = current_shuffled['id']
+    orig_q = QUESTIONS_BY_ID[q_id]
     
-    current_question = questions[current_index]
-    is_correct = user_answer == current_question['correct_answer']
+    is_correct = user_answer == current_shuffled['correct_answer']
     
-    # Speichere die Antwort
+    update_question_stat(q_id, is_correct)
+    
     answers = session.get('answers', [])
     answers.append({
-        'question_id': current_question['id'],
-        'question': current_question['question'],
+        'question_id': q_id,
+        'question': orig_q['question'],
         'user_answer': user_answer,
-        'correct_answer': current_question['correct_answer'],
+        'correct_answer': current_shuffled['correct_answer'],
         'is_correct': is_correct
     })
     session['answers'] = answers
     
-    # Aktualisiere den Score
     if is_correct:
         session['score'] = session.get('score', 0) + 1
-    
-    # Gehe zur nächsten Frage
-    session['current_index'] = current_index + 1
+        
+    next_index = current_index + 1
+    session['current_index'] = next_index
     
     response = {
         'is_correct': is_correct,
-        'correct_answer': current_question['correct_answer'],
+        'correct_answer': current_shuffled['correct_answer'],
         'correct_answer_text': next(
-            (a['text'] for a in current_question['answers'] 
-             if a['letter'] == current_question['correct_answer']),
+            (a['text'] for a in current_shuffled['answers'] 
+             if a['letter'] == current_shuffled['correct_answer']),
             ''
         )
     }
     
-    # Prüfe ob mehr Fragen vorhanden sind
-    if session['current_index'] < len(questions):
-        next_question = questions[session['current_index']].copy()
-        next_question_safe = {
-            'id': next_question.get('id'),
-            'question': next_question['question'],
-            'answers': next_question['answers'],
-            'total': len(questions),
-            'current': session['current_index'] + 1
+    if next_index < len(question_ids):
+        next_id = question_ids[next_index]
+        next_orig_q = QUESTIONS_BY_ID[next_id]
+        next_shuffled_q = shuffle_answers(next_orig_q)
+        
+        session['current_shuffled_question'] = {
+            'id': next_id,
+            'answers': next_shuffled_q['answers'],
+            'correct_answer': next_shuffled_q['correct_answer']
         }
-        response['next_question'] = next_question_safe
+        
+        response['next_question'] = {
+            'id': next_shuffled_q['id'],
+            'question': next_shuffled_q['question'],
+            'answers': next_shuffled_q['answers'],
+            'total': len(question_ids),
+            'current': next_index + 1
+        }
     else:
         response['quiz_finished'] = True
         response['score'] = session['score']
-        response['total'] = len(questions)
-        response['percentage'] = round((session['score'] / len(questions)) * 100, 1)
-    
+        response['total'] = len(question_ids)
+        response['percentage'] = round((session['score'] / len(question_ids)) * 100, 1)
+        
     return jsonify(response)
 
 @app.route('/results')
@@ -208,7 +270,7 @@ def results():
     """Zeige die Quiz-Ergebnisse"""
     if 'answers' not in session:
         return redirect('/')
-    
+        
     answers = session.get('answers', [])
     score = session.get('score', 0)
     category = session.get('category', 'alle')
@@ -222,43 +284,87 @@ def results():
 
 @app.route('/quiz')
 def quiz():
-    """Quiz-Seite"""
     if 'questions' not in session:
-        # Starte mit allen Fragen als Default
-        questions = get_shuffled_questions(category=None)
-        session['questions'] = questions
-        session['current_index'] = 0
-        session['score'] = 0
-        session['answers'] = []
-    
+        return redirect('/')
     return render_template('quiz.html')
+
+@app.route('/stats')
+def stats_page():
+    return render_template('stats.html')
+
+@app.route('/api/struggling-questions')
+def get_struggling_questions():
+    s_ids = get_struggling_ids()
+    result = []
+    
+    for qid in s_ids:
+        if str(qid) in QUESTIONS_BY_ID:
+            q = QUESTIONS_BY_ID[str(qid)]
+            original_correct = q.get('correct_answer') or q.get('correct') or 'a'
+            correct_idx = ord(str(original_correct).lower()) - ord('a')
+            correct_text = q['answers'][correct_idx]['text'] if correct_idx < len(q['answers']) else ''
+            
+            result.append({
+                'id': q['id'],
+                'question': q['question'],
+                'answers': q['answers'],
+                'correct_answer': original_correct,
+                'correct_text': correct_text
+            })
+    return jsonify(result)
 
 @app.route('/api/stats')
 def get_stats():
-    """Gebe Statistiken zurück"""
-    categories = list(QUESTIONS.keys())
-    stats = {}
+    user_stats = load_user_stats()
     
-    for category in categories:
-        stats[category] = {
-            'name': category.replace('speziell', 'Spezifische Fragen See'),
-            'count': len(QUESTIONS[category])
+    def calc_category_stats(questions_list):
+        total = len(questions_list)
+        unseen = 0
+        mastered = 0  
+        struggling = 0  
+        
+        for q in questions_list:
+            q_id = str(q['id'])
+            if q_id not in user_stats:
+                unseen += 1
+            else:
+                correct = user_stats[q_id].get('correct', 0)
+                wrong = user_stats[q_id].get('wrong', 0)
+                if correct == 0 and wrong == 0:
+                    unseen += 1
+                elif correct >= 2 and correct > wrong:
+                    mastered += 1
+                elif wrong > correct:
+                    struggling += 1
+        
+        learning = total - unseen - mastered - struggling
+        return {
+            'total': total,
+            'unseen': unseen,
+            'mastered': mastered,
+            'struggling': struggling,
+            'learning': learning
         }
+
+    categories = list(QUESTIONS.keys())
+    stats_data = {}
     
-    stats['all'] = {
+    all_questions = []
+    for category in categories:
+        cat_q = QUESTIONS[category]
+        all_questions.extend(cat_q)
+        stats_data[category] = {
+            'name': 'Spezifische Fragen See' if category == 'speziell' else category.capitalize(),
+            'metrics': calc_category_stats(cat_q)
+        }
+        
+    stats_data['all'] = {
         'name': 'Alle Fragen',
-        'count': sum(len(q) for q in QUESTIONS.values())
+        'metrics': calc_category_stats(all_questions)
     }
     
-    return jsonify(stats)
+    return jsonify(stats_data)
 
-# if __name__ == '__main__':
-#     print("\n" + "="*50)
-#     print("🚀 Quiz-App startet...")
-#     print("="*50)
-#     print("Besuche: http://localhost:5000")
-#     print("="*50 + "\n")
-    
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", 5000))
     app.run(host="0.0.0.0", port=port)

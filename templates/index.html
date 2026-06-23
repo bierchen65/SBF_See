@@ -5,12 +5,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quiz-App - Prüfungsfragen</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        .header-nav {
+            margin-top: 15px;
+            text-align: center;
+        }
+        .stats-nav-btn {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 2px solid white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.2s;
+            display: inline-block;
+        }
+        .stats-nav-btn:hover {
+            background: white;
+            color: var(--secondary-color);
+        }
+    </style>
 </head>
 <body>
     <div class="container">
         <div class="header">
             <h1>📚 Quiz-App</h1>
             <p class="subtitle">Prüfungsfragen zum Sportbootführerschein</p>
+            <div class="header-nav">
+                <a href="/stats" class="stats-nav-btn">📊 Zu den Statistiken</a>
+            </div>
         </div>
 
         <div class="content">
@@ -37,9 +61,7 @@
                     <h3>🎯 Tipps zum Lernen:</h3>
                     <ul>
                         <li>Fange mit einer Kategorie an</li>
-                        <li>Wiederhole die Fragen mehrfach</li>
-                        <li>Versuche 80% oder mehr zu erreichen</li>
-                        <li>Nutze "Alle Fragen" zum finalen Test</li>
+                        <li>Wiederhole falsch beantwortete Fragen im Statistikbereich</li>
                     </ul>
                 </div>
             </div>
@@ -47,38 +69,43 @@
     </div>
 
     <script>
-        // Lade Kategorien beim Seitenaufruf
         async function loadCategories() {
             try {
                 const response = await fetch('/api/stats');
-                const stats = await response.json();
-                
-                const categoriesDiv = document.getElementById('categories');
-                categoriesDiv.innerHTML = '';
-                
-                // Zeige "Alle Fragen" zuerst
-                const allCard = createCategoryCard('Alle Fragen', stats['all'].count, null);
-                categoriesDiv.appendChild(allCard);
-                
-                // Zeige einzelne Kategorien
-                for (const [key, stat] of Object.entries(stats)) {
-                    if (key !== 'all') {
-                        const card = createCategoryCard(stat.name, stat.count, key);
-                        categoriesDiv.appendChild(card);
-                    }
+                if (response.ok) {
+                    const data = await response.json();
+                    renderCategories(data);
+                } else {
+                    document.getElementById('categories').innerHTML = '<div class="error">Fehler beim Laden der Kategorien.</div>';
                 }
             } catch (error) {
-                console.error('Fehler beim Laden der Kategorien:', error);
-                document.getElementById('categories').innerHTML = 
-                    '<p style="color: red;">Fehler beim Laden der Kategorien</p>';
+                console.error('Fehler:', error);
+                document.getElementById('categories').innerHTML = '<div class="error">Verbindung zum Server fehlgeschlagen.</div>';
             }
         }
         
-        function createCategoryCard(name, count, categoryKey) {
-            const card = document.createElement('div');
-            card.className = 'category-card';
+        function renderCategories(stats) {
+            const container = document.getElementById('categories');
+            container.innerHTML = '';
             
-            const icon = categoryKey === null ? '📖' : 
+            // "Alle Fragen" zuerst rendern
+            if (stats.all) {
+                container.appendChild(createCategoryCard('all', stats.all.name, stats.all.metrics.total));
+            }
+            
+            // Spezifische Kategorien rendern
+            Object.keys(stats).forEach(key => {
+                if (key !== 'all') {
+                    container.appendChild(createCategoryCard(key, stats[key].name, stats[key].metrics.total));
+                }
+            });
+        }
+        
+        function createCategoryCard(categoryKey, name, count) {
+            const card = document.createElement('div');
+            card.className = `category-card ${categoryKey === 'all' ? 'all-questions' : ''}`;
+            
+            const icon = categoryKey === 'all' ? '📖' : 
                         categoryKey === 'basisfragen' ? '🔤' : 
                         categoryKey === 'speziell' ? '🌊' : '📋';
             
@@ -117,7 +144,6 @@
             }
         }
         
-        // Lade Kategorien beim Seitenaufruf
         loadCategories();
     </script>
 </body>

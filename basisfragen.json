@@ -2,6 +2,7 @@
   {
     "id": 1,
     "question": "Was ist zu tun, wenn vor Antritt der Fahrt nicht feststeht, wer Schiffsführer ist?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -26,6 +27,7 @@
   {
     "id": 2,
     "question": "In welchen Fällen darf weder ein Sportboot geführt noch dessen Kurs oder Geschwindigkeit selbstständig bestimmt werden?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -50,6 +52,7 @@
   {
     "id": 3,
     "question": "Wann ist ein Fahrzeug in Fahrt?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -73,7 +76,17 @@
   },
   {
     "id": 4,
-    "question": "Wie lang ist die Dauer eines kurzen Tons (",
+    "question": "Wie lang ist die Dauer eines kurzen Tons ( [Ein kurzer Ton, Dauer etwa 1 Sekunde] [Ein kurzer Ton, Dauer etwa 1 Sekunde]",
+    "images": [
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-II/Schallsignal-723.gif?__blob=normal&v=1",
+        "title": "Ein kurzer Ton, Dauer etwa 1 Sekunde"
+      },
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-II/Schallsignal-723.gif?__blob=normal&v=1",
+        "title": "Ein kurzer Ton, Dauer etwa 1 Sekunde"
+      }
+    ],
     "answers": [
       {
         "letter": "a",
@@ -97,7 +110,17 @@
   },
   {
     "id": 5,
-    "question": "Wie lang ist die Dauer eines langen Tons (",
+    "question": "Wie lang ist die Dauer eines langen Tons ( [Ein langer Ton, Dauer etwa 4 - 6 Sekunden] [Ein langer Ton, Dauer etwa 4 - 6 Sekunden]",
+    "images": [
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-II/Schallsignal-728.gif?__blob=normal&v=1",
+        "title": "Ein langer Ton, Dauer etwa 4 - 6 Sekunden"
+      },
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-II/Schallsignal-728.gif?__blob=normal&v=1",
+        "title": "Ein langer Ton, Dauer etwa 4 - 6 Sekunden"
+      }
+    ],
     "answers": [
       {
         "letter": "a",
@@ -122,6 +145,7 @@
   {
     "id": 6,
     "question": "Wann gilt ein Fahrzeug unter Segel als Maschinenfahrzeug?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -146,6 +170,7 @@
   {
     "id": 7,
     "question": "Welches Signal führt ein Fahrzeug unter Segel, das als Maschinenfahrzeug gilt, zusätzlich am Tage?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -170,6 +195,7 @@
   {
     "id": 8,
     "question": "Welche Seite wird als Luvseite bezeichnet?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -194,6 +220,7 @@
   {
     "id": 9,
     "question": "Welche Seite wird als Leeseite bezeichnet?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -218,6 +245,7 @@
   {
     "id": 10,
     "question": "Wann müssen die Lichter von Fahrzeugen geführt oder gezeigt werden?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -242,6 +270,7 @@
   {
     "id": 11,
     "question": "Wozu dient die Lichterführung?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -266,6 +295,7 @@
   {
     "id": 12,
     "question": "Was für eine Laterne kann ein Segelfahrzeug von weniger als 20mLänge anstelle der Seitenlichter und des Hecklichtes führen?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -290,6 +320,7 @@
   {
     "id": 13,
     "question": "Welche Lichter muss ein Fahrzeug unter Segel, das gleichzeitig mit Maschinenkraft fährt, führen?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -314,6 +345,7 @@
   {
     "id": 14,
     "question": "Wie weichen zwei Motorboote aus, die sich auf entgegengesetzten Kursen nähern?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -338,6 +370,7 @@
   {
     "id": 15,
     "question": "Zwei Motorboote nähern sich auf kreuzenden Kursen. Es besteht die Gefahr eines Zusammenstoßes. Wer ist ausweichpflichtig?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -361,7 +394,17 @@
   },
   {
     "id": 16,
-    "question": "Welche Bedeutung hat folgendes Schallsignal?",
+    "question": "Welche Bedeutung hat folgendes Schallsignal? [Bleib-weg-Signal, Gefahrenbereich sofort verlassen] [Bleib-weg-Signal, Gefahrenbereich sofort verlassen]",
+    "images": [
+      {
+        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Basisfragen/Schallzeichen-Frage-16.gif?__blob=normal&v=1",
+        "title": "Bleib-weg-Signal, Gefahrenbereich sofort verlassen"
+      },
+      {
+        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Basisfragen/Schallzeichen-Frage-16.gif?__blob=normal&v=1",
+        "title": "Bleib-weg-Signal, Gefahrenbereich sofort verlassen"
+      }
+    ],
     "answers": [
       {
         "letter": "a",
@@ -385,7 +428,17 @@
   },
   {
     "id": 17,
-    "question": "Welche Bedeutung hat folgendes Tafelzeichen?",
+    "question": "Welche Bedeutung hat folgendes Tafelzeichen? [Verbotszeichen A.2 - Überholverbot, allgemein] [Verbotszeichen A.2 - Überholverbot, allgemein]",
+    "images": [
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A02.gif?__blob=normal&v=1",
+        "title": "Verbotszeichen A.2 - Überholverbot, allgemein"
+      },
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A02.gif?__blob=normal&v=1",
+        "title": "Verbotszeichen A.2 - Überholverbot, allgemein"
+      }
+    ],
     "answers": [
       {
         "letter": "a",
@@ -409,7 +462,17 @@
   },
   {
     "id": 18,
-    "question": "Welche Bedeutung hat folgendes Tafelzeichen?",
+    "question": "Welche Bedeutung hat folgendes Tafelzeichen? [Verbotszeichen A.4 - Verbot des Begegnens und Überholverbot] [Verbotszeichen A.4 - Verbot des Begegnens und Überholverbot]",
+    "images": [
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A04.gif?__blob=normal&v=1",
+        "title": "Verbotszeichen A.4 - Verbot des Begegnens und Überholverbot"
+      },
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A04.gif?__blob=normal&v=1",
+        "title": "Verbotszeichen A.4 - Verbot des Begegnens und Überholverbot"
+      }
+    ],
     "answers": [
       {
         "letter": "a",
@@ -433,7 +496,17 @@
   },
   {
     "id": 19,
-    "question": "Welche Bedeutung hat folgendes Tafelzeichen?",
+    "question": "Welche Bedeutung hat folgendes Tafelzeichen? [Sog und Wellenschlag vermeiden] [Sog und Wellenschlag vermeiden]",
+    "images": [
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A04a.gif?__blob=normal&v=1",
+        "title": "Sog und Wellenschlag vermeiden"
+      },
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A04a.gif?__blob=normal&v=1",
+        "title": "Sog und Wellenschlag vermeiden"
+      }
+    ],
     "answers": [
       {
         "letter": "a",
@@ -457,7 +530,17 @@
   },
   {
     "id": 20,
-    "question": "Welche Bedeutung hat folgendes Tafelzeichen?",
+    "question": "Welche Bedeutung hat folgendes Tafelzeichen? [Einschränkungszeichen C.5 - Das Fahrwasser ist am rechten Ufer eingeengt; die Zahl auf dem Zeichen gibt den Abstand in Metern an, in dem sich ein Fahrzeug vom Tafelzeichen entfernt halten muss.] [Einschränkungszeichen C.5 - Das Fahrwasser ist am rechten Ufer eingeengt; die Zahl auf dem Zeichen gibt den Abstand in Metern an, in dem sich ein Fahrzeug vom Tafelzeichen entfernt halten muss.]",
+    "images": [
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Einschraenkungszeichen-C5.gif?__blob=normal&v=1",
+        "title": "Einschränkungszeichen C.5 - Das Fahrwasser ist am rechten Ufer eingeengt; die Zahl auf dem Zeichen gibt den Abstand in Metern an, in dem sich ein Fahrzeug vom Tafelzeichen entfernt halten muss."
+      },
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Einschraenkungszeichen-C5.gif?__blob=normal&v=1",
+        "title": "Einschränkungszeichen C.5 - Das Fahrwasser ist am rechten Ufer eingeengt; die Zahl auf dem Zeichen gibt den Abstand in Metern an, in dem sich ein Fahrzeug vom Tafelzeichen entfernt halten muss."
+      }
+    ],
     "answers": [
       {
         "letter": "a",
@@ -481,7 +564,17 @@
   },
   {
     "id": 21,
-    "question": "Welche Bedeutung hat folgendes Tafelzeichen?",
+    "question": "Welche Bedeutung hat folgendes Tafelzeichen? [Gebotszeichen B.5 - Gebot, unter bestimmten Bedingungen anzuhalten] [Gebotszeichen B.5 - Gebot, unter bestimmten Bedingungen anzuhalten]",
+    "images": [
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Gebotszeichen-B05.gif?__blob=normal&v=1",
+        "title": "Gebotszeichen B.5 - Gebot, unter bestimmten Bedingungen anzuhalten"
+      },
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Gebotszeichen-B05.gif?__blob=normal&v=1",
+        "title": "Gebotszeichen B.5 - Gebot, unter bestimmten Bedingungen anzuhalten"
+      }
+    ],
     "answers": [
       {
         "letter": "a",
@@ -505,7 +598,17 @@
   },
   {
     "id": 22,
-    "question": "Welche Bedeutung hat folgendes Tafelzeichen?",
+    "question": "Welche Bedeutung hat folgendes Tafelzeichen? [Verbotszeichen A.6 - Ankerverbot und Verbot des Schleifenlassens von Ankern, Trossen und Ketten] [Verbotszeichen A.6 - Ankerverbot und Verbot des Schleifenlassens von Ankern, Trossen und Ketten]",
+    "images": [
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A06.gif?__blob=normal&v=1",
+        "title": "Verbotszeichen A.6 - Ankerverbot und Verbot des Schleifenlassens von Ankern, Trossen und Ketten"
+      },
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A06.gif?__blob=normal&v=1",
+        "title": "Verbotszeichen A.6 - Ankerverbot und Verbot des Schleifenlassens von Ankern, Trossen und Ketten"
+      }
+    ],
     "answers": [
       {
         "letter": "a",
@@ -529,7 +632,25 @@
   },
   {
     "id": 23,
-    "question": "Welche Bedeutung haben folgende Tafelzeichen?",
+    "question": "Welche Bedeutung haben folgende Tafelzeichen? [Verbotszeichen A.7 - Verbot, am Ufer festzumachen] [Verbotszeichen A.7 - Verbot, am Ufer festzumachen] [Verbotszeichen A.5 - Stilliegeverbot (Ankerverbot und Verbot des Festmachens am Ufer)] [Verbotszeichen A.5 - Stilliegeverbot (Ankerverbot und Verbot des Festmachens am Ufer)]",
+    "images": [
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A07.gif?__blob=normal&v=1",
+        "title": "Verbotszeichen A.7 - Verbot, am Ufer festzumachen"
+      },
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A07.gif?__blob=normal&v=1",
+        "title": "Verbotszeichen A.7 - Verbot, am Ufer festzumachen"
+      },
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A05.gif?__blob=normal&v=1",
+        "title": "Verbotszeichen A.5 - Stilliegeverbot (Ankerverbot und Verbot des Festmachens am Ufer)"
+      },
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A05.gif?__blob=normal&v=1",
+        "title": "Verbotszeichen A.5 - Stilliegeverbot (Ankerverbot und Verbot des Festmachens am Ufer)"
+      }
+    ],
     "answers": [
       {
         "letter": "a",
@@ -553,7 +674,17 @@
   },
   {
     "id": 24,
-    "question": "Welche Bedeutung hat folgendes Tafelzeichen?",
+    "question": "Welche Bedeutung hat folgendes Tafelzeichen? [Schild - Ergänzende Erklärungen oder Hinweise. (Beispiel: Einen langen Ton geben)] [Schild - Ergänzende Erklärungen oder Hinweise. (Beispiel: Einen langen Ton geben)]",
+    "images": [
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Schild-10.gif?__blob=normal&v=1",
+        "title": "Schild - Ergänzende Erklärungen oder Hinweise. (Beispiel: Einen langen Ton geben)"
+      },
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Schild-10.gif?__blob=normal&v=1",
+        "title": "Schild - Ergänzende Erklärungen oder Hinweise. (Beispiel: Einen langen Ton geben)"
+      }
+    ],
     "answers": [
       {
         "letter": "a",
@@ -577,7 +708,25 @@
   },
   {
     "id": 25,
-    "question": "Welche Bedeutung haben folgende Tafelzeichen?",
+    "question": "Welche Bedeutung haben folgende Tafelzeichen? [Hinweiszeichen E.17 - Wasserskistrecke] [Hinweiszeichen E.17 - Wasserskistrecke] [Hinweiszeichen E.22 - Fahrerlaubnis für ein Wassermotorrad (Waterscooter, Jetski, usw.)] [Hinweiszeichen E.22 - Fahrerlaubnis für ein Wassermotorrad (Waterscooter, Jetski, usw.)]",
+    "images": [
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Hinweiszeichen-E17.gif?__blob=normal&v=1",
+        "title": "Hinweiszeichen E.17 - Wasserskistrecke"
+      },
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Hinweiszeichen-E17.gif?__blob=normal&v=1",
+        "title": "Hinweiszeichen E.17 - Wasserskistrecke"
+      },
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Hinweiszeichen-E22.gif?__blob=normal&v=1",
+        "title": "Hinweiszeichen E.22 - Fahrerlaubnis für ein Wassermotorrad (Waterscooter, Jetski, usw.)"
+      },
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Hinweiszeichen-E22.gif?__blob=normal&v=1",
+        "title": "Hinweiszeichen E.22 - Fahrerlaubnis für ein Wassermotorrad (Waterscooter, Jetski, usw.)"
+      }
+    ],
     "answers": [
       {
         "letter": "a",
@@ -601,7 +750,17 @@
   },
   {
     "id": 26,
-    "question": "Welche Bedeutung hat folgendes Tafelzeichen?",
+    "question": "Welche Bedeutung hat folgendes Tafelzeichen? [Hinweiszeichen E.11 - Ende des Verbots oder eines Gebots, das nur in einer Verkehrsrichtung gilt, oder Ende einer Einschränkung] [Hinweiszeichen E.11 - Ende des Verbots oder eines Gebots, das nur in einer Verkehrsrichtung gilt, oder Ende einer Einschränkung]",
+    "images": [
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Hinweiszeichen-E11.gif?__blob=normal&v=1",
+        "title": "Hinweiszeichen E.11 - Ende des Verbots oder eines Gebots, das nur in einer Verkehrsrichtung gilt, oder Ende einer Einschränkung"
+      },
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Hinweiszeichen-E11.gif?__blob=normal&v=1",
+        "title": "Hinweiszeichen E.11 - Ende des Verbots oder eines Gebots, das nur in einer Verkehrsrichtung gilt, oder Ende einer Einschränkung"
+      }
+    ],
     "answers": [
       {
         "letter": "a",
@@ -625,7 +784,17 @@
   },
   {
     "id": 27,
-    "question": "Welche Bedeutung hat folgendes Tafelzeichen?",
+    "question": "Welche Bedeutung hat folgendes Tafelzeichen? [Verbotszeichen A.1 Tafelzeichen - Verbot der Durchfahrt] [Verbotszeichen A.1 Tafelzeichen - Verbot der Durchfahrt]",
+    "images": [
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A01-Tafeln.gif?__blob=normal&v=1",
+        "title": "Verbotszeichen A.1 Tafelzeichen - Verbot der Durchfahrt"
+      },
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A01-Tafeln.gif?__blob=normal&v=1",
+        "title": "Verbotszeichen A.1 Tafelzeichen - Verbot der Durchfahrt"
+      }
+    ],
     "answers": [
       {
         "letter": "a",
@@ -649,7 +818,17 @@
   },
   {
     "id": 28,
-    "question": "Welche Bedeutung haben folgende Schifffahrtszeichen?",
+    "question": "Welche Bedeutung haben folgende Schifffahrtszeichen? [Brücke, Sperrwerk oder Schleuse geschlossen] [Brücke, Sperrwerk oder Schleuse geschlossen]",
+    "images": [
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A19aa.gif?__blob=normal&v=1",
+        "title": "Brücke, Sperrwerk oder Schleuse geschlossen"
+      },
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A19aa.gif?__blob=normal&v=1",
+        "title": "Brücke, Sperrwerk oder Schleuse geschlossen"
+      }
+    ],
     "answers": [
       {
         "letter": "a",
@@ -673,7 +852,17 @@
   },
   {
     "id": 29,
-    "question": "Welche Bedeutung haben folgende Schifffahrtszeichen?",
+    "question": "Welche Bedeutung haben folgende Schifffahrtszeichen? [Anlage dauerhaft gesperrt] [Anlage dauerhaft gesperrt]",
+    "images": [
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A19d.gif?__blob=normal&v=1",
+        "title": "Anlage dauerhaft gesperrt"
+      },
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A19d.gif?__blob=normal&v=1",
+        "title": "Anlage dauerhaft gesperrt"
+      }
+    ],
     "answers": [
       {
         "letter": "a",
@@ -697,7 +886,17 @@
   },
   {
     "id": 30,
-    "question": "Was bedeuten diese Lichter vor einer Schleuse?",
+    "question": "Was bedeuten diese Lichter vor einer Schleuse? [Einfahrt frei, Gegenverkehr gesperrt] [Einfahrt frei, Gegenverkehr gesperrt]",
+    "images": [
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A23bb.gif?__blob=normal&v=1",
+        "title": "Einfahrt frei, Gegenverkehr gesperrt"
+      },
+      {
+        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A23bb.gif?__blob=normal&v=1",
+        "title": "Einfahrt frei, Gegenverkehr gesperrt"
+      }
+    ],
     "answers": [
       {
         "letter": "a",
@@ -722,6 +921,7 @@
   {
     "id": 31,
     "question": "Welches Merkblatt enthält Hinweise für das Verhalten zum Schutz seltener Tiere und Pflanzen sowie zur Reinhaltung der Gewässer?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -746,6 +946,7 @@
   {
     "id": 32,
     "question": "Wie kann mitgeholfen werden, die Lebensmöglichkeiten der Pflanzen- und Tierwelt in Gewässern und Feuchtgebieten zu bewahren und zu fördern?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -770,6 +971,7 @@
   {
     "id": 33,
     "question": "Warum sollte man sich von Schilf- und Röhrichtzonen sowie von dicht bewachsenen Uferzonen möglichst weit fernhalten?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -794,6 +996,7 @@
   {
     "id": 34,
     "question": "Warum soll ein kleines Fahrzeug nicht dicht an ein großes in Fahrt befindliches Fahrzeug heranfahren?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -818,6 +1021,7 @@
   {
     "id": 35,
     "question": "Warum soll man möglichst gegen Strom und Wind anlegen?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -842,6 +1046,7 @@
   {
     "id": 36,
     "question": "Wie verhält man sich beim Begegnen mit anderen Fahrzeugen in einem engen Fahrwasser?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -866,6 +1071,7 @@
   {
     "id": 37,
     "question": "Welche Gefahren können entstehen, wenn ein kleines von einem größeren Fahrzeug überholt wird?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -890,6 +1096,7 @@
   {
     "id": 38,
     "question": "Wo finden Sie Informationen über umweltfreundliche Farben, Lacke und Antifouling-Beschichtungen für Ihr Boot?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -914,6 +1121,7 @@
   {
     "id": 39,
     "question": "Woran kann man erkennen, ob der Anker hält?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -938,6 +1146,7 @@
   {
     "id": 40,
     "question": "Welches ist der günstigste Anlaufwinkel beim Anlegen?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -962,6 +1171,7 @@
   {
     "id": 41,
     "question": "Wie verhält sich im Allgemeinen das Schiff im Rückwärtsgang bei einem rechtsdrehenden Propeller?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -986,6 +1196,7 @@
   {
     "id": 42,
     "question": "Was bewirkt der Quickstopp?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1010,6 +1221,7 @@
   {
     "id": 43,
     "question": "Was ist zu unternehmen, wenn Treibstoff oder Öl in die Bilge gelangt?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1034,6 +1246,7 @@
   {
     "id": 44,
     "question": "Was ist unter einem rechtsdrehenden Propeller zu verstehen?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1058,6 +1271,7 @@
   {
     "id": 45,
     "question": "Was ist unter einem linksdrehenden Propeller zu verstehen?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1082,6 +1296,7 @@
   {
     "id": 46,
     "question": "Was ist unter der indirekten Ruderwirkung (Radeffekt) des Propellers zu verstehen?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1106,6 +1321,7 @@
   {
     "id": 47,
     "question": "Weshalb ist die Kenntnis der Propellerdrehrichtung von Bedeutung?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1130,6 +1346,7 @@
   {
     "id": 48,
     "question": "Welche Anlegeseite ist mit rechtsdrehendem Propeller empfehlenswert und warum?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1154,6 +1371,7 @@
   {
     "id": 49,
     "question": "Was muss beim Tanken beachtet werden?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1178,6 +1396,7 @@
   {
     "id": 50,
     "question": "Wodurch wird bei einem Fahrzeug mit Außenbordmotor und ohne Ruderanlage die Ruderwirkung erzielt?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1202,6 +1421,7 @@
   {
     "id": 51,
     "question": "Weshalb setzt bei einem Fahrzeug mit Einbaumaschine und starrer Welle bei Aufnahme der Rückwärtsfahrt die Ruderwirkung erst relativ spät ein?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1226,6 +1446,7 @@
   {
     "id": 52,
     "question": "Während der Fahrt sollte die Maschinenanlage ständig überwacht werden. Worauf muss besonders geachtet werden?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1250,6 +1471,7 @@
   {
     "id": 53,
     "question": "Die Temperatur der Antriebsmaschine überschreitet die zulässigen Grenzwerte. Was könnte die mögliche Ursache sein?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1274,6 +1496,7 @@
   {
     "id": 54,
     "question": "Die Ladekontrolllampe erlischt nach dem Starten nicht. Was könnte die mögliche Ursache sein?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1298,6 +1521,7 @@
   {
     "id": 55,
     "question": "Die Ölkontrollleuchte leuchtet nach dem Starten weiter. Was könnte die mögliche Ursache sein?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1322,6 +1546,7 @@
   {
     "id": 56,
     "question": "Der Motor ist gestartet worden. Was kann die Ursache sein, wenn nach dem Einkuppeln der Antriebswelle der Motor stehenbleibt?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1346,6 +1571,7 @@
   {
     "id": 57,
     "question": "Ein Außenborder mit gefülltem Tank bleibt während der Fahrt stehen. Was könnten die Ursachen sein?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1370,6 +1596,7 @@
   {
     "id": 58,
     "question": "Welche Veröffentlichungen enthalten wichtige Regeln und Tipps für Wassersportler, Empfehlungen zur Ausrüstung von Sportbooten sowie Hinweise zu umweltgerechtem Verhalten auf dem Wasser?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1394,6 +1621,7 @@
   {
     "id": 59,
     "question": "Unter welchen Voraussetzungen darf ein Sportboot mit Elektromotor ohne Fahrerlaubnis geführt werden?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1418,6 +1646,7 @@
   {
     "id": 60,
     "question": "Welche Vorkehrungen sind für das längere Verlassen des Fahrzeugs zu treffen?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1442,6 +1671,7 @@
   {
     "id": 61,
     "question": "Wie ist ein enges Gewässer zu befahren, wenn man sich am Ufer festgemachten Fahrzeugen nähert?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1466,6 +1696,7 @@
   {
     "id": 62,
     "question": "Wo sollen die Gasbehälter einer Flüssiggasanlage gelagert werden?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1490,6 +1721,7 @@
   {
     "id": 63,
     "question": "Warum sind die Flüssiggase Propan und Butan an Bord besonders gefährlich?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1514,6 +1746,7 @@
   {
     "id": 64,
     "question": "Was ist zu tun, wenn Flüssiggas in das Innere des Bootes gelangt?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1538,6 +1771,7 @@
   {
     "id": 65,
     "question": "Was ist vor Inbetriebnahme einer Flüssiggasanlage zu prüfen?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1562,6 +1796,7 @@
   {
     "id": 66,
     "question": "Was ist zu beachten, wenn eine Flüssiggasanlage außer Betrieb gesetzt wird?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1586,6 +1821,7 @@
   {
     "id": 67,
     "question": "Wie oft muss man aufblasbare Rettungsmittel warten lassen?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1610,6 +1846,7 @@
   {
     "id": 68,
     "question": "Welcher Feuerlöscher ist für Sportboote zweckmäßig und wie oft muss man einen Feuerlöscher überprüfen lassen?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1634,6 +1871,7 @@
   {
     "id": 69,
     "question": "Welche Maßnahmen muss man ergreifen, um einen Brand mit dem Feuerlöscher wirksam zu bekämpfen?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1658,6 +1896,7 @@
   {
     "id": 70,
     "question": "Wie hat man sich nach einem Zusammenstoß zu verhalten?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1682,6 +1921,7 @@
   {
     "id": 71,
     "question": "Welche Faktoren sind hauptsächlich für das Wettergeschehen, also für Wind und Niederschläge, ausschlaggebend?",
+    "images": [],
     "answers": [
       {
         "letter": "a",
@@ -1706,6 +1946,7 @@
   {
     "id": 72,
     "question": "In welcher Situation dürfen Notsignale gegeben werden?",
+    "images": [],
     "answers": [
       {
         "letter": "a",

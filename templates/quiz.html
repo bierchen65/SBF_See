@@ -5,6 +5,29 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quiz</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        /* Kleiner CSS-Zusatz für den Weiter-Button */
+        .next-action-container {
+            margin-top: 20px;
+            text-align: right;
+            display: none; /* Standardmäßig unsichtbar */
+        }
+        .next-btn {
+            background: var(--success-color);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            box-shadow: var(--shadow);
+            transition: background 0.2s;
+        }
+        .next-btn:hover {
+            background: #43a047;
+        }
+    </style>
 </head>
 <body>
     <div class="container">
@@ -23,6 +46,10 @@
                     <p>Frage wird geladen...</p>
                 </div>
             </div>
+            
+            <div class="next-action-container" id="nextActionContainer">
+                <button class="next-btn" id="nextQuestionBtn" onclick="advanceQuiz()">Weiter →</button>
+            </div>
         </div>
     </div>
 
@@ -31,6 +58,10 @@
         let totalQuestions = 0;
         let currentIndex = 0;
         let answered = false;
+        
+        // NEU: Wir speichern die Antwort-Daten der API global, 
+        // um erst beim Klick auf "Weiter" zu entscheiden, wie es weitergeht.
+        let nextQuestionData = null; 
         
         // Lade die erste Frage
         async function loadFirstQuestion() {
@@ -44,63 +75,60 @@
                 });
                 
                 if (response.ok) {
-                    currentQuestion = await response.json();
-                    totalQuestions = currentQuestion.total;
-                    currentIndex = currentQuestion.current;
-                    displayQuestion();
+                    const data = await response.json();
+                    totalQuestions = data.total;
+                    currentIndex = data.current;
+                    displayQuestion(data);
                 } else {
-                    showError('Fehler beim Laden der Frage');
+                    showError('Fehler beim Laden des Quiz');
                 }
             } catch (error) {
                 console.error('Fehler:', error);
-                showError('Fehler beim Laden der Frage');
+                showError('Verbindung zum Server fehlgeschlagen');
             }
         }
         
-        function displayQuestion() {
-            if (!currentQuestion) return;
+        function displayQuestion(data) {
+            currentQuestion = data;
+            answered = false;
+            nextQuestionData = null; // Reset für diese Runde
+            
+            // Verstecke den Weiter-Button für die neue Frage wieder
+            document.getElementById('nextActionContainer').style.display = 'none';
+            
+            // UI Counter & Progress aktualisieren
+            document.getElementById('questionCounter').innerText = `${data.current}/${data.total}`;
+            const progressPercent = (data.current / data.total) * 100;
+            document.getElementById('progressBar').style.width = `${progressPercent}%`;
             
             const container = document.getElementById('questionContainer');
             
-            // Aktualisiere Progress Bar
-            const percentage = (currentIndex / totalQuestions) * 100;
-            document.getElementById('progressBar').style.width = percentage + '%';
-            document.getElementById('questionCounter').textContent = 
-                `${currentIndex}/${totalQuestions}`;
-            
-            // HTML für die Frage
-            let answersHTML = '';
-            if (currentQuestion.answers && Array.isArray(currentQuestion.answers)) {
-                answersHTML = currentQuestion.answers.map(answer => `
-                    <button 
-                        class="answer-btn" 
-                        onclick="selectAnswer('${answer.letter}')"
-                        id="answer-${answer.letter}"
-                        ${answered ? 'disabled' : ''}
-                    >
-                        <span class="answer-letter">${answer.letter.toUpperCase()})</span>
-                        <span class="answer-text">${answer.text}</span>
+            let answersHtml = '';
+            data.answers.forEach(ans => {
+                answersHtml += `
+                    <button class="answer-btn" id="answer-${ans.letter}" onclick="submitAnswer('${ans.letter}')">
+                        <span class="answer-letter">${ans.letter.toUpperCase()}</span>
+                        <span class="answer-text">${ans.text}</span>
                     </button>
-                `).join('');
-            }
+                `;
+            });
             
             container.innerHTML = `
-                <div class="question">
-                    <h2>Frage ${currentIndex}</h2>
-                    <p class="question-text">${currentQuestion.question}</p>
-                </div>
-                <div class="answers">
-                    ${answersHTML}
+                <div class="question-text">${data.question}</div>
+                <div class="answers-grid">
+                    ${answersHtml}
                 </div>
                 <div id="feedbackContainer"></div>
             `;
-            
-            answered = false;
         }
         
-        async function selectAnswer(letter) {
+        async function submitAnswer(letter) {
             if (answered) return;
             answered = true;
+            
+            // Visuelles Feedback für den geklickten Button
+            const selectedBtn = document.getElementById(`answer-${letter}`);
+            selectedBtn.classList.add('selected');
             
             try {
                 const response = await fetch('/api/answer', {
@@ -108,52 +136,34 @@
                     headers: {
                         'Content-Type': 'application/json'
                     },
-                    body: JSON.stringify({
-                        answer: letter
-                    })
+                    body: JSON.stringify({ answer: letter })
                 });
                 
                 if (response.ok) {
                     const data = await response.json();
+                    // NEU: Daten zwischenspeichern statt direkt auszuführen
+                    nextQuestionData = data; 
                     showFeedback(data, letter);
-                    
-                    // Warten bevor die nächste Frage geladen wird
-                    setTimeout(() => {
-                        if (data.quiz_finished) {
-                            goToResults(data);
-                        } else if (data.next_question) {
-                            currentQuestion = data.next_question;
-                            currentIndex = data.next_question.current;
-                            displayQuestion();
-                        }
-                    }, 2000);
                 } else {
-                    showError('Fehler beim Verarbeiten der Antwort');
+                    showError('Fehler beim Übermitteln der Antwort');
                 }
             } catch (error) {
                 console.error('Fehler:', error);
-                showError('Fehler beim Verarbeiten der Antwort');
+                showError('Verbindung zum Server verloren');
             }
         }
         
         function showFeedback(data, selectedLetter) {
-            const feedbackContainer = document.getElementById('feedbackContainer');
             const isCorrect = data.is_correct;
-            
-            // Markiere die ausgewählte Antwort
+            const feedbackContainer = document.getElementById('feedbackContainer');
             const selectedBtn = document.getElementById(`answer-${selectedLetter}`);
-            if (selectedBtn) {
-                if (isCorrect) {
-                    selectedBtn.classList.add('correct');
-                    selectedBtn.innerHTML += ' ✓';
-                } else {
-                    selectedBtn.classList.add('incorrect');
-                    selectedBtn.innerHTML += ' ✗';
-                }
-            }
             
-            // Markiere die richtige Antwort
-            if (!isCorrect && data.correct_answer) {
+            // Highlighte gewählte Antwort
+            if (isCorrect) {
+                selectedBtn.classList.add('correct');
+            } else {
+                selectedBtn.classList.add('incorrect');
+                // Highlighte die korrekte Antwort
                 const correctBtn = document.getElementById(`answer-${data.correct_answer}`);
                 if (correctBtn) {
                     correctBtn.classList.add('correct-highlighted');
@@ -176,9 +186,23 @@
             document.querySelectorAll('.answer-btn').forEach(btn => {
                 btn.disabled = true;
             });
+
+            // NEU: Weiter-Button sichtbar machen!
+            document.getElementById('nextActionContainer').style.display = 'block';
+        }
+
+        // NEU: Diese Funktion steuert nun den Wechsel, wenn der "Weiter"-Button geklickt wird
+        function advanceQuiz() {
+            if (!nextQuestionData) return;
+
+            if (nextQuestionData.quiz_finished) {
+                goToResults();
+            } else if (nextQuestionData.next_question) {
+                displayQuestion(nextQuestionData.next_question);
+            }
         }
         
-        function goToResults(data) {
+        function goToResults() {
             window.location.href = '/results';
         }
         
@@ -190,6 +214,7 @@
                     <a href="/" class="btn">Zurück zur Startseite</a>
                 </div>
             `;
+            document.getElementById('nextActionContainer').style.display = 'none';
         }
         
         // Starte beim Laden der Seite
