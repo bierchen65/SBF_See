@@ -451,12 +451,8 @@
   },
   {
     "id": 91,
-    "question": "Welches Fahrzeug führt diese Lichter? [Maschinenfahrzeug in Fahrt von weniger als 50 m Länge] [Maschinenfahrzeug in Fahrt von weniger als 50 m Länge]",
+    "question": "Welches Fahrzeug führt diese Lichter?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-91-gif.gif?__blob=normal&v=1",
-        "title": "Maschinenfahrzeug in Fahrt von weniger als 50 m Länge"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-91-gif.gif?__blob=normal&v=1",
         "title": "Maschinenfahrzeug in Fahrt von weniger als 50 m Länge"
@@ -485,12 +481,8 @@
   },
   {
     "id": 92,
-    "question": "Welches Fahrzeug muss diese Lichter führen? [Maschinenfahrzeug in Fahrt von 50 und mehr Meter Länge] [Maschinenfahrzeug in Fahrt von 50 und mehr Meter Länge]",
+    "question": "Welches Fahrzeug muss diese Lichter führen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-92-gif.gif?__blob=normal&v=1",
-        "title": "Maschinenfahrzeug in Fahrt von 50 und mehr Meter Länge"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-92-gif.gif?__blob=normal&v=1",
         "title": "Maschinenfahrzeug in Fahrt von 50 und mehr Meter Länge"
@@ -519,12 +511,8 @@
   },
   {
     "id": 93,
-    "question": "Welches Fahrzeug führt diese Lichter? [Manövrierbehinderter Schleppverband in Fahrt von 200 m Länge oder weniger] [Manövrierbehinderter Schleppverband in Fahrt von 200 m Länge oder weniger]",
+    "question": "Welches Fahrzeug führt diese Lichter?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-93-gif.gif?__blob=normal&v=1",
-        "title": "Manövrierbehinderter Schleppverband in Fahrt von 200 m Länge oder weniger"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-93-gif.gif?__blob=normal&v=1",
         "title": "Manövrierbehinderter Schleppverband in Fahrt von 200 m Länge oder weniger"
@@ -553,12 +541,8 @@
   },
   {
     "id": 94,
-    "question": "Welches Fahrzeug führt diese Lichter? [Manövrierbehinderter Schleppverband in Fahrt von mehr als 200 m Länge] [Manövrierbehinderter Schleppverband in Fahrt von mehr als 200 m Länge]",
+    "question": "Welches Fahrzeug führt diese Lichter?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-94-gif.gif?__blob=normal&v=1",
-        "title": "Manövrierbehinderter Schleppverband in Fahrt von mehr als 200 m Länge"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-94-gif.gif?__blob=normal&v=1",
         "title": "Manövrierbehinderter Schleppverband in Fahrt von mehr als 200 m Länge"
@@ -637,12 +621,8 @@
   },
   {
     "id": 97,
-    "question": "Welches Fahrzeug führt diese Lichter? [Ein manövrierunfähiges Fahrzeug in Fahrt] [Ein manövrierunfähiges Fahrzeug in Fahrt]",
+    "question": "Welches Fahrzeug führt diese Lichter?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-97-gif.gif?__blob=normal&v=1",
-        "title": "Ein manövrierunfähiges Fahrzeug in Fahrt"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-97-gif.gif?__blob=normal&v=1",
         "title": "Ein manövrierunfähiges Fahrzeug in Fahrt"
@@ -671,12 +651,8 @@
   },
   {
     "id": 98,
-    "question": "Welches Fahrzeug führt diese Lichter? [Ein manövrierunfähiges Fahrzeug mit Fahrt durch das Wasser] [Ein manövrierunfähiges Fahrzeug mit Fahrt durch das Wasser]",
+    "question": "Welches Fahrzeug führt diese Lichter?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-98-gif.gif?__blob=normal&v=1",
-        "title": "Ein manövrierunfähiges Fahrzeug mit Fahrt durch das Wasser"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-98-gif.gif?__blob=normal&v=1",
         "title": "Ein manövrierunfähiges Fahrzeug mit Fahrt durch das Wasser"
@@ -705,12 +681,8 @@
   },
   {
     "id": 99,
-    "question": "Welches Fahrzeug führt diese Signalkörper? [Ein manövrierunfähiges Fahrzeug] [Ein manövrierunfähiges Fahrzeug]",
+    "question": "Welches Fahrzeug führt diese Signalkörper?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Signalkoerper-Frage-99-gif.gif?__blob=normal&v=1",
-        "title": "Ein manövrierunfähiges Fahrzeug"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Signalkoerper-Frage-99-gif.gif?__blob=normal&v=1",
         "title": "Ein manövrierunfähiges Fahrzeug"
@@ -789,12 +761,8 @@
   },
   {
     "id": 102,
-    "question": "Welches Fahrzeug führt diese Lichter? [Ein manövrierbehindertes Fahrzeug in Fahrt] [Ein manövrierbehindertes Fahrzeug in Fahrt]",
+    "question": "Welches Fahrzeug führt diese Lichter?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-102-gif.gif?__blob=normal&v=1",
-        "title": "Ein manövrierbehindertes Fahrzeug in Fahrt"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-102-gif.gif?__blob=normal&v=1",
         "title": "Ein manövrierbehindertes Fahrzeug in Fahrt"
@@ -823,12 +791,8 @@
   },
   {
     "id": 103,
-    "question": "Welches Fahrzeug muss diese Lichter führen? [Ein manövrierbehindertes Fahrzeug mit Fahrt durch das Wasser von 50 und mehr Meter Länge] [Ein manövrierbehindertes Fahrzeug mit Fahrt durch das Wasser von 50 und mehr Meter Länge]",
+    "question": "Welches Fahrzeug muss diese Lichter führen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-103-gif.gif?__blob=normal&v=1",
-        "title": "Ein manövrierbehindertes Fahrzeug mit Fahrt durch das Wasser von 50 und mehr Meter Länge"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-103-gif.gif?__blob=normal&v=1",
         "title": "Ein manövrierbehindertes Fahrzeug mit Fahrt durch das Wasser von 50 und mehr Meter Länge"
@@ -857,12 +821,8 @@
   },
   {
     "id": 104,
-    "question": "Welches Fahrzeug führt diese Signalkörper? [Ein manövrierbehindertes Fahrzeug] [Ein manövrierbehindertes Fahrzeug]",
+    "question": "Welches Fahrzeug führt diese Signalkörper?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Signalkoerper-Frage-104-gif.gif?__blob=normal&v=1",
-        "title": "Ein manövrierbehindertes Fahrzeug"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Signalkoerper-Frage-104-gif.gif?__blob=normal&v=1",
         "title": "Ein manövrierbehindertes Fahrzeug"
@@ -891,12 +851,8 @@
   },
   {
     "id": 105,
-    "question": "Welches Fahrzeug führt diese Lichter? [Ein Grundsitzer von weniger als 50 m Länge] [Ein Grundsitzer von weniger als 50 m Länge]",
+    "question": "Welches Fahrzeug führt diese Lichter?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-105-gif.gif?__blob=normal&v=1",
-        "title": "Ein Grundsitzer von weniger als 50 m Länge"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-105-gif.gif?__blob=normal&v=1",
         "title": "Ein Grundsitzer von weniger als 50 m Länge"
@@ -925,12 +881,8 @@
   },
   {
     "id": 106,
-    "question": "Welches Fahrzeug führt diese Signalkörper? [Ein Grundsitzer] [Ein Grundsitzer]",
+    "question": "Welches Fahrzeug führt diese Signalkörper?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Signalkoerper-Frage-106-gif.gif?__blob=normal&v=1",
-        "title": "Ein Grundsitzer"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Signalkoerper-Frage-106-gif.gif?__blob=normal&v=1",
         "title": "Ein Grundsitzer"
@@ -959,12 +911,8 @@
   },
   {
     "id": 107,
-    "question": "Welches Fahrzeug führt diese Lichter? [Ein Grundsitzer von 50 und mehr Meter Länge] [Ein Grundsitzer von 50 und mehr Meter Länge]",
+    "question": "Welches Fahrzeug führt diese Lichter?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-107-gif.gif?__blob=normal&v=1",
-        "title": "Ein Grundsitzer von 50 und mehr Meter Länge"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-107-gif.gif?__blob=normal&v=1",
         "title": "Ein Grundsitzer von 50 und mehr Meter Länge"
@@ -993,12 +941,8 @@
   },
   {
     "id": 108,
-    "question": "Welches Fahrzeug muss diese Lichter führen? [Ein tiefgangbehindertes Fahrzeug von 50 und mehr Meter Länge in Fahrt] [Ein tiefgangbehindertes Fahrzeug von 50 und mehr Meter Länge in Fahrt]",
+    "question": "Welches Fahrzeug muss diese Lichter führen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-108-gif.gif?__blob=normal&v=1",
-        "title": "Ein tiefgangbehindertes Fahrzeug von 50 und mehr Meter Länge in Fahrt"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-108-gif.gif?__blob=normal&v=1",
         "title": "Ein tiefgangbehindertes Fahrzeug von 50 und mehr Meter Länge in Fahrt"
@@ -1027,12 +971,8 @@
   },
   {
     "id": 109,
-    "question": "Welches Fahrzeug führt diese Signalkörper? [Ein tiefgangbehindertes Fahrzeug in Fahrt] [Ein tiefgangbehindertes Fahrzeug in Fahrt]",
+    "question": "Welches Fahrzeug führt diese Signalkörper?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Signalkoerper-Frage-109-gif.gif?__blob=normal&v=1",
-        "title": "Ein tiefgangbehindertes Fahrzeug in Fahrt"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Signalkoerper-Frage-109-gif.gif?__blob=normal&v=1",
         "title": "Ein tiefgangbehindertes Fahrzeug in Fahrt"
@@ -1061,12 +1001,8 @@
   },
   {
     "id": 110,
-    "question": "Welches Fahrzeug muss diese Lichter führen? [Ein fischender Trawler (Fischereifahrzeug) mit Fahrt durch das Wasser von 50 und mehr Meter Länge] [Ein fischender Trawler (Fischereifahrzeug) mit Fahrt durch das Wasser von 50 und mehr Meter Länge]",
+    "question": "Welches Fahrzeug muss diese Lichter führen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-110-gif.gif?__blob=normal&v=1",
-        "title": "Ein fischender Trawler (Fischereifahrzeug) mit Fahrt durch das Wasser von 50 und mehr Meter Länge"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-110-gif.gif?__blob=normal&v=1",
         "title": "Ein fischender Trawler (Fischereifahrzeug) mit Fahrt durch das Wasser von 50 und mehr Meter Länge"
@@ -1095,12 +1031,8 @@
   },
   {
     "id": 111,
-    "question": "Welches Fahrzeug führt diese Lichter? [Ein fischendes Fahrzeug in Fahrt oder vor Anker, das nicht trawlt, z. B. Treibnetzfischer] [Ein fischendes Fahrzeug in Fahrt oder vor Anker, das nicht trawlt, z. B. Treibnetzfischer]",
+    "question": "Welches Fahrzeug führt diese Lichter?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-111-gif.gif?__blob=normal&v=1",
-        "title": "Ein fischendes Fahrzeug in Fahrt oder vor Anker, das nicht trawlt, z. B. Treibnetzfischer"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-111-gif.gif?__blob=normal&v=1",
         "title": "Ein fischendes Fahrzeug in Fahrt oder vor Anker, das nicht trawlt, z. B. Treibnetzfischer"
@@ -1129,12 +1061,8 @@
   },
   {
     "id": 112,
-    "question": "Welches Fahrzeug führt diese Signalkörper? [Ein fischendes Fahrzeug in Fahrt oder vor Anker] [Ein fischendes Fahrzeug in Fahrt oder vor Anker]",
+    "question": "Welches Fahrzeug führt diese Signalkörper?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Signalkoerper-Frage-112-gif.gif?__blob=normal&v=1",
-        "title": "Ein fischendes Fahrzeug in Fahrt oder vor Anker"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Signalkoerper-Frage-112-gif.gif?__blob=normal&v=1",
         "title": "Ein fischendes Fahrzeug in Fahrt oder vor Anker"
@@ -1213,12 +1141,8 @@
   },
   {
     "id": 115,
-    "question": "Welches Fahrzeug muss diese Lichter führen? [Ein vor Anker liegendes Fahrzeug von 100 und mehr Meter Länge] [Ein vor Anker liegendes Fahrzeug von 100 und mehr Meter Länge]",
+    "question": "Welches Fahrzeug muss diese Lichter führen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-115-gif.gif?__blob=normal&v=1",
-        "title": "Ein vor Anker liegendes Fahrzeug von 100 und mehr Meter Länge"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Lichter-Frage-115-gif.gif?__blob=normal&v=1",
         "title": "Ein vor Anker liegendes Fahrzeug von 100 und mehr Meter Länge"
@@ -1247,12 +1171,8 @@
   },
   {
     "id": 116,
-    "question": "Sie hören bei verminderter Sicht mindestens alle zwei Minuten einen langen Ton mit der Pfeife ( [Ein langer Ton mit der Pfeife] [Ein langer Ton mit der Pfeife]",
+    "question": "Sie hören bei verminderter Sicht mindestens alle zwei Minuten einen langen Ton mit der Pfeife (",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-II/Schallsignal-11.gif?__blob=normal&v=1",
-        "title": "Ein langer Ton mit der Pfeife"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-II/Schallsignal-11.gif?__blob=normal&v=1",
         "title": "Ein langer Ton mit der Pfeife"
@@ -1281,12 +1201,8 @@
   },
   {
     "id": 117,
-    "question": "Sie hören bei verminderter Sicht mindestens alle zwei Minuten zwei aufeinander folgende lange Töne mit der Pfeife ( [Zwei aufeinander folgende lange Töne mit der Pfeife] [Zwei aufeinander folgende lange Töne mit der Pfeife]",
+    "question": "Sie hören bei verminderter Sicht mindestens alle zwei Minuten zwei aufeinander folgende lange Töne mit der Pfeife (",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-II/Schallsignal-122.gif?__blob=normal&v=1",
-        "title": "Zwei aufeinander folgende lange Töne mit der Pfeife"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-II/Schallsignal-122.gif?__blob=normal&v=1",
         "title": "Zwei aufeinander folgende lange Töne mit der Pfeife"
@@ -1315,12 +1231,8 @@
   },
   {
     "id": 118,
-    "question": "Welche Fahrzeuge geben bei verminderter Sicht mindestens alle zwei Minuten drei aufeinander folgende Töne mit der Pfeife, und zwar lang, kurz, kurz [Mindestens alle zwei Minuten drei aufeinander folgende Töne mit der Pfeife, und zwar lang, kurz, kurz] [Mindestens alle zwei Minuten drei aufeinander folgende Töne mit der Pfeife, und zwar lang, kurz, kurz]",
+    "question": "Welche Fahrzeuge geben bei verminderter Sicht mindestens alle zwei Minuten drei aufeinander folgende Töne mit der Pfeife, und zwar lang, kurz, kurz",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-Frage-118-gif.gif?__blob=normal&v=1",
-        "title": "Mindestens alle zwei Minuten drei aufeinander folgende Töne mit der Pfeife, und zwar lang, kurz, kurz"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-Frage-118-gif.gif?__blob=normal&v=1",
         "title": "Mindestens alle zwei Minuten drei aufeinander folgende Töne mit der Pfeife, und zwar lang, kurz, kurz"
@@ -1349,19 +1261,11 @@
   },
   {
     "id": 119,
-    "question": "Welches Fahrzeug gibt bei verminderter Sicht - im Anschluss an das Signal: lang, kurz, kurz [Mindestens alle zwei Minuten drei aufeinander folgende Töne mit der Pfeife, und zwar lang, kurz, kurz] [Mindestens alle zwei Minuten drei aufeinander folgende Töne mit der Pfeife, und zwar lang, kurz, kurz] [Vier aufeinander folgende Töne mit der Pfeife, und zwar lang, kurz, kurz, kurz] [Vier aufeinander folgende Töne mit der Pfeife, und zwar lang, kurz, kurz, kurz]",
+    "question": "Welches Fahrzeug gibt bei verminderter Sicht - im Anschluss an das Signal: lang, kurz, kurz",
     "images": [
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-Frage-118-gif.gif?__blob=normal&v=1",
         "title": "Mindestens alle zwei Minuten drei aufeinander folgende Töne mit der Pfeife, und zwar lang, kurz, kurz"
-      },
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-Frage-118-gif.gif?__blob=normal&v=1",
-        "title": "Mindestens alle zwei Minuten drei aufeinander folgende Töne mit der Pfeife, und zwar lang, kurz, kurz"
-      },
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-Frage-119-gif.gif?__blob=normal&v=1",
-        "title": "Vier aufeinander folgende Töne mit der Pfeife, und zwar lang, kurz, kurz, kurz"
       },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-Frage-119-gif.gif?__blob=normal&v=1",
@@ -1441,12 +1345,8 @@
   },
   {
     "id": 122,
-    "question": "Welches Fahrzeug gibt bei verminderter Sicht mindestens jede Minute etwa 5 Sekunden lang rasches Läuten der Glocke? [Ein Fahrzeug vor Anker von weniger als 100 m Länge] [Ein Fahrzeug vor Anker von weniger als 100 m Länge]",
+    "question": "Welches Fahrzeug gibt bei verminderter Sicht mindestens jede Minute etwa 5 Sekunden lang rasches Läuten der Glocke?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-Frage-122-gif.gif?__blob=normal&v=1",
-        "title": "Ein Fahrzeug vor Anker von weniger als 100 m Länge"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-Frage-122-gif.gif?__blob=normal&v=1",
         "title": "Ein Fahrzeug vor Anker von weniger als 100 m Länge"
@@ -1475,19 +1375,11 @@
   },
   {
     "id": 123,
-    "question": "Welches Fahrzeug gibt bei verminderter Sicht mindestens jede Minute etwa 5 Sekunden lang rasches Läuten der Glocke und unmittelbar danach ungefähr 5 Sekunden lang rasch den Gong schlagen? [Ein Fahrzeug vor Anker von weniger als 100 m Länge] [Ein Fahrzeug vor Anker von weniger als 100 m Länge] [Ein Fahrzeug vor Anker von 100 und mehr Meter Länge] [Ein Fahrzeug vor Anker von 100 und mehr Meter Länge]",
+    "question": "Welches Fahrzeug gibt bei verminderter Sicht mindestens jede Minute etwa 5 Sekunden lang rasches Läuten der Glocke und unmittelbar danach ungefähr 5 Sekunden lang rasch den Gong schlagen?",
     "images": [
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-Frage-122-gif.gif?__blob=normal&v=1",
         "title": "Ein Fahrzeug vor Anker von weniger als 100 m Länge"
-      },
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-Frage-122-gif.gif?__blob=normal&v=1",
-        "title": "Ein Fahrzeug vor Anker von weniger als 100 m Länge"
-      },
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-Frage-123-gif.gif?__blob=normal&v=1",
-        "title": "Ein Fahrzeug vor Anker von 100 und mehr Meter Länge"
       },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-Frage-123-gif.gif?__blob=normal&v=1",
@@ -1742,12 +1634,8 @@
   },
   {
     "id": 133,
-    "question": "Wie muss man sich gegenüber diesem Fahrzeug verhalten? [Die sichere Durchfahrt des Fahrzeugs darf nicht behindert werden] [Die sichere Durchfahrt des Fahrzeugs darf nicht behindert werden]",
+    "question": "Wie muss man sich gegenüber diesem Fahrzeug verhalten?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Fahrzeug-Frage-133.gif?__blob=normal&v=1",
-        "title": "Die sichere Durchfahrt des Fahrzeugs darf nicht behindert werden"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Fahrzeug-Frage-133.gif?__blob=normal&v=1",
         "title": "Die sichere Durchfahrt des Fahrzeugs darf nicht behindert werden"
@@ -1776,12 +1664,8 @@
   },
   {
     "id": 134,
-    "question": "Wie muss man sich gegenüber diesem Fahrzeug verhalten? [Die sichere Durchfahrt des Fahrzeugs darf nicht behindert werden] [Die sichere Durchfahrt des Fahrzeugs darf nicht behindert werden]",
+    "question": "Wie muss man sich gegenüber diesem Fahrzeug verhalten?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Fahrzeug-Frage-134-gif.gif?__blob=normal&v=1",
-        "title": "Die sichere Durchfahrt des Fahrzeugs darf nicht behindert werden"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Fahrzeug-Frage-134-gif.gif?__blob=normal&v=1",
         "title": "Die sichere Durchfahrt des Fahrzeugs darf nicht behindert werden"
@@ -1935,12 +1819,8 @@
   },
   {
     "id": 140,
-    "question": "Welche Bedeutung hat folgendes Schallsignal?(mindestens [Ein ausweichpflichtiges Fahrzeug wird auf seine Ausweichpflicht aufmerksam gemacht] [Ein ausweichpflichtiges Fahrzeug wird auf seine Ausweichpflicht aufmerksam gemacht]",
+    "question": "Welche Bedeutung hat folgendes Schallsignal?(mindestens",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-Frage-140-gif.gif?__blob=normal&v=1",
-        "title": "Ein ausweichpflichtiges Fahrzeug wird auf seine Ausweichpflicht aufmerksam gemacht"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-Frage-140-gif.gif?__blob=normal&v=1",
         "title": "Ein ausweichpflichtiges Fahrzeug wird auf seine Ausweichpflicht aufmerksam gemacht"
@@ -1969,12 +1849,8 @@
   },
   {
     "id": 141,
-    "question": "Welche Bedeutung hat folgendes Schallsignal? [Ein Ankerlieger macht ein sich näherndes Fahrzeug auf eine gefährliche Annäherung aufmerksam] [Ein Ankerlieger macht ein sich näherndes Fahrzeug auf eine gefährliche Annäherung aufmerksam]",
+    "question": "Welche Bedeutung hat folgendes Schallsignal?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-d-Frage-120-gif.gif?__blob=normal&v=1",
-        "title": "Ein Ankerlieger macht ein sich näherndes Fahrzeug auf eine gefährliche Annäherung aufmerksam"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-d-Frage-120-gif.gif?__blob=normal&v=1",
         "title": "Ein Ankerlieger macht ein sich näherndes Fahrzeug auf eine gefährliche Annäherung aufmerksam"
@@ -2153,12 +2029,8 @@
   },
   {
     "id": 148,
-    "question": "Was ist das für ein Fahrzeug und was ist zu beachten? [Ein manövrierbehindertes Fahrzeug, das baggert oder Unterwasserarbeiten ausführt und dabei die Schifffahrt behindert. Es ist an der Seite zu passieren, an der zwei schwarze Rhomben senkrecht übereina] [Ein manövrierbehindertes Fahrzeug, das baggert oder Unterwasserarbeiten ausführt und dabei die Schifffahrt behindert. Es ist an der Seite zu passieren, an der zwei schwarze Rhomben senkrecht übereina]",
+    "question": "Was ist das für ein Fahrzeug und was ist zu beachten?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Fahrzeug-Frage-148-gif.gif?__blob=normal&v=1",
-        "title": "Ein manövrierbehindertes Fahrzeug, das baggert oder Unterwasserarbeiten ausführt und dabei die Schifffahrt behindert. Es ist an der Seite zu passieren, an der zwei schwarze Rhomben senkrecht übereina"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Fahrzeug-Frage-148-gif.gif?__blob=normal&v=1",
         "title": "Ein manövrierbehindertes Fahrzeug, das baggert oder Unterwasserarbeiten ausführt und dabei die Schifffahrt behindert. Es ist an der Seite zu passieren, an der zwei schwarze Rhomben senkrecht übereina"
@@ -2187,12 +2059,8 @@
   },
   {
     "id": 149,
-    "question": "Was ist das für ein Fahrzeug und was ist zu beachten? [Ein manövrierbehindertes Fahrzeug mit Fahrt durchs Wasser, das baggert oder Unterwasserarbeiten ausführt und dabei die Schifffahrt nicht behindert. Es ist an der Seite zu passieren, die in Fahrtricht] [Ein manövrierbehindertes Fahrzeug mit Fahrt durchs Wasser, das baggert oder Unterwasserarbeiten ausführt und dabei die Schifffahrt nicht behindert. Es ist an der Seite zu passieren, die in Fahrtricht]",
+    "question": "Was ist das für ein Fahrzeug und was ist zu beachten?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Fahrzeug-Frage-149-gif.gif?__blob=normal&v=1",
-        "title": "Ein manövrierbehindertes Fahrzeug mit Fahrt durchs Wasser, das baggert oder Unterwasserarbeiten ausführt und dabei die Schifffahrt nicht behindert. Es ist an der Seite zu passieren, die in Fahrtricht"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Fahrzeug-Frage-149-gif.gif?__blob=normal&v=1",
         "title": "Ein manövrierbehindertes Fahrzeug mit Fahrt durchs Wasser, das baggert oder Unterwasserarbeiten ausführt und dabei die Schifffahrt nicht behindert. Es ist an der Seite zu passieren, die in Fahrtricht"
@@ -2221,12 +2089,8 @@
   },
   {
     "id": 150,
-    "question": "Was ist das für ein Fahrzeug und was ist zu beachten? [Ein manövrierbehindertes Fahrzeug ohne Fahrt durchs Wasser, das beggert oder Unterwasserarbeiten ausführt und dabei die Schifffahrt behindert. Es ist an der Seite zu passieren, an der zwei grüne Rund] [Ein manövrierbehindertes Fahrzeug ohne Fahrt durchs Wasser, das beggert oder Unterwasserarbeiten ausführt und dabei die Schifffahrt behindert. Es ist an der Seite zu passieren, an der zwei grüne Rund]",
+    "question": "Was ist das für ein Fahrzeug und was ist zu beachten?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Fahrzeug-Frage-150-gif.gif?__blob=normal&v=1",
-        "title": "Ein manövrierbehindertes Fahrzeug ohne Fahrt durchs Wasser, das beggert oder Unterwasserarbeiten ausführt und dabei die Schifffahrt behindert. Es ist an der Seite zu passieren, an der zwei grüne Rund"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Fahrzeug-Frage-150-gif.gif?__blob=normal&v=1",
         "title": "Ein manövrierbehindertes Fahrzeug ohne Fahrt durchs Wasser, das beggert oder Unterwasserarbeiten ausführt und dabei die Schifffahrt behindert. Es ist an der Seite zu passieren, an der zwei grüne Rund"
@@ -2255,12 +2119,8 @@
   },
   {
     "id": 151,
-    "question": "Was ist das für ein Fahrzeug und was ist zu beachten? [Fahrzeug mit geführlichen Gütern, Abstand halten, Rauchen und offenes Feuer verboten] [Fahrzeug mit geführlichen Gütern, Abstand halten, Rauchen und offenes Feuer verboten]",
+    "question": "Was ist das für ein Fahrzeug und was ist zu beachten?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Fahrzeug-Frage-151-gif.gif?__blob=normal&v=1",
-        "title": "Fahrzeug mit geführlichen Gütern, Abstand halten, Rauchen und offenes Feuer verboten"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Fahrzeug-Frage-151-gif.gif?__blob=normal&v=1",
         "title": "Fahrzeug mit geführlichen Gütern, Abstand halten, Rauchen und offenes Feuer verboten"
@@ -2339,12 +2199,8 @@
   },
   {
     "id": 154,
-    "question": "Was ist das für ein Fahrzeug und was ist zu beachten? [Fahrzeug des öffentlichen Dienstes im Einsatz. Es darf von den Verkehrsvorschriften abweichen] [Fahrzeug des öffentlichen Dienstes im Einsatz. Es darf von den Verkehrsvorschriften abweichen]",
+    "question": "Was ist das für ein Fahrzeug und was ist zu beachten?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Fahrzeug-Frage-154-gif.gif?__blob=normal&v=1",
-        "title": "Fahrzeug des öffentlichen Dienstes im Einsatz. Es darf von den Verkehrsvorschriften abweichen"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Fahrzeug-Frage-154-gif.gif?__blob=normal&v=1",
         "title": "Fahrzeug des öffentlichen Dienstes im Einsatz. Es darf von den Verkehrsvorschriften abweichen"
@@ -2548,12 +2404,8 @@
   },
   {
     "id": 162,
-    "question": "Welche Bedeutung hat folgendes Schallsignal? [Allgemeines \"Gefahr- und Warnsignal\"] [Allgemeines \"Gefahr- und Warnsignal\"]",
+    "question": "Welche Bedeutung hat folgendes Schallsignal?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-Frage-162-gif.gif?__blob=normal&v=1",
-        "title": "Allgemeines \"Gefahr- und Warnsignal\""
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-Frage-162-gif.gif?__blob=normal&v=1",
         "title": "Allgemeines \"Gefahr- und Warnsignal\""
@@ -2907,12 +2759,8 @@
   },
   {
     "id": 176,
-    "question": "Welche Bedeutung hat folgendes Tafelzeichen? [Gebotszeichen B.6 - Gebot, die angegebene Geschwindigkeit (in km/h) nicht zu überschreiten] [Gebotszeichen B.6 - Gebot, die angegebene Geschwindigkeit (in km/h) nicht zu überschreiten]",
+    "question": "Welche Bedeutung hat folgendes Tafelzeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Gebotszeichen-B06.gif?__blob=normal&v=1",
-        "title": "Gebotszeichen B.6 - Gebot, die angegebene Geschwindigkeit (in km/h) nicht zu überschreiten"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Gebotszeichen-B06.gif?__blob=normal&v=1",
         "title": "Gebotszeichen B.6 - Gebot, die angegebene Geschwindigkeit (in km/h) nicht zu überschreiten"
@@ -2941,18 +2789,10 @@
   },
   {
     "id": 177,
-    "question": "Welche Bedeutung haben folgende Sichtzeichen? [Schutzbedürftige Anlage] [Schutzbedürftige Anlage] [Schutzbedürftige Anlage] [Schutzbedürftige Anlage]",
+    "question": "Welche Bedeutung haben folgende Sichtzeichen?",
     "images": [
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A04b.gif?__blob=normal&v=1",
-        "title": "Schutzbedürftige Anlage"
-      },
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A04b.gif?__blob=normal&v=1",
-        "title": "Schutzbedürftige Anlage"
-      },
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A04c.gif?__blob=normal&v=1",
         "title": "Schutzbedürftige Anlage"
       },
       {
@@ -2983,12 +2823,8 @@
   },
   {
     "id": 178,
-    "question": "Welche Bedeutung hat folgendes Schallsignal und was ist zu beachten? [Brücke, Sperrwerk, Schleuse kann vorübergehend nicht geöffnet werden; Fahrt unterbrechen, Freigabe abwarten] [Brücke, Sperrwerk, Schleuse kann vorübergehend nicht geöffnet werden; Fahrt unterbrechen, Freigabe abwarten]",
+    "question": "Welche Bedeutung hat folgendes Schallsignal und was ist zu beachten?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-Frage-178-gif.gif?__blob=normal&v=1",
-        "title": "Brücke, Sperrwerk, Schleuse kann vorübergehend nicht geöffnet werden; Fahrt unterbrechen, Freigabe abwarten"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-Frage-178-gif.gif?__blob=normal&v=1",
         "title": "Brücke, Sperrwerk, Schleuse kann vorübergehend nicht geöffnet werden; Fahrt unterbrechen, Freigabe abwarten"
@@ -3017,12 +2853,8 @@
   },
   {
     "id": 179,
-    "question": "Welche Bedeutung hat folgendes Sichtzeichen? [Geschwindigkeit von 8 km/h Fahrt durch das Wasser, die innerhalb eines Bereiches von 500 m von der jeweiligen Uferlinie wegen Badebetriebs nicht überschritten werden darf] [Geschwindigkeit von 8 km/h Fahrt durch das Wasser, die innerhalb eines Bereiches von 500 m von der jeweiligen Uferlinie wegen Badebetriebs nicht überschritten werden darf]",
+    "question": "Welche Bedeutung hat folgendes Sichtzeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A05.gif?__blob=normal&v=1",
-        "title": "Geschwindigkeit von 8 km/h Fahrt durch das Wasser, die innerhalb eines Bereiches von 500 m von der jeweiligen Uferlinie wegen Badebetriebs nicht überschritten werden darf"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A05.gif?__blob=normal&v=1",
         "title": "Geschwindigkeit von 8 km/h Fahrt durch das Wasser, die innerhalb eines Bereiches von 500 m von der jeweiligen Uferlinie wegen Badebetriebs nicht überschritten werden darf"
@@ -3051,12 +2883,8 @@
   },
   {
     "id": 180,
-    "question": "Welche Bedeutung hat folgendes Schifffahrtszeichen? [Gesperrt für alle Maschinenfahrzeuge und Wassermotorräder wegen Badebetriebs] [Gesperrt für alle Maschinenfahrzeuge und Wassermotorräder wegen Badebetriebs]",
+    "question": "Welche Bedeutung hat folgendes Schifffahrtszeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A17aa.gif?__blob=normal&v=1",
-        "title": "Gesperrt für alle Maschinenfahrzeuge und Wassermotorräder wegen Badebetriebs"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A17aa.gif?__blob=normal&v=1",
         "title": "Gesperrt für alle Maschinenfahrzeuge und Wassermotorräder wegen Badebetriebs"
@@ -3110,12 +2938,8 @@
   },
   {
     "id": 182,
-    "question": "Welche Bedeutung hat folgendes Schifffahrtszeichen? [Kennzeichnung von besonderen Gebieten und Stellen] [Kennzeichnung von besonderen Gebieten und Stellen]",
+    "question": "Welche Bedeutung hat folgendes Schifffahrtszeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schifffahrtszeichen-Frage-182-gif.gif?__blob=normal&v=1",
-        "title": "Kennzeichnung von besonderen Gebieten und Stellen"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schifffahrtszeichen-Frage-182-gif.gif?__blob=normal&v=1",
         "title": "Kennzeichnung von besonderen Gebieten und Stellen"
@@ -3169,26 +2993,14 @@
   },
   {
     "id": 184,
-    "question": "Welche Bedeutung haben folgende Schifffahrtszeichen? [Sperrgebiet] [Sperrgebiet] [Sperrgebiet] [Sperrgebiet] [Sperrgebiet] [Sperrgebiet]",
+    "question": "Welche Bedeutung haben folgende Schifffahrtszeichen?",
     "images": [
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A17ba.gif?__blob=normal&v=1",
         "title": "Sperrgebiet"
       },
       {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A17ba.gif?__blob=normal&v=1",
-        "title": "Sperrgebiet"
-      },
-      {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A17bb.gif?__blob=normal&v=1",
-        "title": "Sperrgebiet"
-      },
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A17bb.gif?__blob=normal&v=1",
-        "title": "Sperrgebiet"
-      },
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A17bc.gif?__blob=normal&v=1",
         "title": "Sperrgebiet"
       },
       {
@@ -3219,12 +3031,8 @@
   },
   {
     "id": 185,
-    "question": "Welche Bedeutung hat folgendes Flaggensignal? [Anhalten] [Anhalten]",
+    "question": "Welche Bedeutung hat folgendes Flaggensignal?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Flaggensignal-Frage-185-gif.gif?__blob=normal&v=1",
-        "title": "Anhalten"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Flaggensignal-Frage-185-gif.gif?__blob=normal&v=1",
         "title": "Anhalten"
@@ -3253,12 +3061,8 @@
   },
   {
     "id": 186,
-    "question": "Welche Bedeutung hat folgendes Schallsignal? [Polizeifahrzeug fordert zum Anhalten auf] [Polizeifahrzeug fordert zum Anhalten auf]",
+    "question": "Welche Bedeutung hat folgendes Schallsignal?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-Frage-186-gif.gif?__blob=normal&v=1",
-        "title": "Polizeifahrzeug fordert zum Anhalten auf"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-Frage-186-gif.gif?__blob=normal&v=1",
         "title": "Polizeifahrzeug fordert zum Anhalten auf"
@@ -3287,18 +3091,10 @@
   },
   {
     "id": 187,
-    "question": "Welche Bedeutung haben folgende Sichtzeichen? [Dauernde Sperrung der Seeschifffahrtsstraße. Weiterfahrt verboten] [Dauernde Sperrung der Seeschifffahrtsstraße. Weiterfahrt verboten] [Dauernde Sperrung der Seeschifffahrtsstraße. Weiterfahrt verboten] [Dauernde Sperrung der Seeschifffahrtsstraße. Weiterfahrt verboten]",
+    "question": "Welche Bedeutung haben folgende Sichtzeichen?",
     "images": [
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Gebotszeichen-Frage-187.gif?__blob=normal&v=1",
-        "title": "Dauernde Sperrung der Seeschifffahrtsstraße. Weiterfahrt verboten"
-      },
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Gebotszeichen-Frage-187.gif?__blob=normal&v=1",
-        "title": "Dauernde Sperrung der Seeschifffahrtsstraße. Weiterfahrt verboten"
-      },
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Gebotszeichen-Frage-187-Nacht.gif?__blob=normal&v=1",
         "title": "Dauernde Sperrung der Seeschifffahrtsstraße. Weiterfahrt verboten"
       },
       {
@@ -3329,12 +3125,8 @@
   },
   {
     "id": 188,
-    "question": "Welche Bedeutung hat folgendes Schallsignal? [Sperrung der Seeschifffahrtsstraße, Weiterfahrt verboten] [Sperrung der Seeschifffahrtsstraße, Weiterfahrt verboten]",
+    "question": "Welche Bedeutung hat folgendes Schallsignal?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-Frage-188-gif.gif?__blob=normal&v=1",
-        "title": "Sperrung der Seeschifffahrtsstraße, Weiterfahrt verboten"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schallsignal-Frage-188-gif.gif?__blob=normal&v=1",
         "title": "Sperrung der Seeschifffahrtsstraße, Weiterfahrt verboten"
@@ -3363,18 +3155,10 @@
   },
   {
     "id": 189,
-    "question": "Welche Bedeutung haben folgende Sichtzeichen? [Außergewöhnliche Schiffahrtsbehinderung] [Außergewöhnliche Schiffahrtsbehinderung] [Außergewöhnliche Schiffahrtsbehinderung] [Außergewöhnliche Schiffahrtsbehinderung]",
+    "question": "Welche Bedeutung haben folgende Sichtzeichen?",
     "images": [
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Warnzeichen-B06-Tag.gif?__blob=normal&v=1",
-        "title": "Außergewöhnliche Schiffahrtsbehinderung"
-      },
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Warnzeichen-B06-Tag.gif?__blob=normal&v=1",
-        "title": "Außergewöhnliche Schiffahrtsbehinderung"
-      },
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Warnzeichen-B06-Nacht.gif?__blob=normal&v=1",
         "title": "Außergewöhnliche Schiffahrtsbehinderung"
       },
       {
@@ -3405,12 +3189,8 @@
   },
   {
     "id": 190,
-    "question": "Welche Bedeutung hat folgende Tonne? [Kennzeichnung der Mitte von Schifffahrtswegen] [Kennzeichnung der Mitte von Schifffahrtswegen]",
+    "question": "Welche Bedeutung hat folgende Tonne?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Tonne-Frage-190-gif.gif?__blob=normal&v=1",
-        "title": "Kennzeichnung der Mitte von Schifffahrtswegen"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Tonne-Frage-190-gif.gif?__blob=normal&v=1",
         "title": "Kennzeichnung der Mitte von Schifffahrtswegen"
@@ -3439,12 +3219,8 @@
   },
   {
     "id": 191,
-    "question": "Welche Bedeutung hat folgendes Schifffahrtszeichen? [Die Steuerbordseite des Fahrwassers] [Die Steuerbordseite des Fahrwassers]",
+    "question": "Welche Bedeutung hat folgendes Schifffahrtszeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schifffahrtszeichen-Frage-191-gif.gif?__blob=normal&v=1",
-        "title": "Die Steuerbordseite des Fahrwassers"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schifffahrtszeichen-Frage-191-gif.gif?__blob=normal&v=1",
         "title": "Die Steuerbordseite des Fahrwassers"
@@ -3473,12 +3249,8 @@
   },
   {
     "id": 192,
-    "question": "Welche Bedeutung hat folgendes Schifffahrtszeichen? [Die Backbordseite des Fahrwassers] [Die Backbordseite des Fahrwassers]",
+    "question": "Welche Bedeutung hat folgendes Schifffahrtszeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schifffahrtszeichen-Frage-192-gif.gif?__blob=normal&v=1",
-        "title": "Die Backbordseite des Fahrwassers"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schifffahrtszeichen-Frage-192-gif.gif?__blob=normal&v=1",
         "title": "Die Backbordseite des Fahrwassers"
@@ -3507,12 +3279,8 @@
   },
   {
     "id": 193,
-    "question": "Welche Bedeutung hat folgende(s) Tonne/Schifffahrtszeichen? [Die Steuerbordseite des Fahrwassers] [Die Steuerbordseite des Fahrwassers]",
+    "question": "Welche Bedeutung hat folgende(s) Tonne/Schifffahrtszeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schifffahrtszeichen-Frage-193-gif.gif?__blob=normal&v=1",
-        "title": "Die Steuerbordseite des Fahrwassers"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schifffahrtszeichen-Frage-193-gif.gif?__blob=normal&v=1",
         "title": "Die Steuerbordseite des Fahrwassers"
@@ -3541,12 +3309,8 @@
   },
   {
     "id": 194,
-    "question": "Welche Bedeutung hat folgende(s) Tonne/Schifffahrtszeichen? [Die Backbordseite des Fahrwassers] [Die Backbordseite des Fahrwassers]",
+    "question": "Welche Bedeutung hat folgende(s) Tonne/Schifffahrtszeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schifffahrtszeichen-Frage-194-gif.gif?__blob=normal&v=1",
-        "title": "Die Backbordseite des Fahrwassers"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Schifffahrtszeichen-Frage-194-gif.gif?__blob=normal&v=1",
         "title": "Die Backbordseite des Fahrwassers"
@@ -3575,12 +3339,8 @@
   },
   {
     "id": 195,
-    "question": "Welche Bedeutung hat folgende Tonne? [Steuerbordseite des durchgehenden Fahrwassers/Backbordseite des abzweigenden oder einmündenden Fahrwassers] [Steuerbordseite des durchgehenden Fahrwassers/Backbordseite des abzweigenden oder einmündenden Fahrwassers]",
+    "question": "Welche Bedeutung hat folgende Tonne?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Tonne-Frage-195-gif.gif?__blob=normal&v=1",
-        "title": "Steuerbordseite des durchgehenden Fahrwassers/Backbordseite des abzweigenden oder einmündenden Fahrwassers"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Tonne-Frage-195-gif.gif?__blob=normal&v=1",
         "title": "Steuerbordseite des durchgehenden Fahrwassers/Backbordseite des abzweigenden oder einmündenden Fahrwassers"
@@ -3609,12 +3369,8 @@
   },
   {
     "id": 196,
-    "question": "Welche Bedeutung hat folgende Tonne? [Backbordseite des durchgehenden Fahrwassers, Steuerbordseite des abzweigenden oder einmündenden Fahrwassers] [Backbordseite des durchgehenden Fahrwassers, Steuerbordseite des abzweigenden oder einmündenden Fahrwassers]",
+    "question": "Welche Bedeutung hat folgende Tonne?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Tonne-Frage-196-gif.gif?__blob=normal&v=1",
-        "title": "Backbordseite des durchgehenden Fahrwassers, Steuerbordseite des abzweigenden oder einmündenden Fahrwassers"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Tonne-Frage-196-gif.gif?__blob=normal&v=1",
         "title": "Backbordseite des durchgehenden Fahrwassers, Steuerbordseite des abzweigenden oder einmündenden Fahrwassers"
@@ -3718,12 +3474,8 @@
   },
   {
     "id": 200,
-    "question": "Welche Bedeutung hat folgendes Schifffahrtszeichen? [Kennzeichnung einer allgemeinen Gefahrenstelle, Nordquadrant] [Kennzeichnung einer allgemeinen Gefahrenstelle, Nordquadrant]",
+    "question": "Welche Bedeutung hat folgendes Schifffahrtszeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Warnzeichen-B15a.gif?__blob=normal&v=1",
-        "title": "Kennzeichnung einer allgemeinen Gefahrenstelle, Nordquadrant"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Warnzeichen-B15a.gif?__blob=normal&v=1",
         "title": "Kennzeichnung einer allgemeinen Gefahrenstelle, Nordquadrant"
@@ -3752,12 +3504,8 @@
   },
   {
     "id": 201,
-    "question": "Welche Bedeutung hat folgendes Schifffahrtszeichen? [Kennzeichnung einer allgemeinen Gefahrenstelle, Ostquadrant] [Kennzeichnung einer allgemeinen Gefahrenstelle, Ostquadrant]",
+    "question": "Welche Bedeutung hat folgendes Schifffahrtszeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Warnzeichen-B15b.gif?__blob=normal&v=1",
-        "title": "Kennzeichnung einer allgemeinen Gefahrenstelle, Ostquadrant"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Warnzeichen-B15b.gif?__blob=normal&v=1",
         "title": "Kennzeichnung einer allgemeinen Gefahrenstelle, Ostquadrant"
@@ -3786,12 +3534,8 @@
   },
   {
     "id": 202,
-    "question": "Welche Bedeutung hat folgendes Schifffahrtszeichen? [Kennzeichnung einer allgemeinen Gefahrenstelle, Südquadrant] [Kennzeichnung einer allgemeinen Gefahrenstelle, Südquadrant]",
+    "question": "Welche Bedeutung hat folgendes Schifffahrtszeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Warnzeichen-B15c.gif?__blob=normal&v=1",
-        "title": "Kennzeichnung einer allgemeinen Gefahrenstelle, Südquadrant"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Warnzeichen-B15c.gif?__blob=normal&v=1",
         "title": "Kennzeichnung einer allgemeinen Gefahrenstelle, Südquadrant"
@@ -3820,12 +3564,8 @@
   },
   {
     "id": 203,
-    "question": "Welche Bedeutung hat folgendes Schifffahrtszeichen? [Kennzeichnung einer allgemeinen Gefahrenstelle, Westquadrant] [Kennzeichnung einer allgemeinen Gefahrenstelle, Westquadrant]",
+    "question": "Welche Bedeutung hat folgendes Schifffahrtszeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Warnzeichen-B15d.gif?__blob=normal&v=1",
-        "title": "Kennzeichnung einer allgemeinen Gefahrenstelle, Westquadrant"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Warnzeichen-B15d.gif?__blob=normal&v=1",
         "title": "Kennzeichnung einer allgemeinen Gefahrenstelle, Westquadrant"
@@ -3854,12 +3594,8 @@
   },
   {
     "id": 204,
-    "question": "Welche Bedeutung hat das Feuer einer Leuchttonne mit folgender Kennung? [Kennzeichnung einer allgemeinen Gefahrenstelle, die nördlich zu passieren ist] [Kennzeichnung einer allgemeinen Gefahrenstelle, die nördlich zu passieren ist]",
+    "question": "Welche Bedeutung hat das Feuer einer Leuchttonne mit folgender Kennung?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Feuer-Frage-204-gif.gif?__blob=normal&v=1",
-        "title": "Kennzeichnung einer allgemeinen Gefahrenstelle, die nördlich zu passieren ist"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Feuer-Frage-204-gif.gif?__blob=normal&v=1",
         "title": "Kennzeichnung einer allgemeinen Gefahrenstelle, die nördlich zu passieren ist"
@@ -3888,12 +3624,8 @@
   },
   {
     "id": 205,
-    "question": "Welche Bedeutung hat das Feuer einer Leuchttonne mit folgender Kennung? [Kennzeichnung einer allgemeinen Gefahrenstelle, die östlich zu passieren ist] [Kennzeichnung einer allgemeinen Gefahrenstelle, die östlich zu passieren ist]",
+    "question": "Welche Bedeutung hat das Feuer einer Leuchttonne mit folgender Kennung?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Feuer-Frage-205-gif.gif?__blob=normal&v=1",
-        "title": "Kennzeichnung einer allgemeinen Gefahrenstelle, die östlich zu passieren ist"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Feuer-Frage-205-gif.gif?__blob=normal&v=1",
         "title": "Kennzeichnung einer allgemeinen Gefahrenstelle, die östlich zu passieren ist"
@@ -3922,12 +3654,8 @@
   },
   {
     "id": 206,
-    "question": "Welche Bedeutung hat das Feuer einer Leuchttonne mit folgender Kennung? [Kennzeichnung einer allgemeinen Gefahrenstelle, Südquadrant] [Kennzeichnung einer allgemeinen Gefahrenstelle, Südquadrant]",
+    "question": "Welche Bedeutung hat das Feuer einer Leuchttonne mit folgender Kennung?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Feuer-Frage-206-gif.gif?__blob=normal&v=1",
-        "title": "Kennzeichnung einer allgemeinen Gefahrenstelle, Südquadrant"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Feuer-Frage-206-gif.gif?__blob=normal&v=1",
         "title": "Kennzeichnung einer allgemeinen Gefahrenstelle, Südquadrant"
@@ -3956,12 +3684,8 @@
   },
   {
     "id": 207,
-    "question": "Welche Bedeutung hat das Feuer einer Leuchttonne mit folgender Kennung? [Kennzeichnung einer allgemeinen Gefahrenstelle, Westquadrant. Sie ist westlich zu passieren] [Kennzeichnung einer allgemeinen Gefahrenstelle, Westquadrant. Sie ist westlich zu passieren]",
+    "question": "Welche Bedeutung hat das Feuer einer Leuchttonne mit folgender Kennung?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Feuer-Frage-207-gif.gif?__blob=normal&v=1",
-        "title": "Kennzeichnung einer allgemeinen Gefahrenstelle, Westquadrant. Sie ist westlich zu passieren"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Feuer-Frage-207-gif.gif?__blob=normal&v=1",
         "title": "Kennzeichnung einer allgemeinen Gefahrenstelle, Westquadrant. Sie ist westlich zu passieren"
@@ -3990,12 +3714,8 @@
   },
   {
     "id": 208,
-    "question": "Was kennzeichnet eines der folgenden Schifffahrtszeichen und welches Verhalten wird gefordert? [Eine Einzelgefahrenstelle, die an allen Seiten passiert werden kann] [Eine Einzelgefahrenstelle, die an allen Seiten passiert werden kann]",
+    "question": "Was kennzeichnet eines der folgenden Schifffahrtszeichen und welches Verhalten wird gefordert?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Warnzeichen-B15e.gif?__blob=normal&v=1",
-        "title": "Eine Einzelgefahrenstelle, die an allen Seiten passiert werden kann"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Warnzeichen-B15e.gif?__blob=normal&v=1",
         "title": "Eine Einzelgefahrenstelle, die an allen Seiten passiert werden kann"
@@ -5299,12 +5019,8 @@
   },
   {
     "id": 260,
-    "question": "Was bedeutet folgendes Zeichen? [Wind aus Richtung Nordwest; Stärke: Bft. 3; wolkenlos] [Wind aus Richtung Nordwest; Stärke: Bft. 3; wolkenlos]",
+    "question": "Was bedeutet folgendes Zeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Zeichen-Frage-260-gif.gif?__blob=normal&v=1",
-        "title": "Wind aus Richtung Nordwest; Stärke: Bft. 3; wolkenlos"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Zeichen-Frage-260-gif.gif?__blob=normal&v=1",
         "title": "Wind aus Richtung Nordwest; Stärke: Bft. 3; wolkenlos"
@@ -5433,12 +5149,8 @@
   },
   {
     "id": 265,
-    "question": "Was zeigt die folgende Abbildung? [Abbildung eines Hochdruckgebietes auf der Nordhalbkugel, Isobaren mit Angabe des Luftdrucks in hPa] [Abbildung eines Hochdruckgebietes auf der Nordhalbkugel, Isobaren mit Angabe des Luftdrucks in hPa]",
+    "question": "Was zeigt die folgende Abbildung?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Abbildung-Frage-265.gif?__blob=normal&v=1",
-        "title": "Abbildung eines Hochdruckgebietes auf der Nordhalbkugel, Isobaren mit Angabe des Luftdrucks in hPa"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Abbildung-Frage-265.gif?__blob=normal&v=1",
         "title": "Abbildung eines Hochdruckgebietes auf der Nordhalbkugel, Isobaren mit Angabe des Luftdrucks in hPa"
@@ -5467,12 +5179,8 @@
   },
   {
     "id": 266,
-    "question": "Was zeigt die folgende Abbildung? [Abbildung eines Tiefdruckgebietes auf der Nordhalbkugel mit Warm- und Kaltfront, Isobaren mit Angabe des Luftdrucks in hPa, warme und kalte Luftströmung] [Abbildung eines Tiefdruckgebietes auf der Nordhalbkugel mit Warm- und Kaltfront, Isobaren mit Angabe des Luftdrucks in hPa, warme und kalte Luftströmung]",
+    "question": "Was zeigt die folgende Abbildung?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Abbildung-Frage-266.gif?__blob=normal&v=1",
-        "title": "Abbildung eines Tiefdruckgebietes auf der Nordhalbkugel mit Warm- und Kaltfront, Isobaren mit Angabe des Luftdrucks in hPa, warme und kalte Luftströmung"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Abbildung-Frage-266.gif?__blob=normal&v=1",
         "title": "Abbildung eines Tiefdruckgebietes auf der Nordhalbkugel mit Warm- und Kaltfront, Isobaren mit Angabe des Luftdrucks in hPa, warme und kalte Luftströmung"
@@ -5876,12 +5584,8 @@
   },
   {
     "id": 282,
-    "question": "Was bedeutet das folgende durch Licht oder Schallsignal gegebene Morsesignal? [Notsignal] [Notsignal]",
+    "question": "Was bedeutet das folgende durch Licht oder Schallsignal gegebene Morsesignal?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Notsignal-Frage-279-gif.gif?__blob=normal&v=1",
-        "title": "Notsignal"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Notsignal-Frage-279-gif.gif?__blob=normal&v=1",
         "title": "Notsignal"
@@ -5935,12 +5639,8 @@
   },
   {
     "id": 284,
-    "question": "Was bedeutet folgendes Flaggensignal? [Fahrzeug in Seenot] [Fahrzeug in Seenot]",
+    "question": "Was bedeutet folgendes Flaggensignal?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Flaggensignal-Frage-284-gif.gif?__blob=normal&v=1",
-        "title": "Fahrzeug in Seenot"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Flaggensignal-Frage-284-gif.gif?__blob=normal&v=1",
         "title": "Fahrzeug in Seenot"
@@ -5969,12 +5669,8 @@
   },
   {
     "id": 285,
-    "question": "Was bedeutet auf einem Schiff eines der folgenden Signale? [Fahrzeug in Seenot] [Fahrzeug in Seenot]",
+    "question": "Was bedeutet auf einem Schiff eines der folgenden Signale?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Signal-Frage-285-gif.gif?__blob=normal&v=1",
-        "title": "Fahrzeug in Seenot"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Signal-Frage-285-gif.gif?__blob=normal&v=1",
         "title": "Fahrzeug in Seenot"

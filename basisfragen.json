@@ -76,12 +76,8 @@
   },
   {
     "id": 4,
-    "question": "Wie lang ist die Dauer eines kurzen Tons ( [Ein kurzer Ton, Dauer etwa 1 Sekunde] [Ein kurzer Ton, Dauer etwa 1 Sekunde]",
+    "question": "Wie lang ist die Dauer eines kurzen Tons (",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-II/Schallsignal-723.gif?__blob=normal&v=1",
-        "title": "Ein kurzer Ton, Dauer etwa 1 Sekunde"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-II/Schallsignal-723.gif?__blob=normal&v=1",
         "title": "Ein kurzer Ton, Dauer etwa 1 Sekunde"
@@ -110,12 +106,8 @@
   },
   {
     "id": 5,
-    "question": "Wie lang ist die Dauer eines langen Tons ( [Ein langer Ton, Dauer etwa 4 - 6 Sekunden] [Ein langer Ton, Dauer etwa 4 - 6 Sekunden]",
+    "question": "Wie lang ist die Dauer eines langen Tons (",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-II/Schallsignal-728.gif?__blob=normal&v=1",
-        "title": "Ein langer Ton, Dauer etwa 4 - 6 Sekunden"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-II/Schallsignal-728.gif?__blob=normal&v=1",
         "title": "Ein langer Ton, Dauer etwa 4 - 6 Sekunden"
@@ -394,12 +386,8 @@
   },
   {
     "id": 16,
-    "question": "Welche Bedeutung hat folgendes Schallsignal? [Bleib-weg-Signal, Gefahrenbereich sofort verlassen] [Bleib-weg-Signal, Gefahrenbereich sofort verlassen]",
+    "question": "Welche Bedeutung hat folgendes Schallsignal?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Basisfragen/Schallzeichen-Frage-16.gif?__blob=normal&v=1",
-        "title": "Bleib-weg-Signal, Gefahrenbereich sofort verlassen"
-      },
       {
         "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Basisfragen/Schallzeichen-Frage-16.gif?__blob=normal&v=1",
         "title": "Bleib-weg-Signal, Gefahrenbereich sofort verlassen"
@@ -428,12 +416,8 @@
   },
   {
     "id": 17,
-    "question": "Welche Bedeutung hat folgendes Tafelzeichen? [Verbotszeichen A.2 - Überholverbot, allgemein] [Verbotszeichen A.2 - Überholverbot, allgemein]",
+    "question": "Welche Bedeutung hat folgendes Tafelzeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A02.gif?__blob=normal&v=1",
-        "title": "Verbotszeichen A.2 - Überholverbot, allgemein"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A02.gif?__blob=normal&v=1",
         "title": "Verbotszeichen A.2 - Überholverbot, allgemein"
@@ -462,12 +446,8 @@
   },
   {
     "id": 18,
-    "question": "Welche Bedeutung hat folgendes Tafelzeichen? [Verbotszeichen A.4 - Verbot des Begegnens und Überholverbot] [Verbotszeichen A.4 - Verbot des Begegnens und Überholverbot]",
+    "question": "Welche Bedeutung hat folgendes Tafelzeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A04.gif?__blob=normal&v=1",
-        "title": "Verbotszeichen A.4 - Verbot des Begegnens und Überholverbot"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A04.gif?__blob=normal&v=1",
         "title": "Verbotszeichen A.4 - Verbot des Begegnens und Überholverbot"
@@ -496,12 +476,8 @@
   },
   {
     "id": 19,
-    "question": "Welche Bedeutung hat folgendes Tafelzeichen? [Sog und Wellenschlag vermeiden] [Sog und Wellenschlag vermeiden]",
+    "question": "Welche Bedeutung hat folgendes Tafelzeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A04a.gif?__blob=normal&v=1",
-        "title": "Sog und Wellenschlag vermeiden"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A04a.gif?__blob=normal&v=1",
         "title": "Sog und Wellenschlag vermeiden"
@@ -530,12 +506,8 @@
   },
   {
     "id": 20,
-    "question": "Welche Bedeutung hat folgendes Tafelzeichen? [Einschränkungszeichen C.5 - Das Fahrwasser ist am rechten Ufer eingeengt; die Zahl auf dem Zeichen gibt den Abstand in Metern an, in dem sich ein Fahrzeug vom Tafelzeichen entfernt halten muss.] [Einschränkungszeichen C.5 - Das Fahrwasser ist am rechten Ufer eingeengt; die Zahl auf dem Zeichen gibt den Abstand in Metern an, in dem sich ein Fahrzeug vom Tafelzeichen entfernt halten muss.]",
+    "question": "Welche Bedeutung hat folgendes Tafelzeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Einschraenkungszeichen-C5.gif?__blob=normal&v=1",
-        "title": "Einschränkungszeichen C.5 - Das Fahrwasser ist am rechten Ufer eingeengt; die Zahl auf dem Zeichen gibt den Abstand in Metern an, in dem sich ein Fahrzeug vom Tafelzeichen entfernt halten muss."
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Einschraenkungszeichen-C5.gif?__blob=normal&v=1",
         "title": "Einschränkungszeichen C.5 - Das Fahrwasser ist am rechten Ufer eingeengt; die Zahl auf dem Zeichen gibt den Abstand in Metern an, in dem sich ein Fahrzeug vom Tafelzeichen entfernt halten muss."
@@ -564,12 +536,8 @@
   },
   {
     "id": 21,
-    "question": "Welche Bedeutung hat folgendes Tafelzeichen? [Gebotszeichen B.5 - Gebot, unter bestimmten Bedingungen anzuhalten] [Gebotszeichen B.5 - Gebot, unter bestimmten Bedingungen anzuhalten]",
+    "question": "Welche Bedeutung hat folgendes Tafelzeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Gebotszeichen-B05.gif?__blob=normal&v=1",
-        "title": "Gebotszeichen B.5 - Gebot, unter bestimmten Bedingungen anzuhalten"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Gebotszeichen-B05.gif?__blob=normal&v=1",
         "title": "Gebotszeichen B.5 - Gebot, unter bestimmten Bedingungen anzuhalten"
@@ -598,12 +566,8 @@
   },
   {
     "id": 22,
-    "question": "Welche Bedeutung hat folgendes Tafelzeichen? [Verbotszeichen A.6 - Ankerverbot und Verbot des Schleifenlassens von Ankern, Trossen und Ketten] [Verbotszeichen A.6 - Ankerverbot und Verbot des Schleifenlassens von Ankern, Trossen und Ketten]",
+    "question": "Welche Bedeutung hat folgendes Tafelzeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A06.gif?__blob=normal&v=1",
-        "title": "Verbotszeichen A.6 - Ankerverbot und Verbot des Schleifenlassens von Ankern, Trossen und Ketten"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A06.gif?__blob=normal&v=1",
         "title": "Verbotszeichen A.6 - Ankerverbot und Verbot des Schleifenlassens von Ankern, Trossen und Ketten"
@@ -632,19 +596,11 @@
   },
   {
     "id": 23,
-    "question": "Welche Bedeutung haben folgende Tafelzeichen? [Verbotszeichen A.7 - Verbot, am Ufer festzumachen] [Verbotszeichen A.7 - Verbot, am Ufer festzumachen] [Verbotszeichen A.5 - Stilliegeverbot (Ankerverbot und Verbot des Festmachens am Ufer)] [Verbotszeichen A.5 - Stilliegeverbot (Ankerverbot und Verbot des Festmachens am Ufer)]",
+    "question": "Welche Bedeutung haben folgende Tafelzeichen?",
     "images": [
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A07.gif?__blob=normal&v=1",
         "title": "Verbotszeichen A.7 - Verbot, am Ufer festzumachen"
-      },
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A07.gif?__blob=normal&v=1",
-        "title": "Verbotszeichen A.7 - Verbot, am Ufer festzumachen"
-      },
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A05.gif?__blob=normal&v=1",
-        "title": "Verbotszeichen A.5 - Stilliegeverbot (Ankerverbot und Verbot des Festmachens am Ufer)"
       },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A05.gif?__blob=normal&v=1",
@@ -674,12 +630,8 @@
   },
   {
     "id": 24,
-    "question": "Welche Bedeutung hat folgendes Tafelzeichen? [Schild - Ergänzende Erklärungen oder Hinweise. (Beispiel: Einen langen Ton geben)] [Schild - Ergänzende Erklärungen oder Hinweise. (Beispiel: Einen langen Ton geben)]",
+    "question": "Welche Bedeutung hat folgendes Tafelzeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Schild-10.gif?__blob=normal&v=1",
-        "title": "Schild - Ergänzende Erklärungen oder Hinweise. (Beispiel: Einen langen Ton geben)"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Schild-10.gif?__blob=normal&v=1",
         "title": "Schild - Ergänzende Erklärungen oder Hinweise. (Beispiel: Einen langen Ton geben)"
@@ -708,19 +660,11 @@
   },
   {
     "id": 25,
-    "question": "Welche Bedeutung haben folgende Tafelzeichen? [Hinweiszeichen E.17 - Wasserskistrecke] [Hinweiszeichen E.17 - Wasserskistrecke] [Hinweiszeichen E.22 - Fahrerlaubnis für ein Wassermotorrad (Waterscooter, Jetski, usw.)] [Hinweiszeichen E.22 - Fahrerlaubnis für ein Wassermotorrad (Waterscooter, Jetski, usw.)]",
+    "question": "Welche Bedeutung haben folgende Tafelzeichen?",
     "images": [
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Hinweiszeichen-E17.gif?__blob=normal&v=1",
         "title": "Hinweiszeichen E.17 - Wasserskistrecke"
-      },
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Hinweiszeichen-E17.gif?__blob=normal&v=1",
-        "title": "Hinweiszeichen E.17 - Wasserskistrecke"
-      },
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Hinweiszeichen-E22.gif?__blob=normal&v=1",
-        "title": "Hinweiszeichen E.22 - Fahrerlaubnis für ein Wassermotorrad (Waterscooter, Jetski, usw.)"
       },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Hinweiszeichen-E22.gif?__blob=normal&v=1",
@@ -750,12 +694,8 @@
   },
   {
     "id": 26,
-    "question": "Welche Bedeutung hat folgendes Tafelzeichen? [Hinweiszeichen E.11 - Ende des Verbots oder eines Gebots, das nur in einer Verkehrsrichtung gilt, oder Ende einer Einschränkung] [Hinweiszeichen E.11 - Ende des Verbots oder eines Gebots, das nur in einer Verkehrsrichtung gilt, oder Ende einer Einschränkung]",
+    "question": "Welche Bedeutung hat folgendes Tafelzeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Hinweiszeichen-E11.gif?__blob=normal&v=1",
-        "title": "Hinweiszeichen E.11 - Ende des Verbots oder eines Gebots, das nur in einer Verkehrsrichtung gilt, oder Ende einer Einschränkung"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Hinweiszeichen-E11.gif?__blob=normal&v=1",
         "title": "Hinweiszeichen E.11 - Ende des Verbots oder eines Gebots, das nur in einer Verkehrsrichtung gilt, oder Ende einer Einschränkung"
@@ -784,12 +724,8 @@
   },
   {
     "id": 27,
-    "question": "Welche Bedeutung hat folgendes Tafelzeichen? [Verbotszeichen A.1 Tafelzeichen - Verbot der Durchfahrt] [Verbotszeichen A.1 Tafelzeichen - Verbot der Durchfahrt]",
+    "question": "Welche Bedeutung hat folgendes Tafelzeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A01-Tafeln.gif?__blob=normal&v=1",
-        "title": "Verbotszeichen A.1 Tafelzeichen - Verbot der Durchfahrt"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A01-Tafeln.gif?__blob=normal&v=1",
         "title": "Verbotszeichen A.1 Tafelzeichen - Verbot der Durchfahrt"
@@ -818,12 +754,8 @@
   },
   {
     "id": 28,
-    "question": "Welche Bedeutung haben folgende Schifffahrtszeichen? [Brücke, Sperrwerk oder Schleuse geschlossen] [Brücke, Sperrwerk oder Schleuse geschlossen]",
+    "question": "Welche Bedeutung haben folgende Schifffahrtszeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A19aa.gif?__blob=normal&v=1",
-        "title": "Brücke, Sperrwerk oder Schleuse geschlossen"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A19aa.gif?__blob=normal&v=1",
         "title": "Brücke, Sperrwerk oder Schleuse geschlossen"
@@ -852,12 +784,8 @@
   },
   {
     "id": 29,
-    "question": "Welche Bedeutung haben folgende Schifffahrtszeichen? [Anlage dauerhaft gesperrt] [Anlage dauerhaft gesperrt]",
+    "question": "Welche Bedeutung haben folgende Schifffahrtszeichen?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A19d.gif?__blob=normal&v=1",
-        "title": "Anlage dauerhaft gesperrt"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A19d.gif?__blob=normal&v=1",
         "title": "Anlage dauerhaft gesperrt"
@@ -886,12 +814,8 @@
   },
   {
     "id": 30,
-    "question": "Was bedeuten diese Lichter vor einer Schleuse? [Einfahrt frei, Gegenverkehr gesperrt] [Einfahrt frei, Gegenverkehr gesperrt]",
+    "question": "Was bedeuten diese Lichter vor einer Schleuse?",
     "images": [
-      {
-        "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A23bb.gif?__blob=normal&v=1",
-        "title": "Einfahrt frei, Gegenverkehr gesperrt"
-      },
       {
         "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A23bb.gif?__blob=normal&v=1",
         "title": "Einfahrt frei, Gegenverkehr gesperrt"
