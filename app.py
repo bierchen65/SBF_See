@@ -415,6 +415,22 @@ def get_stats():
     
     return jsonify(stats_data)
 
+@app.route('/api/reset-stats', methods=['POST'])
+def reset_stats():
+    """Setzt alle Statistiken zurück, indem die user_stats.json geleert wird"""
+    try:
+        # Leere das Statistik-File
+        save_user_stats({})
+        
+        # Optional: Lösche auch die aktuelle Quiz-Session, falls aktiv
+        session.pop('questions', None)
+        session.pop('answers', None)
+        session.pop('current_index', None)
+        
+        return jsonify({'success': True, 'message': 'Statistiken erfolgreich zurückgesetzt.'})
+    except Exception as e:
+        return jsonify({'error': f'Fehler beim Zurücksetzen: {str(e)}'}), 500
+    
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", 5000))
     app.run(host="0.0.0.0", port=port)
