@@ -27,6 +27,52 @@
         .next-btn:hover {
             background: #43a047;
         }
+
+        /* Bilder-Styling */
+        .images-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+            padding: 20px;
+            background: #f9f9f9;
+            border-radius: 10px;
+        }
+
+        .image-wrapper {
+            text-align: center;
+            padding: 15px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        .question-image {
+            max-width: 100%;
+            max-height: 300px;
+            height: auto;
+            border-radius: 6px;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .image-title {
+            display: none !important; /* Forciere - verstecke Bild-Captions */
+            visibility: hidden !important;
+            height: 0 !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        @media (max-width: 768px) {
+            .images-container {
+                grid-template-columns: 1fr;
+            }
+
+            .question-image {
+                max-height: 250px;
+            }
+        }
     </style>
 </head>
 <body>
@@ -103,6 +149,20 @@
             
             const container = document.getElementById('questionContainer');
             
+            // Bilder-HTML generieren, falls vorhanden
+            let imagesHtml = '';
+            if (data.images && data.images.length > 0) {
+                imagesHtml = '<div class="images-container">';
+				data.images.forEach(img => {
+					imagesHtml += `
+						<div class="image-wrapper">
+							<img src="${img.url}" alt="Bild zur Frage" class="question-image" loading="lazy" />
+						</div>
+					`;
+				});
+                imagesHtml += '</div>';
+            }
+            
             let answersHtml = '';
             data.answers.forEach(ans => {
                 answersHtml += `
@@ -115,6 +175,7 @@
             
             container.innerHTML = `
                 <div class="question-text">${data.question}</div>
+                ${imagesHtml}
                 <div class="answers-grid">
                     ${answersHtml}
                 </div>

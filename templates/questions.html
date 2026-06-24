@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alle Fragen - Quiz-App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        .questions-header {
+            margin-top: 15px;
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .questions-nav-btn {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 2px solid white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.2s;
+            display: inline-block;
+            cursor: pointer;
+        }
+
+        .questions-nav-btn:hover {
+            background: white;
+            color: var(--secondary-color);
+        }
+
+        .questions-controls {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow);
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .search-box {
+            flex: 1;
+            min-width: 250px;
+            padding: 12px 15px;
+            border: 2px solid var(--border-color);
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.2s;
+        }
+
+        .search-box:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+
+        .filter-group {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 10px 18px;
+            border: 2px solid var(--border-color);
+            background: white;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.2s;
+            color: var(--text-color);
+        }
+
+        .filter-btn:hover {
+            border-color: var(--primary-color);
+            color: var(--primary-color);
+        }
+
+        .filter-btn.active {
+            background: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+
+        .questions-container {
+            background: white;
+            border-radius: 12px;
+            padding: 0;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+        }
+
+        .question-item {
+            border-bottom: 1px solid var(--border-color);
+            padding: 25px;
+            transition: background 0.2s;
+        }
+
+        .question-item:last-child {
+            border-bottom: none;
+        }
+
+        .question-item:hover {
+            background: #f9f9f9;
+        }
+
+        .question-item.collapsed {
+            cursor: pointer;
+        }
+
+        .question-item.collapsed:hover {
+            background: #f0f0f0;
+        }
+
+        .question-header {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .question-number {
+            min-width: 50px;
+            font-weight: bold;
+            color: var(--primary-color);
+            font-size: 18px;
+        }
+
+        .question-content {
+            flex: 1;
+        }
+
+        .question-text {
+            font-size: 16px;
+            color: var(--text-color);
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        .toggle-icon {
+            color: var(--primary-color);
+            font-weight: bold;
+            transition: transform 0.3s;
+            min-width: 30px;
+            text-align: right;
+        }
+
+        .toggle-icon.collapsed {
+            transform: rotate(0deg);
+        }
+
+        .toggle-icon.expanded {
+            transform: rotate(90deg);
+        }
+
+        .question-details {
+            display: none;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 2px solid var(--border-color);
+        }
+
+        .question-details.visible {
+            display: block;
+        }
+
+        .images-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #f5f5f5;
+            border-radius: 8px;
+        }
+
+        .image-wrapper {
+            text-align: center;
+        }
+
+        .question-image {
+            max-width: 100%;
+            max-height: 250px;
+            height: auto;
+            border-radius: 6px;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+		.image-title {
+			display: none !important; /* Versteckt die Bild-Captions komplett */
+			visibility: hidden !important;
+			height: 0 !important;
+			margin: 0 !important;
+			padding: 0 !important;
+		}
+
+        .answers-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .answer-item {
+            padding: 15px;
+            border: 2px solid var(--border-color);
+            border-radius: 8px;
+            background: white;
+            transition: all 0.2s;
+            display: flex;
+            gap: 12px;
+        }
+
+        .answer-item.correct {
+            background: #f1f8f4;
+            border-color: var(--success-color);
+            border-left: 5px solid var(--success-color);
+        }
+
+        .answer-letter {
+            min-width: 35px;
+            font-weight: bold;
+            color: var(--primary-color);
+            font-size: 16px;
+        }
+
+        .answer-item.correct .answer-letter {
+            color: var(--success-color);
+        }
+
+        .answer-text {
+            flex: 1;
+            color: var(--text-color);
+        }
+
+        .correct-badge {
+            background: var(--success-color);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            white-space: nowrap;
+            margin-left: auto;
+            align-self: center;
+        }
+
+        .stats-info {
+            margin-top: 15px;
+            padding: 12px 15px;
+            background: #f0f0f0;
+            border-radius: 6px;
+            font-size: 13px;
+            color: #666;
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 40px;
+            color: #999;
+            font-size: 16px;
+        }
+
+        .results-count {
+            text-align: center;
+            padding: 15px;
+            color: #666;
+            font-size: 14px;
+            background: #f9f9f9;
+            border-radius: 0 0 12px 12px;
+        }
+
+        @media (max-width: 768px) {
+            .questions-controls {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .search-box {
+                width: 100%;
+            }
+
+            .filter-group {
+                width: 100%;
+                justify-content: space-between;
+            }
+
+            .question-item {
+                padding: 15px;
+            }
+
+            .question-header {
+                gap: 10px;
+            }
+
+            .question-text {
+                font-size: 15px;
+            }
+
+            .images-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📚 Alle Fragen</h1>
+            <p class="subtitle">Übersicht aller Prüfungsfragen mit Antworten</p>
+            <div class="questions-header">
+                <a href="/" class="questions-nav-btn">← Zurück zur Startseite</a>
+                <a href="/stats" class="questions-nav-btn">📊 Statistiken</a>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="questions-controls">
+                <input 
+                    type="text" 
+                    id="searchBox" 
+                    class="search-box" 
+                    placeholder="Frage durchsuchen... (z.B. 'Bedeutung', 'Zeichen')"
+                >
+                <div class="filter-group">
+                    <button class="filter-btn active" onclick="filterQuestions('all')">Alle</button>
+                    <button class="filter-btn" onclick="filterQuestions('basisfragen')">Basisfragen</button>
+                    <button class="filter-btn" onclick="filterQuestions('speziell')">Spezifische</button>
+                </div>
+            </div>
+
+            <div class="questions-container" id="questionsContainer">
+                <div class="no-results">Lade Fragen...</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let allQuestions = [];
+        let currentFilter = 'all';
+
+        async function loadQuestions() {
+            try {
+                const response = await fetch('/api/all-questions');
+                if (response.ok) {
+                    allQuestions = await response.json();
+                    console.log('Fragen geladen:', allQuestions.length);
+                    console.log('Erste Frage:', allQuestions[0]);
+                    renderQuestions();
+                } else {
+                    showError('Fehler beim Laden der Fragen');
+                }
+            } catch (error) {
+                console.error('Fehler:', error);
+                showError('Verbindung zum Server fehlgeschlagen');
+            }
+        }
+
+        function renderQuestions() {
+            const searchTerm = document.getElementById('searchBox').value.toLowerCase();
+            const container = document.getElementById('questionsContainer');
+
+            let filteredQuestions = allQuestions;
+
+            // Filter nach Kategorie
+            if (currentFilter !== 'all') {
+                // Wir filtern hier nach der Position in den original JSON-Kategorien
+                // Da wir das info nicht haben, zeigen wir alle für 'all' und implementieren 
+                // später ein besseres system
+            }
+
+            // Filter nach Suchtext
+            if (searchTerm) {
+                filteredQuestions = filteredQuestions.filter(q => 
+                    q.question.toLowerCase().includes(searchTerm)
+                );
+            }
+
+            if (filteredQuestions.length === 0) {
+                container.innerHTML = '<div class="no-results">Keine Fragen gefunden.</div>';
+                return;
+            }
+
+            container.innerHTML = filteredQuestions
+                .map((q, index) => createQuestionHTML(q, index + 1))
+                .join('');
+
+            // Event Listener für Collapse/Expand
+            document.querySelectorAll('.question-item.collapsed').forEach(item => {
+                item.addEventListener('click', function() {
+                    toggleQuestion(this);
+                });
+            });
+
+            // Zeige Anzahl
+            const countDiv = document.createElement('div');
+            countDiv.className = 'results-count';
+            countDiv.textContent = `${filteredQuestions.length} Frage(n) gefunden`;
+            container.appendChild(countDiv);
+        }
+
+        function createQuestionHTML(question, number) {
+            let imagesHtml = '';
+            console.log(`Frage #${question.id} - Images:`, question.images);
+            
+            if (question.images && Array.isArray(question.images) && question.images.length > 0) {
+                imagesHtml = '<div class="images-container">';
+                question.images.forEach((img, idx) => {
+                    console.log(`  Bild ${idx}:`, img);
+                    imagesHtml += `
+						<div class="image-wrapper">
+									<img src="${img.url}" alt="Bild zur Frage" class="question-image" loading="lazy" />
+								</div>
+                    `;
+                });
+                imagesHtml += '</div>';
+                console.log(`  Generiert HTML mit ${question.images.length} Bildern`);
+            } else {
+                console.log(`  Keine Bilder vorhanden (images=${question.images})`);
+            }
+
+            const answersHtml = question.answers
+                .map(ans => {
+                    const isCorrect = ans.letter === question.correct_answer;
+                    return `
+                        <div class="answer-item ${isCorrect ? 'correct' : ''}">
+                            <span class="answer-letter">${ans.letter.toUpperCase()})</span>
+                            <span class="answer-text">${ans.text}</span>
+                            ${isCorrect ? '<span class="correct-badge">✓ Richtig</span>' : ''}
+                        </div>
+                    `;
+                })
+                .join('');
+
+            return `
+                <div class="question-item collapsed">
+                    <div class="question-header">
+                        <div class="question-number">#${question.id}</div>
+                        <div class="question-content">
+                            <div class="question-text">${question.question}</div>
+                        </div>
+                        <div class="toggle-icon collapsed">▶</div>
+                    </div>
+                    
+                    <div class="question-details">
+                        ${imagesHtml}
+                        <div class="answers-list">
+                            ${answersHtml}
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function toggleQuestion(element) {
+            const details = element.querySelector('.question-details');
+            const icon = element.querySelector('.toggle-icon');
+
+            details.classList.toggle('visible');
+            icon.classList.toggle('expanded');
+            icon.classList.toggle('collapsed');
+        }
+
+        function filterQuestions(category) {
+            currentFilter = category;
+
+            // Update Button Styles
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+
+            renderQuestions();
+        }
+
+        // Suchfunktion
+        document.getElementById('searchBox').addEventListener('input', renderQuestions);
+
+        // Lade Fragen beim Laden der Seite
+        loadQuestions();
+    </script>
+</body>
+</html>

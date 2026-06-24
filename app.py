@@ -68,6 +68,19 @@ def update_question_stat(question_id, is_correct):
         
     save_user_stats(stats)
 
+def clean_question_text(question_text):
+    """Entfernt Bild-Captions aus der Frage
+    
+    Entfernt Text in eckigen Klammern, die Bild-Beschreibungen sind:
+    [Hinweiszeichen E.17 - ...] wird entfernt
+    """
+    import re
+    # Entfernt alles in eckigen Klammern
+    cleaned = re.sub(r'\s*\[[^\]]+\]\s*', ' ', question_text)
+    # Entfernt mehrfache Leerzeichen
+    cleaned = re.sub(r'\s+', ' ', cleaned).strip()
+    return cleaned
+
 # Lade Fragen beim Start
 QUESTIONS = load_questions()
 
@@ -115,6 +128,10 @@ def shuffle_answers(question):
     
     question['answers'] = answers
     question['correct_answer'] = new_correct_letter
+    
+    # Behalte die images bei, wenn vorhanden
+    if 'images' not in question:
+        question['images'] = []
     
     return question
 
@@ -182,8 +199,9 @@ def start_quiz():
     
     first_question_safe = {
         'id': shuffled_q.get('id'),
-        'question': shuffled_q['question'],
+        'question': clean_question_text(shuffled_q['question']),
         'answers': shuffled_q['answers'],
+        'images': shuffled_q.get('images', []),
         'total': len(question_ids),
         'current': 1
     }
@@ -216,7 +234,8 @@ def submit_answer():
     answers = session.get('answers', [])
     answers.append({
         'question_id': q_id,
-        'question': orig_q['question'],
+        'question': clean_question_text(orig_q['question']),
+        'images': orig_q.get('images', []),
         'user_answer': user_answer,
         'correct_answer': current_shuffled['correct_answer'],
         'is_correct': is_correct
@@ -252,8 +271,9 @@ def submit_answer():
         
         response['next_question'] = {
             'id': next_shuffled_q['id'],
-            'question': next_shuffled_q['question'],
+            'question': clean_question_text(next_shuffled_q['question']),
             'answers': next_shuffled_q['answers'],
+            'images': next_shuffled_q.get('images', []),
             'total': len(question_ids),
             'current': next_index + 1
         }
@@ -288,11 +308,41 @@ def quiz():
         return redirect('/')
     return render_template('quiz.html')
 
+@app.route('/questions')
+def questions_overview():
+    """Zeige alle Fragen mit Antworten und korrekter Markierung"""
+    return render_template('questions.html')
+
+@app.route('/debug')
+def debug():
+    """Debug-Seite für Fragen und Bilder"""
+    return render_template('debug.html')
+
 @app.route('/stats')
 def stats_page():
     return render_template('stats.html')
 
-@app.route('/api/struggling-questions')
+@app.route('/api/all-questions')
+def get_all_questions():
+    """Gebe alle Fragen mit Antworten und korrekter Markierung zurück"""
+    result = []
+    
+    for cat_questions in QUESTIONS.values():
+        for q in cat_questions:
+            original_correct = q.get('correct_answer') or q.get('correct') or 'a'
+            correct_idx = ord(str(original_correct).lower()) - ord('a')
+            
+            question_data = {
+                'id': q['id'],
+                'question': clean_question_text(q['question']),
+                'images': q.get('images', []),
+                'answers': q['answers'],
+                'correct_answer': original_correct,
+                'correct_idx': correct_idx
+            }
+            result.append(question_data)
+    
+    return jsonify(result)
 def get_struggling_questions():
     s_ids = get_struggling_ids()
     result = []
@@ -306,7 +356,7 @@ def get_struggling_questions():
             
             result.append({
                 'id': q['id'],
-                'question': q['question'],
+                'question': clean_question_text(q['question']),
                 'answers': q['answers'],
                 'correct_answer': original_correct,
                 'correct_text': correct_text

@@ -58,6 +58,17 @@
                             
                             <p class="answer-question">{{ answer.question }}</p>
                             
+                            {% if answer.images %}
+                                <div class="images-container-results">
+                                    {% for img in answer.images %}
+                                        <div class="image-wrapper-results">
+                                            <img src="{{ img.url }}" alt="{{ img.title }}" class="review-image" />
+                                            <p class="image-title">{{ img.title }}</p>
+                                        </div>
+                                    {% endfor %}
+                                </div>
+                            {% endif %}
+                            
                             <div class="answer-review-options">
                                 <div class="your-answer">
                                     <strong>Deine Antwort:</strong>
@@ -234,6 +245,35 @@
             gap: 15px;
             margin-top: 40px;
             justify-content: center;
+        }
+
+        /* Bilder in den Ergebnissen */
+        .images-container-results {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 15px 0;
+            padding: 15px;
+            background: white;
+            border-radius: 8px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .image-wrapper-results {
+            text-align: center;
+        }
+
+        .review-image {
+            max-width: 100%;
+            max-height: 250px;
+            height: auto;
+            border-radius: 6px;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .images-container-results .image-title {
+            display: none; /* Verstecke Bild-Captions */
         }
 
         @media (max-width: 768px) {
