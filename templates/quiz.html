@@ -12,6 +12,11 @@
             text-align: right;
             display: none; /* Standardmäßig unsichtbar */
         }
+		.keyword-highlight {
+			font-weight: bold;
+			text-decoration: underline;
+			color: #d32f2f; /* Ein dezentes Rot/Dunkelgelb sticht gut hervor */
+		}
         .next-btn {
             background: var(--success-color);
             color: white;
@@ -100,6 +105,20 @@
     </div>
 
     <script>
+		function highlightText(text, keywords) {
+			if (!keywords || !Array.isArray(keywords) || keywords.length === 0) {
+				return text;
+			}
+			let highlightedText = text;
+			keywords.forEach(keyword => {
+				if (keyword.trim() !== "") {
+					// "g" für global, "i" für Case-Insensitive, "b" für Wortgrenzen bei Bedarf weggelassen
+					const regex = new RegExp(`(${keyword})`, 'gi');
+					highlightedText = highlightedText.replace(regex, '<span class="keyword-highlight">$1</span>');
+				}
+			});
+			return highlightedText;
+		}
         let currentQuestion = null;
         let totalQuestions = 0;
         let currentIndex = 0;
@@ -214,43 +233,54 @@
             }
         }
         
-        function showFeedback(data, selectedLetter) {
-            const isCorrect = data.is_correct;
-            const feedbackContainer = document.getElementById('feedbackContainer');
-            const selectedBtn = document.getElementById(`answer-${selectedLetter}`);
-            
-            // Highlighte gewählte Antwort
-            if (isCorrect) {
-                selectedBtn.classList.add('correct');
-            } else {
-                selectedBtn.classList.add('incorrect');
-                // Highlighte die korrekte Antwort
-                const correctBtn = document.getElementById(`answer-${data.correct_answer}`);
-                if (correctBtn) {
-                    correctBtn.classList.add('correct-highlighted');
-                }
-            }
-            
-            // Zeige Feedback-Nachricht
-            const feedbackClass = isCorrect ? 'feedback-correct' : 'feedback-incorrect';
-            const feedbackMessage = isCorrect ? 
-                '<strong>✓ Richtig!</strong>' : 
-                `<strong>✗ Falsch!</strong><br>Richtige Antwort: ${data.correct_answer.toUpperCase()})<br>${data.correct_answer_text}`;
-            
-            feedbackContainer.innerHTML = `
-                <div class="feedback ${feedbackClass}">
-                    ${feedbackMessage}
-                </div>
-            `;
-            
-            // Deaktiviere alle Antwort-Buttons
-            document.querySelectorAll('.answer-btn').forEach(btn => {
-                btn.disabled = true;
-            });
+		function showFeedback(data, selectedLetter) {
+			const isCorrect = data.is_correct;
+			const feedbackContainer = document.getElementById('feedbackContainer');
+			const selectedBtn = document.getElementById(`answer-${selectedLetter}`);
+			
+			// Highlighte gewählte Antwort
+			if (isCorrect) {
+				selectedBtn.classList.add('correct');
+			} else {
+				selectedBtn.classList.add('incorrect');
+				const correctBtn = document.getElementById(`answer-${data.correct_answer}`);
+				if (correctBtn) {
+					correctBtn.classList.add('correct-highlighted');
+				}
+			}
+			
+			// Zeige Feedback-Nachricht
+			const feedbackClass = isCorrect ? 'feedback-correct' : 'feedback-incorrect';
+			const feedbackMessage = isCorrect ? 
+				'<strong>✓ Richtig!</strong>' : 
+				`<strong>✗ Falsch!</strong><br>Richtige Antwort: ${data.correct_answer.toUpperCase()})<br>${data.correct_answer_text}`;
+			
+			feedbackContainer.innerHTML = `
+				<div class="feedback ${feedbackClass}">
+					${feedbackMessage}
+				</div>
+			`;
+			
+			// NEU: Deaktiviere Buttons UND wende Keyword-Highlighting an
+			document.querySelectorAll('.answer-btn').forEach(btn => {
+				btn.disabled = true;
+				
+				// Finde die originale Antwort aus dem currentQuestion-Objekt anhand des Letters
+				const btnLetter = btn.id.replace('answer-', '');
+				const originalAnswerObj = currentQuestion.answers.find(a => a.letter === btnLetter);
+				
+				if (originalAnswerObj && originalAnswerObj.highlighted_keywords) {
+					const textSpan = btn.querySelector('.answer-text');
+					if (textSpan) {
+						// Ersetze den Text im Button mit der gehighlighteten Version
+						textSpan.innerHTML = highlightText(originalAnswerObj.text, originalAnswerObj.highlighted_keywords);
+					}
+				}
+			});
 
-            // NEU: Weiter-Button sichtbar machen!
-            document.getElementById('nextActionContainer').style.display = 'block';
-        }
+			// Weiter-Button sichtbar machen
+			document.getElementById('nextActionContainer').style.display = 'block';
+		}
 
         // NEU: Diese Funktion steuert nun den Wechsel, wenn der "Weiter"-Button geklickt wird
         function advanceQuiz() {

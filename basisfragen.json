@@ -6,7 +6,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Der verantwortliche Schiffsführer muss bestimmt werden."
+        "text": "Der verantwortliche Schiffsführer muss bestimmt werden.",
+        "highlighted_keywords": [
+          "bestimmt"
+        ]
       },
       {
         "letter": "b",
@@ -31,7 +34,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Wenn man infolge körperlicher oder geistiger Mängel oder infolge des Genusses alkoholischer Getränke oder anderer berauschender Mittel in der sicheren Führung behindert ist oder wenn eine Blutalkoholkonzentration von 0,5 ‰ oder mehr im Körper vorhanden ist."
+        "text": "Wenn man infolge körperlicher oder geistiger Mängel oder infolge des Genusses alkoholischer Getränke oder anderer berauschender Mittel in der sicheren Führung behindert ist oder wenn eine Blutalkoholkonzentration von 0,5 ‰ oder mehr im Körper vorhanden ist.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -56,7 +60,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Wenn es weder vor Anker liegt noch an Land festgemacht ist noch auf Grund sitzt."
+        "text": "Wenn es weder vor Anker liegt noch an Land festgemacht ist noch auf Grund sitzt.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -86,7 +91,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Etwa 1 Sekunde."
+        "text": "Etwa 1 Sekunde.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -116,7 +122,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Etwa 4 - 6 Sekunden."
+        "text": "Etwa 4 - 6 Sekunden.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -141,7 +148,12 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Wenn es gleichzeitig mit Maschinenkraft fährt."
+        "text": "Wenn es gleichzeitig mit Maschinenkraft fährt.",
+        "highlighted_keywords": [
+          "fährt",
+          "gleichzeitig",
+          "maschinenkraft"
+        ]
       },
       {
         "letter": "b",
@@ -166,7 +178,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Einen schwarzen Kegel, Spitze unten."
+        "text": "Einen schwarzen Kegel, Spitze unten.",
+        "highlighted_keywords": [
+          "unten"
+        ]
       },
       {
         "letter": "b",
@@ -191,7 +206,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die dem Wind zugekehrte Seite."
+        "text": "Die dem Wind zugekehrte Seite.",
+        "highlighted_keywords": [
+          "zugekehrte"
+        ]
       },
       {
         "letter": "b",
@@ -216,7 +234,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die dem Wind abgewandte Seite."
+        "text": "Die dem Wind abgewandte Seite.",
+        "highlighted_keywords": [
+          "abgewandte"
+        ]
       },
       {
         "letter": "b",
@@ -241,7 +262,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Von Sonnenuntergang bis Sonnenaufgang und bei verminderter Sicht."
+        "text": "Von Sonnenuntergang bis Sonnenaufgang und bei verminderter Sicht.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -266,7 +288,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Sie zeigt Fahrtrichtung und Lage eines Fahrzeugs an."
+        "text": "Sie zeigt Fahrtrichtung und Lage eines Fahrzeugs an.",
+        "highlighted_keywords": [
+          "lage"
+        ]
       },
       {
         "letter": "b",
@@ -291,7 +316,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Eine Dreifarbenlaterne an oder nahe der Mastspitze."
+        "text": "Eine Dreifarbenlaterne an oder nahe der Mastspitze.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -316,7 +342,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die für ein Maschinenfahrzeug vorgeschriebenen Lichter."
+        "text": "Die für ein Maschinenfahrzeug vorgeschriebenen Lichter.",
+        "highlighted_keywords": [
+          "maschinenfahrzeug"
+        ]
       },
       {
         "letter": "b",
@@ -341,7 +370,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Jedes Fahrzeug muss seinen Kurs nach Steuerbord ändern."
+        "text": "Jedes Fahrzeug muss seinen Kurs nach Steuerbord ändern.",
+        "highlighted_keywords": [
+          "steuerbord"
+        ]
       },
       {
         "letter": "b",
@@ -366,7 +398,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Dasjenige Fahrzeug muss ausweichen, welches das Andere an seiner Steuerbordseite hat."
+        "text": "Dasjenige Fahrzeug muss ausweichen, welches das Andere an seiner Steuerbordseite hat.",
+        "highlighted_keywords": [
+          "steuerbordseite"
+        ]
       },
       {
         "letter": "b",
@@ -396,7 +431,15 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Bleib-weg-Signal, Gefahrenbereich sofort verlassen."
+        "text": "Bleib-weg-Signal, Gefahrenbereich sofort verlassen.",
+        "highlighted_keywords": [
+          "bleib",
+          "gefahrenbereich",
+          "signal",
+          "sofort",
+          "verlassen",
+          "weg"
+        ]
       },
       {
         "letter": "b",
@@ -426,7 +469,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Überholverbot."
+        "text": "Überholverbot.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -456,7 +500,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Begegnungsverbot an einer Engstelle."
+        "text": "Begegnungsverbot an einer Engstelle.",
+        "highlighted_keywords": [
+          "einer",
+          "engstelle"
+        ]
       },
       {
         "letter": "b",
@@ -486,7 +534,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Sog und Wellenschlag vermeiden."
+        "text": "Sog und Wellenschlag vermeiden.",
+        "highlighted_keywords": [
+          "sog",
+          "und",
+          "vermeiden",
+          "wellenschlag"
+        ]
       },
       {
         "letter": "b",
@@ -516,7 +570,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Mindestabstand in Metern, der in der nachfolgenden Strecke vom Aufstellungsort der Tafel an eingehalten werden muss."
+        "text": "Mindestabstand in Metern, der in der nachfolgenden Strecke vom Aufstellungsort der Tafel an eingehalten werden muss.",
+        "highlighted_keywords": [
+          "mindestabstand"
+        ]
       },
       {
         "letter": "b",
@@ -546,7 +603,16 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Haltegebot vor beweglichen Brücken, Sperrwerken und Schleusen."
+        "text": "Haltegebot vor beweglichen Brücken, Sperrwerken und Schleusen.",
+        "highlighted_keywords": [
+          "beweglichen",
+          "brücken",
+          "haltegebot",
+          "schleusen",
+          "sperrwerken",
+          "und",
+          "vor"
+        ]
       },
       {
         "letter": "b",
@@ -576,7 +642,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ankern verboten für alle Fahrzeuge."
+        "text": "Ankern verboten für alle Fahrzeuge.",
+        "highlighted_keywords": [
+          "alle",
+          "fahrzeuge"
+        ]
       },
       {
         "letter": "b",
@@ -610,7 +680,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Festmache- und Liegeverbot."
+        "text": "Festmache- und Liegeverbot.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -640,7 +711,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Abgabe eines langen Tons."
+        "text": "Abgabe eines langen Tons.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -674,7 +746,15 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Wasserflächen, auf denen mit Wasserski oder Wassermotorrädern gefahren werden darf."
+        "text": "Wasserflächen, auf denen mit Wasserski oder Wassermotorrädern gefahren werden darf.",
+        "highlighted_keywords": [
+          "auf",
+          "darf",
+          "denen",
+          "gefahren",
+          "wasserflächen",
+          "werden"
+        ]
       },
       {
         "letter": "b",
@@ -704,7 +784,14 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ende einer Gebots- oder Verbotsstrecke."
+        "text": "Ende einer Gebots- oder Verbotsstrecke.",
+        "highlighted_keywords": [
+          "einer",
+          "ende",
+          "gebots",
+          "oder",
+          "verbotsstrecke"
+        ]
       },
       {
         "letter": "b",
@@ -734,7 +821,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Verbot der Durchfahrt und Sperrung der Schifffahrt."
+        "text": "Verbot der Durchfahrt und Sperrung der Schifffahrt.",
+        "highlighted_keywords": [
+          "schifffahrt"
+        ]
       },
       {
         "letter": "b",
@@ -764,7 +854,14 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Brücke, Sperrwerk oder Schleuse geschlossen."
+        "text": "Brücke, Sperrwerk oder Schleuse geschlossen.",
+        "highlighted_keywords": [
+          "brücke",
+          "geschlossen",
+          "oder",
+          "schleuse",
+          "sperrwerk"
+        ]
       },
       {
         "letter": "b",
@@ -794,7 +891,12 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Anlage dauerhaft gesperrt."
+        "text": "Anlage dauerhaft gesperrt.",
+        "highlighted_keywords": [
+          "anlage",
+          "dauerhaft",
+          "gesperrt"
+        ]
       },
       {
         "letter": "b",
@@ -824,7 +926,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Einfahrt frei, Gegenverkehr gesperrt."
+        "text": "Einfahrt frei, Gegenverkehr gesperrt.",
+        "highlighted_keywords": [
+          "gegenverkehr",
+          "gesperrt"
+        ]
       },
       {
         "letter": "b",
@@ -849,7 +955,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die 10 goldenen Regeln für Wassersportler."
+        "text": "Die 10 goldenen Regeln für Wassersportler.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -874,7 +981,15 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Durch umweltbewusstes Verhalten und Beachtung der \"Zehn goldenen Regeln für das Verhalten von Wassersportlern in der Natur\"."
+        "text": "Durch umweltbewusstes Verhalten und Beachtung der \"Zehn goldenen Regeln für das Verhalten von Wassersportlern in der Natur\".",
+        "highlighted_keywords": [
+          "das",
+          "goldenen",
+          "natur",
+          "regeln",
+          "von",
+          "wassersportlern"
+        ]
       },
       {
         "letter": "b",
@@ -899,7 +1014,19 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Weil diese Zonen vielfach Rast- und Brutplätze besonders schutzwürdiger Vögel oder Fischlaichplätze sind."
+        "text": "Weil diese Zonen vielfach Rast- und Brutplätze besonders schutzwürdiger Vögel oder Fischlaichplätze sind.",
+        "highlighted_keywords": [
+          "besonders",
+          "brutplätze",
+          "diese",
+          "fischlaichplätze",
+          "oder",
+          "rast",
+          "schutzwürdiger",
+          "und",
+          "vielfach",
+          "vögel"
+        ]
       },
       {
         "letter": "b",
@@ -924,7 +1051,14 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Es kann durch dessen Bug- oder Heckwelle kentern oder durch den Sog mit dem Fahrzeug kollidieren."
+        "text": "Es kann durch dessen Bug- oder Heckwelle kentern oder durch den Sog mit dem Fahrzeug kollidieren.",
+        "highlighted_keywords": [
+          "den",
+          "kentern",
+          "kollidieren",
+          "mit",
+          "sog"
+        ]
       },
       {
         "letter": "b",
@@ -949,7 +1083,16 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Weil sich das Fahrzeug dabei sicherer manövrieren lässt."
+        "text": "Weil sich das Fahrzeug dabei sicherer manövrieren lässt.",
+        "highlighted_keywords": [
+          "dabei",
+          "das",
+          "fahrzeug",
+          "lässt",
+          "manövrieren",
+          "sich",
+          "sicherer"
+        ]
       },
       {
         "letter": "b",
@@ -974,7 +1117,14 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Geschwindigkeit herabsetzen und ausreichenden Passierabstand halten."
+        "text": "Geschwindigkeit herabsetzen und ausreichenden Passierabstand halten.",
+        "highlighted_keywords": [
+          "ausreichenden",
+          "halten",
+          "herabsetzen",
+          "passierabstand",
+          "und"
+        ]
       },
       {
         "letter": "b",
@@ -999,7 +1149,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Das kleinere Fahrzeug kann durch Stau, Sog oder Schwell aus dem Kurs laufen und kollidieren oder querschlagen, in flachen Gewässern auf Grund laufen."
+        "text": "Das kleinere Fahrzeug kann durch Stau, Sog oder Schwell aus dem Kurs laufen und kollidieren oder querschlagen, in flachen Gewässern auf Grund laufen.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -1024,7 +1175,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Beim Umweltbundesamt."
+        "text": "Beim Umweltbundesamt.",
+        "highlighted_keywords": [
+          "umweltbundesamt"
+        ]
       },
       {
         "letter": "b",
@@ -1049,7 +1203,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Wenn beim Handauflegen auf die Ankerkette oder -leine kein Rucken zu verspüren ist und sich die Ankerpeilung nicht ändert."
+        "text": "Wenn beim Handauflegen auf die Ankerkette oder -leine kein Rucken zu verspüren ist und sich die Ankerpeilung nicht ändert.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -1074,7 +1229,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein möglichst spitzer Winkel."
+        "text": "Ein möglichst spitzer Winkel.",
+        "highlighted_keywords": [
+          "spitzer"
+        ]
       },
       {
         "letter": "b",
@@ -1099,7 +1257,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Das Heck dreht nach Backbord."
+        "text": "Das Heck dreht nach Backbord.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -1124,7 +1283,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Unterbrechung von Zündkontakt bzw. Kraftstoffzufuhr."
+        "text": "Unterbrechung von Zündkontakt bzw. Kraftstoffzufuhr.",
+        "highlighted_keywords": [
+          "bzw",
+          "kraftstoffzufuhr",
+          "von",
+          "zündkontakt"
+        ]
       },
       {
         "letter": "b",
@@ -1149,7 +1314,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Mit Lappen aufnehmen und umweltgerecht entsorgen."
+        "text": "Mit Lappen aufnehmen und umweltgerecht entsorgen.",
+        "highlighted_keywords": [
+          "aufnehmen",
+          "entsorgen",
+          "lappen",
+          "umweltgerecht"
+        ]
       },
       {
         "letter": "b",
@@ -1174,7 +1345,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Von achtern gesehen in Vorausfahrt Drehung des Propellers im Uhrzeigersinn."
+        "text": "Von achtern gesehen in Vorausfahrt Drehung des Propellers im Uhrzeigersinn.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -1199,7 +1371,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Von achtern gesehen in Vorausfahrt Drehung des Propellers gegen den Uhrzeigersinn."
+        "text": "Von achtern gesehen in Vorausfahrt Drehung des Propellers gegen den Uhrzeigersinn.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -1224,7 +1397,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Das seitliche Versetzen des Hecks."
+        "text": "Das seitliche Versetzen des Hecks.",
+        "highlighted_keywords": [
+          "hecks"
+        ]
       },
       {
         "letter": "b",
@@ -1249,7 +1425,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Sie hilft beim Manövrieren."
+        "text": "Sie hilft beim Manövrieren.",
+        "highlighted_keywords": [
+          "manövrieren"
+        ]
       },
       {
         "letter": "b",
@@ -1274,7 +1453,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die Backbordseite - der Radeffekt zieht das Fahrzeug an die Pier."
+        "text": "Die Backbordseite - der Radeffekt zieht das Fahrzeug an die Pier.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -1299,7 +1479,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Motor abstellen, keine elektrischen Schalter betätigen, Vorbereitung gegen das Überlaufen von Kraftstoff treffen, kein offenes Feuer."
+        "text": "Motor abstellen, keine elektrischen Schalter betätigen, Vorbereitung gegen das Überlaufen von Kraftstoff treffen, kein offenes Feuer.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -1324,7 +1505,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Durch Schraubenstrom und Richtung des Propellers."
+        "text": "Durch Schraubenstrom und Richtung des Propellers.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -1349,7 +1531,16 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Weil sie erst mit Anströmung des Ruderblattes einsetzt."
+        "text": "Weil sie erst mit Anströmung des Ruderblattes einsetzt.",
+        "highlighted_keywords": [
+          "anströmung",
+          "des",
+          "einsetzt",
+          "erst",
+          "mit",
+          "ruderblattes",
+          "sie"
+        ]
       },
       {
         "letter": "b",
@@ -1374,7 +1565,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Motortemperatur, Öldruck, Ladekontrolle."
+        "text": "Motortemperatur, Öldruck, Ladekontrolle.",
+        "highlighted_keywords": [
+          "ladekontrolle",
+          "motortemperatur"
+        ]
       },
       {
         "letter": "b",
@@ -1399,7 +1594,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Defektes Thermostat, defekte Impellerpumpe, geschlossenes Seeventil, zu niedriger Kühlwasserstand."
+        "text": "Defektes Thermostat, defekte Impellerpumpe, geschlossenes Seeventil, zu niedriger Kühlwasserstand.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -1424,7 +1620,14 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Lichtmaschine bzw. Regler der Lichtmaschine defekt."
+        "text": "Lichtmaschine bzw. Regler der Lichtmaschine defekt.",
+        "highlighted_keywords": [
+          "bzw",
+          "defekt",
+          "der",
+          "lichtmaschine",
+          "regler"
+        ]
       },
       {
         "letter": "b",
@@ -1449,7 +1652,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Druckschalter bzw. Öldruckpumpe defekt."
+        "text": "Druckschalter bzw. Öldruckpumpe defekt.",
+        "highlighted_keywords": [
+          "bzw",
+          "defekt",
+          "druckschalter",
+          "öldruckpumpe"
+        ]
       },
       {
         "letter": "b",
@@ -1474,7 +1683,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Blockierter Propeller."
+        "text": "Blockierter Propeller.",
+        "highlighted_keywords": [
+          "blockierter",
+          "propeller"
+        ]
       },
       {
         "letter": "b",
@@ -1499,7 +1712,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Belüftungsschraube geschlossen; verstopfte Kraftstoffleitung."
+        "text": "Belüftungsschraube geschlossen; verstopfte Kraftstoffleitung.",
+        "highlighted_keywords": [
+          "belüftungsschraube",
+          "geschlossen",
+          "kraftstoffleitung",
+          "verstopfte"
+        ]
       },
       {
         "letter": "b",
@@ -1524,7 +1743,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Nautische Publikationen wie „Sicherheit auf dem Wasser“ und „Sicher auf See\"."
+        "text": "Nautische Publikationen wie „Sicherheit auf dem Wasser“ und „Sicher auf See\".",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -1549,7 +1769,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die Antriebsleistung beträgt höchstens 7,5 Kilowatt BetriebsartS1(Dauerbetrieb)."
+        "text": "Die Antriebsleistung beträgt höchstens 7,5 Kilowatt BetriebsartS1(Dauerbetrieb).",
+        "highlighted_keywords": [
+          "betriebsarts1",
+          "beträgt",
+          "die",
+          "höchstens"
+        ]
       },
       {
         "letter": "b",
@@ -1574,7 +1800,15 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Alle Seeventile schließen und den Hauptschalter des Bordnetzes ausschalten."
+        "text": "Alle Seeventile schließen und den Hauptschalter des Bordnetzes ausschalten.",
+        "highlighted_keywords": [
+          "alle",
+          "ausschalten",
+          "bordnetzes",
+          "des",
+          "hauptschalter",
+          "seeventile"
+        ]
       },
       {
         "letter": "b",
@@ -1599,7 +1833,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Verringerung der Geschwindigkeit, um schädlichen Sog und Wellenschlag zu vermeiden."
+        "text": "Verringerung der Geschwindigkeit, um schädlichen Sog und Wellenschlag zu vermeiden.",
+        "highlighted_keywords": [
+          "vermeiden"
+        ]
       },
       {
         "letter": "b",
@@ -1624,7 +1861,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Möglichst an Deck, geschützt vor Sonneneinstrahlung, sonst in einem besonders abgeschlossenen Raum für Gasbehälter, der in Bodenhöhe eine Öffnung nach außenbords hat."
+        "text": "Möglichst an Deck, geschützt vor Sonneneinstrahlung, sonst in einem besonders abgeschlossenen Raum für Gasbehälter, der in Bodenhöhe eine Öffnung nach außenbords hat.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -1649,7 +1887,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Beide Gase sind schwerer als Luft und bilden mit Luft ein explosives Gemisch."
+        "text": "Beide Gase sind schwerer als Luft und bilden mit Luft ein explosives Gemisch.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -1674,7 +1913,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Gaszuführung absperren und für Lüftung sorgen. Außerdem keine elektrischen Schalter betätigen und keinen Funk und keine Mobiltelefone benutzen."
+        "text": "Gaszuführung absperren und für Lüftung sorgen. Außerdem keine elektrischen Schalter betätigen und keinen Funk und keine Mobiltelefone benutzen.",
+        "highlighted_keywords": [
+          "keinen",
+          "mobiltelefone"
+        ]
       },
       {
         "letter": "b",
@@ -1699,7 +1942,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die Anlage muss abgenommen sein, Leitungen und Anschlüsse müssen dicht sein. Haupthahn und andere Absperrventile sind zu öffnen."
+        "text": "Die Anlage muss abgenommen sein, Leitungen und Anschlüsse müssen dicht sein. Haupthahn und andere Absperrventile sind zu öffnen.",
+        "highlighted_keywords": [
+          "anschlüsse",
+          "dicht",
+          "leitungen",
+          "müssen"
+        ]
       },
       {
         "letter": "b",
@@ -1724,7 +1973,14 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Haupthahn und Absperrventile sind zu schließen."
+        "text": "Haupthahn und Absperrventile sind zu schließen.",
+        "highlighted_keywords": [
+          "absperrventile",
+          "haupthahn",
+          "schließen",
+          "sind",
+          "und"
+        ]
       },
       {
         "letter": "b",
@@ -1749,7 +2005,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Entsprechend der Herstellerangabe, mindestens alle 2 Jahre."
+        "text": "Entsprechend der Herstellerangabe, mindestens alle 2 Jahre.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -1774,7 +2031,12 @@
     "answers": [
       {
         "letter": "a",
-        "text": "ABC-Pulver- und Schaumlöscher, mindestens alle 2 Jahre."
+        "text": "ABC-Pulver- und Schaumlöscher, mindestens alle 2 Jahre.",
+        "highlighted_keywords": [
+          "pulver",
+          "schaumlöscher",
+          "und"
+        ]
       },
       {
         "letter": "b",
@@ -1799,7 +2061,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Luftzufuhr verhindern, Feuerlöscher erst am Brandherd einsetzen und das Feuer möglichst von unten bekämpfen."
+        "text": "Luftzufuhr verhindern, Feuerlöscher erst am Brandherd einsetzen und das Feuer möglichst von unten bekämpfen.",
+        "highlighted_keywords": [
+          "brandherd",
+          "erst"
+        ]
       },
       {
         "letter": "b",
@@ -1824,7 +2090,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Hilfe leisten und so lange am Unfallort bleiben, bis ein weiterer Beistand nicht mehr erforderlich ist; alle erforderlichen Daten austauschen."
+        "text": "Hilfe leisten und so lange am Unfallort bleiben, bis ein weiterer Beistand nicht mehr erforderlich ist; alle erforderlichen Daten austauschen.",
+        "highlighted_keywords": [
+          "alle",
+          "austauschen",
+          "daten",
+          "erforderlichen"
+        ]
       },
       {
         "letter": "b",
@@ -1849,7 +2121,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Luftdruckänderung, Luftfeuchtigkeit und Temperatur."
+        "text": "Luftdruckänderung, Luftfeuchtigkeit und Temperatur.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -1874,7 +2147,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Wenn Gefahr für Leib oder Leben von Personen besteht und daher Hilfe benötigt wird."
+        "text": "Wenn Gefahr für Leib oder Leben von Personen besteht und daher Hilfe benötigt wird.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",

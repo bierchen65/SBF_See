@@ -105,7 +105,7 @@ def get_struggling_ids():
 def shuffle_answers(question):
     """Mische die Antworten und merke die neue Position der richtigen Antwort."""
     question = question.copy()
-    answers = question['answers'].copy()
+    answers = [ans.copy() for ans in question['answers']] # Deep Copy der Dictionaries
     
     original_correct = question.get('correct_answer') or question.get('correct') or 'a'
     

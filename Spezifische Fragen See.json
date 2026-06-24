@@ -6,7 +6,12 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Auf der Hohen See und auf den mit dieser zusammenhängenden, von Seeschiffen befahrbaren Gewässern."
+        "text": "Auf der Hohen See und auf den mit dieser zusammenhängenden, von Seeschiffen befahrbaren Gewässern.",
+        "highlighted_keywords": [
+          "dieser",
+          "gewässern",
+          "zusammenhängenden"
+        ]
       },
       {
         "letter": "b",
@@ -31,7 +36,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die Vorschrift der Seeschifffahrtsstraßen-Ordnung."
+        "text": "Die Vorschrift der Seeschifffahrtsstraßen-Ordnung.",
+        "highlighted_keywords": [
+          "ordnung",
+          "seeschifffahrtsstraßen"
+        ]
       },
       {
         "letter": "b",
@@ -56,7 +65,16 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Sportboote ohne Antriebsmaschine oder solche mit einer größten, nicht überschreitbaren Nutzleistung von 11,03 Kilowatt (15 PS) bei Verwendung eines Verbrennungsmotorsbzw.7,5 Kilowatt bei Verwendung eines Elektromotors BetriebsartS1(Dauerbetrieb) oder weniger."
+        "text": "Sportboote ohne Antriebsmaschine oder solche mit einer größten, nicht überschreitbaren Nutzleistung von 11,03 Kilowatt (15 PS) bei Verwendung eines Verbrennungsmotorsbzw.7,5 Kilowatt bei Verwendung eines Elektromotors BetriebsartS1(Dauerbetrieb) oder weniger.",
+        "highlighted_keywords": [
+          "betriebsarts1",
+          "größten",
+          "ohne",
+          "verbrennungsmotorsbzw",
+          "von",
+          "weniger",
+          "überschreitbaren"
+        ]
       },
       {
         "letter": "b",
@@ -81,7 +99,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Der Fahrzeugführer oder sein Stellvertreter."
+        "text": "Der Fahrzeugführer oder sein Stellvertreter.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -106,7 +125,17 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die Verpflichtung zur Beachtung von Vorsichtsmaßregeln über die Verkehrsvorschriften hinaus, die Seemannsbrauch oder besondere Umstände des Falles erfordern."
+        "text": "Die Verpflichtung zur Beachtung von Vorsichtsmaßregeln über die Verkehrsvorschriften hinaus, die Seemannsbrauch oder besondere Umstände des Falles erfordern.",
+        "highlighted_keywords": [
+          "besondere",
+          "erfordern",
+          "falles",
+          "hinaus",
+          "oder",
+          "seemannsbrauch",
+          "umstände",
+          "über"
+        ]
       },
       {
         "letter": "b",
@@ -131,7 +160,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Der Fahrzeugführer hat die Besatzungsmitglieder und Gäste über die Sicherheitsvorkehrungen an Bord zu unterrichten, in die Handhabung der Rettungs- und Feuerlöschmittel einzuweisen und auf geeignete Maßnahmen gegen das Überbordfallen hinzuweisen, zudem darauf, dass ständig angelegte Rettungswesten die Überlebenschancen im Wasser erhöhen."
+        "text": "Der Fahrzeugführer hat die Besatzungsmitglieder und Gäste über die Sicherheitsvorkehrungen an Bord zu unterrichten, in die Handhabung der Rettungs- und Feuerlöschmittel einzuweisen und auf geeignete Maßnahmen gegen das Überbordfallen hinzuweisen, zudem darauf, dass ständig angelegte Rettungswesten die Überlebenschancen im Wasser erhöhen.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -156,7 +186,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ausweichmanöver des Kurshalters."
+        "text": "Ausweichmanöver des Kurshalters.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -181,7 +212,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Es muss durchgeführt werden, wenn ein Zusammenstoß durch Manöver des Ausweichpflichtigen allein nicht mehr vermieden werden kann."
+        "text": "Es muss durchgeführt werden, wenn ein Zusammenstoß durch Manöver des Ausweichpflichtigen allein nicht mehr vermieden werden kann.",
+        "highlighted_keywords": [
+          "ausweichpflichtigen"
+        ]
       },
       {
         "letter": "b",
@@ -206,7 +240,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Wenn es sich einem anderen Fahrzeug aus einer Richtung von mehr als 22,5° achterlicher als querab (Bereich des Hecklichtes) nähert."
+        "text": "Wenn es sich einem anderen Fahrzeug aus einer Richtung von mehr als 22,5° achterlicher als querab (Bereich des Hecklichtes) nähert.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -231,7 +266,14 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Wenn es wegen außergewöhnlicher Umstände,z. B.Ausfall der Ruder- oder Maschinenanlage, nicht so wie vorgeschrieben manövrieren und daher einem anderen Fahrzeug nicht ausweichen kann."
+        "text": "Wenn es wegen außergewöhnlicher Umstände,z. B.Ausfall der Ruder- oder Maschinenanlage, nicht so wie vorgeschrieben manövrieren und daher einem anderen Fahrzeug nicht ausweichen kann.",
+        "highlighted_keywords": [
+          "ausfall",
+          "außergewöhnlicher",
+          "maschinenanlage",
+          "ruder",
+          "umstände"
+        ]
       },
       {
         "letter": "b",
@@ -256,7 +298,12 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Wenn es wegen der Art seines Einsatzes behindert ist und deshalb nicht so wie vorgeschrieben manövrieren und daher einem anderen Fahrzeug nicht ausweichen kann."
+        "text": "Wenn es wegen der Art seines Einsatzes behindert ist und deshalb nicht so wie vorgeschrieben manövrieren und daher einem anderen Fahrzeug nicht ausweichen kann.",
+        "highlighted_keywords": [
+          "art",
+          "deshalb",
+          "einsatzes"
+        ]
       },
       {
         "letter": "b",
@@ -281,7 +328,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Es muss mit sicherer, den verminderten Sichtverhältnissen angepasster Geschwindigkeit gefahren werden, es müssen Schallsignale gegeben werden, es müssen Positionslichter eingeschaltet werden und es muss gehörig Ausguck gegangen werden."
+        "text": "Es muss mit sicherer, den verminderten Sichtverhältnissen angepasster Geschwindigkeit gefahren werden, es müssen Schallsignale gegeben werden, es müssen Positionslichter eingeschaltet werden und es muss gehörig Ausguck gegangen werden.",
+        "highlighted_keywords": [
+          "gehörig"
+        ]
       },
       {
         "letter": "b",
@@ -306,7 +356,12 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die Kollisionsverhütungsregeln (KVR), die Seeschifffahrtsstraßen-Ordnung (SeeSchStrO) und die Schifffahrtsordnung Emsmündung (EmsSchO)."
+        "text": "Die Kollisionsverhütungsregeln (KVR), die Seeschifffahrtsstraßen-Ordnung (SeeSchStrO) und die Schifffahrtsordnung Emsmündung (EmsSchO).",
+        "highlighted_keywords": [
+          "emsmündung",
+          "emsscho",
+          "schifffahrtsordnung"
+        ]
       },
       {
         "letter": "b",
@@ -331,7 +386,27 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Solche, deren Baumuster vom Bundesamt für Seeschifffahrt und Hydrographie (BSH) zur Verwendung zugelassen sind oder eine als gleichwertig anerkannte Zulassung einesEU-Staates besitzen."
+        "text": "Solche, deren Baumuster vom Bundesamt für Seeschifffahrt und Hydrographie (BSH) zur Verwendung zugelassen sind oder eine als gleichwertig anerkannte Zulassung einesEU-Staates besitzen.",
+        "highlighted_keywords": [
+          "als",
+          "anerkannte",
+          "baumuster",
+          "besitzen",
+          "bsh",
+          "bundesamt",
+          "deren",
+          "eine",
+          "eineseu",
+          "gleichwertig",
+          "hydrographie",
+          "oder",
+          "seeschifffahrt",
+          "staates",
+          "verwendung",
+          "zugelassen",
+          "zulassung",
+          "zur"
+        ]
       },
       {
         "letter": "b",
@@ -356,7 +431,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Es sind bekannt gemachte Schifffahrtswege, die durch Trennlinien oder Trennzonen in Einbahnwege geteilt sind."
+        "text": "Es sind bekannt gemachte Schifffahrtswege, die durch Trennlinien oder Trennzonen in Einbahnwege geteilt sind.",
+        "highlighted_keywords": [
+          "schifffahrtswege"
+        ]
       },
       {
         "letter": "b",
@@ -381,7 +459,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Sie dürfen jeweils nur in der allgemeinen Verkehrsrichtung rechts der Trennlinie oder Trennzone befahren werden."
+        "text": "Sie dürfen jeweils nur in der allgemeinen Verkehrsrichtung rechts der Trennlinie oder Trennzone befahren werden.",
+        "highlighted_keywords": [
+          "allgemeinen",
+          "verkehrsrichtung"
+        ]
       },
       {
         "letter": "b",
@@ -406,7 +488,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Wenn jedes Fahrzeug vom anderen optisch wahrgenommen werden kann."
+        "text": "Wenn jedes Fahrzeug vom anderen optisch wahrgenommen werden kann.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -431,7 +514,12 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die Geschwindigkeit muss der Verkehrslage, den Sicht- und Witterungsverhältnissen angepasst sein und es muss jederzeit aufgestoppt werden können."
+        "text": "Die Geschwindigkeit muss der Verkehrslage, den Sicht- und Witterungsverhältnissen angepasst sein und es muss jederzeit aufgestoppt werden können.",
+        "highlighted_keywords": [
+          "aufgestoppt",
+          "jederzeit",
+          "können"
+        ]
       },
       {
         "letter": "b",
@@ -461,7 +549,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Maschinenfahrzeug in Fahrt von weniger als 50 m Länge."
+        "text": "Maschinenfahrzeug in Fahrt von weniger als 50 m Länge.",
+        "highlighted_keywords": [
+          "als",
+          "weniger"
+        ]
       },
       {
         "letter": "b",
@@ -491,7 +583,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Maschinenfahrzeug in Fahrt von 50 und mehr Meter Länge."
+        "text": "Maschinenfahrzeug in Fahrt von 50 und mehr Meter Länge.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -521,7 +614,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Manövrierbehinderter Schleppverband in Fahrt von 200 m Länge oder weniger."
+        "text": "Manövrierbehinderter Schleppverband in Fahrt von 200 m Länge oder weniger.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -551,7 +645,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Manövrierbehinderter Schleppverband in Fahrt von mehr als 200 m Länge."
+        "text": "Manövrierbehinderter Schleppverband in Fahrt von mehr als 200 m Länge.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -576,7 +671,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Seitenlichter rot und grün und ein weißes Hecklicht."
+        "text": "Seitenlichter rot und grün und ein weißes Hecklicht.",
+        "highlighted_keywords": [
+          "hecklicht"
+        ]
       },
       {
         "letter": "b",
@@ -601,7 +699,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Schleppverband von mehr als 200 m Länge."
+        "text": "Schleppverband von mehr als 200 m Länge.",
+        "highlighted_keywords": [
+          "200"
+        ]
       },
       {
         "letter": "b",
@@ -631,7 +732,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein manövrierunfähiges Fahrzeug in Fahrt."
+        "text": "Ein manövrierunfähiges Fahrzeug in Fahrt.",
+        "highlighted_keywords": [
+          "manövrierunfähiges"
+        ]
       },
       {
         "letter": "b",
@@ -661,7 +765,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein manövrierunfähiges Fahrzeug mit Fahrt durch das Wasser."
+        "text": "Ein manövrierunfähiges Fahrzeug mit Fahrt durch das Wasser.",
+        "highlighted_keywords": [
+          "manövrierunfähiges"
+        ]
       },
       {
         "letter": "b",
@@ -691,7 +798,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein manövrierunfähiges Fahrzeug."
+        "text": "Ein manövrierunfähiges Fahrzeug.",
+        "highlighted_keywords": [
+          "manövrierunfähiges"
+        ]
       },
       {
         "letter": "b",
@@ -716,7 +826,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Zwei rote Rundumlichter senkrecht übereinander."
+        "text": "Zwei rote Rundumlichter senkrecht übereinander.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -741,7 +852,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Zwei rote Rundumlichter senkrecht übereinander und zusätzlich die Seitenlichter und das Hecklicht."
+        "text": "Zwei rote Rundumlichter senkrecht übereinander und zusätzlich die Seitenlichter und das Hecklicht.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -771,7 +883,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein manövrierbehindertes Fahrzeug in Fahrt."
+        "text": "Ein manövrierbehindertes Fahrzeug in Fahrt.",
+        "highlighted_keywords": [
+          "manövrierbehindertes"
+        ]
       },
       {
         "letter": "b",
@@ -801,7 +916,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein manövrierbehindertes Fahrzeug mit Fahrt durch das Wasser von 50 und mehr Meter Länge."
+        "text": "Ein manövrierbehindertes Fahrzeug mit Fahrt durch das Wasser von 50 und mehr Meter Länge.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -831,7 +947,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein manövrierbehindertes Fahrzeug."
+        "text": "Ein manövrierbehindertes Fahrzeug.",
+        "highlighted_keywords": [
+          "manövrierbehindertes"
+        ]
       },
       {
         "letter": "b",
@@ -861,7 +980,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein Grundsitzer von weniger als 50 m Länge."
+        "text": "Ein Grundsitzer von weniger als 50 m Länge.",
+        "highlighted_keywords": [
+          "als",
+          "weniger"
+        ]
       },
       {
         "letter": "b",
@@ -891,7 +1014,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein Grundsitzer."
+        "text": "Ein Grundsitzer.",
+        "highlighted_keywords": [
+          "grundsitzer"
+        ]
       },
       {
         "letter": "b",
@@ -921,7 +1047,12 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein Grundsitzer von 50 und mehr Meter Länge."
+        "text": "Ein Grundsitzer von 50 und mehr Meter Länge.",
+        "highlighted_keywords": [
+          "mehr",
+          "meter",
+          "und"
+        ]
       },
       {
         "letter": "b",
@@ -951,7 +1082,14 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein tiefgangbehindertes Fahrzeug von 50 und mehr Meter Länge in Fahrt."
+        "text": "Ein tiefgangbehindertes Fahrzeug von 50 und mehr Meter Länge in Fahrt.",
+        "highlighted_keywords": [
+          "fahrt",
+          "mehr",
+          "meter",
+          "tiefgangbehindertes",
+          "und"
+        ]
       },
       {
         "letter": "b",
@@ -981,7 +1119,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein tiefgangbehindertes Fahrzeug in Fahrt."
+        "text": "Ein tiefgangbehindertes Fahrzeug in Fahrt.",
+        "highlighted_keywords": [
+          "tiefgangbehindertes"
+        ]
       },
       {
         "letter": "b",
@@ -1011,7 +1152,20 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein fischender Trawler (Fischereifahrzeug) mit Fahrt durch das Wasser von 50 und mehr Meter Länge."
+        "text": "Ein fischender Trawler (Fischereifahrzeug) mit Fahrt durch das Wasser von 50 und mehr Meter Länge.",
+        "highlighted_keywords": [
+          "durch",
+          "fischender",
+          "fischereifahrzeug",
+          "länge",
+          "mehr",
+          "meter",
+          "mit",
+          "trawler",
+          "und",
+          "von",
+          "wasser"
+        ]
       },
       {
         "letter": "b",
@@ -1041,7 +1195,17 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein fischendes Fahrzeug in Fahrt oder vor Anker, das nicht trawlt, z. B. Treibnetzfischer."
+        "text": "Ein fischendes Fahrzeug in Fahrt oder vor Anker, das nicht trawlt, z. B. Treibnetzfischer.",
+        "highlighted_keywords": [
+          "anker",
+          "das",
+          "fischendes",
+          "nicht",
+          "oder",
+          "trawlt",
+          "treibnetzfischer",
+          "vor"
+        ]
       },
       {
         "letter": "b",
@@ -1071,7 +1235,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein fischendes Fahrzeug in Fahrt oder vor Anker."
+        "text": "Ein fischendes Fahrzeug in Fahrt oder vor Anker.",
+        "highlighted_keywords": [
+          "anker",
+          "fischendes",
+          "oder",
+          "vor"
+        ]
       },
       {
         "letter": "b",
@@ -1096,7 +1266,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Segelfahrzeuge, Ruderboote und geschleppte Fahrzeuge."
+        "text": "Segelfahrzeuge, Ruderboote und geschleppte Fahrzeuge.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -1121,7 +1292,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein weißes Rundumlicht an gut sichtbarer Stelle."
+        "text": "Ein weißes Rundumlicht an gut sichtbarer Stelle.",
+        "highlighted_keywords": [
+          "weißes"
+        ]
       },
       {
         "letter": "b",
@@ -1151,7 +1325,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein vor Anker liegendes Fahrzeug von 100 und mehr Meter Länge."
+        "text": "Ein vor Anker liegendes Fahrzeug von 100 und mehr Meter Länge.",
+        "highlighted_keywords": [
+          "100",
+          "anker",
+          "liegendes",
+          "vor"
+        ]
       },
       {
         "letter": "b",
@@ -1181,7 +1361,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein Maschinenfahrzeug, das Fahrt durchs Wasser macht."
+        "text": "Ein Maschinenfahrzeug, das Fahrt durchs Wasser macht.",
+        "highlighted_keywords": [
+          "durchs",
+          "macht",
+          "maschinenfahrzeug",
+          "wasser"
+        ]
       },
       {
         "letter": "b",
@@ -1211,7 +1397,18 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein Maschinenfahrzeug in Fahrt, das seine Maschine gestoppt hat und keine Fahrt durchs Wasser macht."
+        "text": "Ein Maschinenfahrzeug in Fahrt, das seine Maschine gestoppt hat und keine Fahrt durchs Wasser macht.",
+        "highlighted_keywords": [
+          "durchs",
+          "gestoppt",
+          "hat",
+          "keine",
+          "macht",
+          "maschine",
+          "maschinenfahrzeug",
+          "seine",
+          "wasser"
+        ]
       },
       {
         "letter": "b",
@@ -1241,7 +1438,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein manövrierunfähiges Fahrzeug in Fahrt, ein manövrierbehindertes Fahrzeug in Fahrt oder vor Anker, ein tiefgangbehindertes Fahrzeug in Fahrt, ein Segelfahrzeug in Fahrt, ein schleppendes oder schiebendes Fahrzeug in Fahrt, ein fischendes Fahrzeug in Fahrt oder vor Anker."
+        "text": "Ein manövrierunfähiges Fahrzeug in Fahrt, ein manövrierbehindertes Fahrzeug in Fahrt oder vor Anker, ein tiefgangbehindertes Fahrzeug in Fahrt, ein Segelfahrzeug in Fahrt, ein schleppendes oder schiebendes Fahrzeug in Fahrt, ein fischendes Fahrzeug in Fahrt oder vor Anker.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -1275,7 +1473,15 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein geschlepptes Fahrzeug oder das letzte bemannte Fahrzeug eines Schleppverbandes in Fahrt."
+        "text": "Ein geschlepptes Fahrzeug oder das letzte bemannte Fahrzeug eines Schleppverbandes in Fahrt.",
+        "highlighted_keywords": [
+          "bemannte",
+          "eines",
+          "geschlepptes",
+          "letzte",
+          "oder",
+          "schleppverbandes"
+        ]
       },
       {
         "letter": "b",
@@ -1300,7 +1506,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Mindestens alle zwei Minuten drei aufeinander folgende Töne mit der Pfeife, und zwar lang, kurz, kurz"
+        "text": "Mindestens alle zwei Minuten drei aufeinander folgende Töne mit der Pfeife, und zwar lang, kurz, kurz",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -1325,7 +1532,19 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Mindestens alle zwei Minuten ein kräftiges Schallsignal, das mit den vorgeschriebenen nicht verwechselt werden kann."
+        "text": "Mindestens alle zwei Minuten ein kräftiges Schallsignal, das mit den vorgeschriebenen nicht verwechselt werden kann.",
+        "highlighted_keywords": [
+          "das",
+          "den",
+          "ein",
+          "kann",
+          "kräftiges",
+          "nicht",
+          "schallsignal",
+          "verwechselt",
+          "vorgeschriebenen",
+          "werden"
+        ]
       },
       {
         "letter": "b",
@@ -1355,7 +1574,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein Fahrzeug vor Anker von weniger als 100 m Länge."
+        "text": "Ein Fahrzeug vor Anker von weniger als 100 m Länge.",
+        "highlighted_keywords": [
+          "als",
+          "weniger"
+        ]
       },
       {
         "letter": "b",
@@ -1389,7 +1612,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein Fahrzeug vor Anker von 100 und mehr Meter Länge."
+        "text": "Ein Fahrzeug vor Anker von 100 und mehr Meter Länge.",
+        "highlighted_keywords": [
+          "mehr",
+          "meter"
+        ]
       },
       {
         "letter": "b",
@@ -1414,7 +1641,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Mit der Pfeife kurz, lang, kurz."
+        "text": "Mit der Pfeife kurz, lang, kurz.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -1439,7 +1667,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Wenn sich der Abstand zum anderen Fahrzeug verringert und sich die Peilung nicht oder nicht merklich ändert."
+        "text": "Wenn sich der Abstand zum anderen Fahrzeug verringert und sich die Peilung nicht oder nicht merklich ändert.",
+        "highlighted_keywords": [
+          "peilung"
+        ]
       },
       {
         "letter": "b",
@@ -1464,7 +1695,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Das luvwärtige Fahrzeug dem leewärtigen Fahrzeug."
+        "text": "Das luvwärtige Fahrzeug dem leewärtigen Fahrzeug.",
+        "highlighted_keywords": [
+          "leewärtigen",
+          "luvwärtige"
+        ]
       },
       {
         "letter": "b",
@@ -1489,7 +1724,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Jedes Fahrzeug muss seinen Kurs nach Steuerbord ändern."
+        "text": "Jedes Fahrzeug muss seinen Kurs nach Steuerbord ändern.",
+        "highlighted_keywords": [
+          "steuerbord"
+        ]
       },
       {
         "letter": "b",
@@ -1514,7 +1752,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Das Maschinenfahrzeug muss ausweichen."
+        "text": "Das Maschinenfahrzeug muss ausweichen.",
+        "highlighted_keywords": [
+          "ausweichen"
+        ]
       },
       {
         "letter": "b",
@@ -1539,7 +1780,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Das Maschinenfahrzeug muss ausweichen."
+        "text": "Das Maschinenfahrzeug muss ausweichen.",
+        "highlighted_keywords": [
+          "ausweichen"
+        ]
       },
       {
         "letter": "b",
@@ -1564,7 +1808,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Das Maschinenfahrzeug muss ausweichen."
+        "text": "Das Maschinenfahrzeug muss ausweichen.",
+        "highlighted_keywords": [
+          "ausweichen"
+        ]
       },
       {
         "letter": "b",
@@ -1589,7 +1836,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Das Maschinenfahrzeug muss ausweichen."
+        "text": "Das Maschinenfahrzeug muss ausweichen.",
+        "highlighted_keywords": [
+          "ausweichen"
+        ]
       },
       {
         "letter": "b",
@@ -1614,7 +1864,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Das Segelfahrzeug muss ausweichen."
+        "text": "Das Segelfahrzeug muss ausweichen.",
+        "highlighted_keywords": [
+          "ausweichen"
+        ]
       },
       {
         "letter": "b",
@@ -1644,7 +1897,17 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die sichere Durchfahrt des Fahrzeugs darf nicht behindert werden."
+        "text": "Die sichere Durchfahrt des Fahrzeugs darf nicht behindert werden.",
+        "highlighted_keywords": [
+          "behindert",
+          "darf",
+          "des",
+          "die",
+          "durchfahrt",
+          "fahrzeugs",
+          "nicht",
+          "sichere"
+        ]
       },
       {
         "letter": "b",
@@ -1674,7 +1937,17 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die sichere Durchfahrt des Fahrzeugs darf nicht behindert werden."
+        "text": "Die sichere Durchfahrt des Fahrzeugs darf nicht behindert werden.",
+        "highlighted_keywords": [
+          "behindert",
+          "darf",
+          "des",
+          "die",
+          "durchfahrt",
+          "fahrzeugs",
+          "nicht",
+          "sichere"
+        ]
       },
       {
         "letter": "b",
@@ -1699,7 +1972,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Kurs und Geschwindigkeit zunächst beibehalten und dem Ausweichpflichtigen besondere Aufmerksamkeit widmen."
+        "text": "Kurs und Geschwindigkeit zunächst beibehalten und dem Ausweichpflichtigen besondere Aufmerksamkeit widmen.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -1724,7 +1998,16 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Das Ausweichmanöver muss frühzeitig, durchgreifend und klar erkennbar durchgeführt werden."
+        "text": "Das Ausweichmanöver muss frühzeitig, durchgreifend und klar erkennbar durchgeführt werden.",
+        "highlighted_keywords": [
+          "ausweichmanöver",
+          "durchgeführt",
+          "durchgreifend",
+          "erkennbar",
+          "frühzeitig",
+          "klar",
+          "und"
+        ]
       },
       {
         "letter": "b",
@@ -1749,7 +2032,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Es hat dem zu überholenden Fahrzeug auszuweichen."
+        "text": "Es hat dem zu überholenden Fahrzeug auszuweichen.",
+        "highlighted_keywords": [
+          "auszuweichen",
+          "hat"
+        ]
       },
       {
         "letter": "b",
@@ -1774,7 +2061,25 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Es ist ebenfalls ein Schallsignal abzugeben und die Fahrt soweit zu verlangsamen, dass die Steuerfähigkeit noch erhalten bleibt. Erforderlichenfalls ist ganz aufzustoppen. In jedem Fall ist vorsichtig zu manövrieren, bis die Gefahr eines Zusammenstoßes vorüber ist."
+        "text": "Es ist ebenfalls ein Schallsignal abzugeben und die Fahrt soweit zu verlangsamen, dass die Steuerfähigkeit noch erhalten bleibt. Erforderlichenfalls ist ganz aufzustoppen. In jedem Fall ist vorsichtig zu manövrieren, bis die Gefahr eines Zusammenstoßes vorüber ist.",
+        "highlighted_keywords": [
+          "aufzustoppen",
+          "bleibt",
+          "dass",
+          "erforderlichenfalls",
+          "erhalten",
+          "fahrt",
+          "fall",
+          "ganz",
+          "gefahr",
+          "jedem",
+          "noch",
+          "soweit",
+          "steuerfähigkeit",
+          "verlangsamen",
+          "vorsichtig",
+          "vorüber"
+        ]
       },
       {
         "letter": "b",
@@ -1799,7 +2104,21 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Man gibt mindestens fünf kurze Töne mit der Pfeife ab und führt das \"Manöver des letzten Augenblicks\" durch. Dabei ist so zu manövrieren, wie es zur Vermeidung eines Zusammenstoßes am dienlichsten ist."
+        "text": "Man gibt mindestens fünf kurze Töne mit der Pfeife ab und führt das \"Manöver des letzten Augenblicks\" durch. Dabei ist so zu manövrieren, wie es zur Vermeidung eines Zusammenstoßes am dienlichsten ist.",
+        "highlighted_keywords": [
+          "augenblicks",
+          "dabei",
+          "das",
+          "des",
+          "dienlichsten",
+          "durch",
+          "führt",
+          "letzten",
+          "manöver",
+          "vermeidung",
+          "wie",
+          "zur"
+        ]
       },
       {
         "letter": "b",
@@ -1829,7 +2148,18 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein ausweichpflichtiges Fahrzeug wird auf seine Ausweichpflicht aufmerksam gemacht."
+        "text": "Ein ausweichpflichtiges Fahrzeug wird auf seine Ausweichpflicht aufmerksam gemacht.",
+        "highlighted_keywords": [
+          "auf",
+          "aufmerksam",
+          "ausweichpflicht",
+          "ausweichpflichtiges",
+          "ein",
+          "fahrzeug",
+          "gemacht",
+          "seine",
+          "wird"
+        ]
       },
       {
         "letter": "b",
@@ -1859,7 +2189,19 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein Ankerlieger macht ein sich näherndes Fahrzeug auf eine gefährliche Annäherung aufmerksam."
+        "text": "Ein Ankerlieger macht ein sich näherndes Fahrzeug auf eine gefährliche Annäherung aufmerksam.",
+        "highlighted_keywords": [
+          "ankerlieger",
+          "annäherung",
+          "auf",
+          "aufmerksam",
+          "ein",
+          "eine",
+          "fahrzeug",
+          "gefährliche",
+          "näherndes",
+          "sich"
+        ]
       },
       {
         "letter": "b",
@@ -1884,7 +2226,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Auf dem entsprechenden Einbahnweg in der allgemeinen Verkehrsrichtung fahren, soweit wie möglich von der Trennzone/Trennlinie klar halten, in der Regel an den Enden des Einbahnweges ein- oder auslaufen, seitliches Ein- oder Auslaufen in möglichst kleinem Winkel zur allgemeinen Verkehrsrichtung."
+        "text": "Auf dem entsprechenden Einbahnweg in der allgemeinen Verkehrsrichtung fahren, soweit wie möglich von der Trennzone/Trennlinie klar halten, in der Regel an den Enden des Einbahnweges ein- oder auslaufen, seitliches Ein- oder Auslaufen in möglichst kleinem Winkel zur allgemeinen Verkehrsrichtung.",
+        "highlighted_keywords": [
+          "kleinem"
+        ]
       },
       {
         "letter": "b",
@@ -1909,7 +2254,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Das Queren ist möglichst zu vermeiden. Falls gequert werden muss, hat dies möglichst mit der Kielrichtung im rechten Winkel zur allgemeinen Verkehrsrichtung zu erfolgen. Die Kielrichtung des querenden Fahrzeugs muss auch dann einen rechten Winkel zur allgemeinen Verkehrsrichtung bilden, wenn das Fahrzeug durch Wind oder Strom versetzt wird."
+        "text": "Das Queren ist möglichst zu vermeiden. Falls gequert werden muss, hat dies möglichst mit der Kielrichtung im rechten Winkel zur allgemeinen Verkehrsrichtung zu erfolgen. Die Kielrichtung des querenden Fahrzeugs muss auch dann einen rechten Winkel zur allgemeinen Verkehrsrichtung bilden, wenn das Fahrzeug durch Wind oder Strom versetzt wird.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -1934,7 +2280,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "In den Kollisionsverhütungsregeln."
+        "text": "In den Kollisionsverhütungsregeln.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -1959,7 +2306,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Es muss dem anderen Fahrzeug ausweichen."
+        "text": "Es muss dem anderen Fahrzeug ausweichen.",
+        "highlighted_keywords": [
+          "anderen",
+          "ausweichen"
+        ]
       },
       {
         "letter": "b",
@@ -1984,7 +2335,17 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Es darf die sichere Durchfahrt des Maschinenfahrzeugs nicht behindern."
+        "text": "Es darf die sichere Durchfahrt des Maschinenfahrzeugs nicht behindern.",
+        "highlighted_keywords": [
+          "behindern",
+          "darf",
+          "des",
+          "die",
+          "durchfahrt",
+          "maschinenfahrzeugs",
+          "nicht",
+          "sichere"
+        ]
       },
       {
         "letter": "b",
@@ -2009,7 +2370,17 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Sie dürfen die sichere Durchfahrt eines dem Einbahnweg folgenden Maschinenfahrzeugs nicht behindern."
+        "text": "Sie dürfen die sichere Durchfahrt eines dem Einbahnweg folgenden Maschinenfahrzeugs nicht behindern.",
+        "highlighted_keywords": [
+          "behindern",
+          "dem",
+          "durchfahrt",
+          "einbahnweg",
+          "eines",
+          "folgenden",
+          "maschinenfahrzeugs",
+          "sichere"
+        ]
       },
       {
         "letter": "b",
@@ -2039,7 +2410,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein manövrierbehindertes Fahrzeug, das baggert oder Unterwasserarbeiten ausführt und dabei die Schifffahrt behindert. Es ist an der Seite zu passieren, an der zwei schwarze Rhomben senkrecht übereinander angeordnet sind."
+        "text": "Ein manövrierbehindertes Fahrzeug, das baggert oder Unterwasserarbeiten ausführt und dabei die Schifffahrt behindert. Es ist an der Seite zu passieren, an der zwei schwarze Rhomben senkrecht übereinander angeordnet sind.",
+        "highlighted_keywords": [
+          "rhomben"
+        ]
       },
       {
         "letter": "b",
@@ -2069,7 +2443,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein manövrierbehindertes Fahrzeug mit Fahrt durchs Wasser, das baggert oder Unterwasserarbeiten ausführt und dabei die Schifffahrt nicht behindert. Es ist an der Seite zu passieren, die in Fahrtrichtung rechts liegt."
+        "text": "Ein manövrierbehindertes Fahrzeug mit Fahrt durchs Wasser, das baggert oder Unterwasserarbeiten ausführt und dabei die Schifffahrt nicht behindert. Es ist an der Seite zu passieren, die in Fahrtrichtung rechts liegt.",
+        "highlighted_keywords": [
+          "nicht"
+        ]
       },
       {
         "letter": "b",
@@ -2099,7 +2476,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein manövrierbehindertes Fahrzeug ohne Fahrt durchs Wasser, das baggert oder Unterwasserarbeiten ausführt und dabei die Schifffahrt behindert. Es ist an der Seite zu passieren, an der zwei grüne Rundumlichter senkrecht übereinander angeordnet sind."
+        "text": "Ein manövrierbehindertes Fahrzeug ohne Fahrt durchs Wasser, das baggert oder Unterwasserarbeiten ausführt und dabei die Schifffahrt behindert. Es ist an der Seite zu passieren, an der zwei grüne Rundumlichter senkrecht übereinander angeordnet sind.",
+        "highlighted_keywords": [
+          "grüne"
+        ]
       },
       {
         "letter": "b",
@@ -2129,7 +2509,16 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Fahrzeug mit gefährlichen Gütern, Abstand halten, Rauchen und offenes Feuer verboten."
+        "text": "Fahrzeug mit gefährlichen Gütern, Abstand halten, Rauchen und offenes Feuer verboten.",
+        "highlighted_keywords": [
+          "feuer",
+          "gefährlichen",
+          "gütern",
+          "offenes",
+          "rauchen",
+          "und",
+          "verboten"
+        ]
       },
       {
         "letter": "b",
@@ -2154,7 +2543,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Seeschifffahrtsstraßen-Ordnung und Schifffahrtsordnung Emsmündung."
+        "text": "Seeschifffahrtsstraßen-Ordnung und Schifffahrtsordnung Emsmündung.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -2179,7 +2569,15 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die Bekanntmachungen der Generaldirektion Wasserstraßen und Schifffahrt (GDWS), die besondere örtliche Regelungen enthalten und Hinweise für die einzelnen Seeschifffahrtsstraßen geben."
+        "text": "Die Bekanntmachungen der Generaldirektion Wasserstraßen und Schifffahrt (GDWS), die besondere örtliche Regelungen enthalten und Hinweise für die einzelnen Seeschifffahrtsstraßen geben.",
+        "highlighted_keywords": [
+          "besondere",
+          "einzelnen",
+          "geben",
+          "hinweise",
+          "regelungen",
+          "örtliche"
+        ]
       },
       {
         "letter": "b",
@@ -2209,7 +2607,15 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Fahrzeug des öffentlichen Dienstes im Einsatz. Es darf von den Verkehrsvorschriften abweichen."
+        "text": "Fahrzeug des öffentlichen Dienstes im Einsatz. Es darf von den Verkehrsvorschriften abweichen.",
+        "highlighted_keywords": [
+          "den",
+          "des",
+          "dienstes",
+          "verkehrsvorschriften",
+          "von",
+          "öffentlichen"
+        ]
       },
       {
         "letter": "b",
@@ -2234,7 +2640,16 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Fahrzeug der Bundeswehr, der Bundespolizei oder Maschinenfahrzeug, das Schießscheiben schleppt bei Übungen. Man hält sich frei."
+        "text": "Fahrzeug der Bundeswehr, der Bundespolizei oder Maschinenfahrzeug, das Schießscheiben schleppt bei Übungen. Man hält sich frei.",
+        "highlighted_keywords": [
+          "bundespolizei",
+          "bundeswehr",
+          "frei",
+          "hält",
+          "schießscheiben",
+          "schleppt",
+          "übungen"
+        ]
       },
       {
         "letter": "b",
@@ -2259,7 +2674,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Es sind Wasserflächen, die durchgehend durch Fahrwasserseitenbezeichnung begrenzt oder gekennzeichnet sind, binnenwärts der Flussmündungen auch nicht gekennzeichnete Wasserflächen, die für die durchgehende Schifffahrt bestimmt sind."
+        "text": "Es sind Wasserflächen, die durchgehend durch Fahrwasserseitenbezeichnung begrenzt oder gekennzeichnet sind, binnenwärts der Flussmündungen auch nicht gekennzeichnete Wasserflächen, die für die durchgehende Schifffahrt bestimmt sind.",
+        "highlighted_keywords": [
+          "bestimmt",
+          "gekennzeichnete"
+        ]
       },
       {
         "letter": "b",
@@ -2284,7 +2703,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Es ist die Seite, die ein von See kommendes Schiff an seiner Steuerbordseite hat."
+        "text": "Es ist die Seite, die ein von See kommendes Schiff an seiner Steuerbordseite hat.",
+        "highlighted_keywords": [
+          "steuerbordseite"
+        ]
       },
       {
         "letter": "b",
@@ -2309,7 +2731,15 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Er ist verpflichtet, die von der Verkehrszentrale gegebenen Verkehrsinformationen und -unterstützungen abzuhören und zu berücksichtigen."
+        "text": "Er ist verpflichtet, die von der Verkehrszentrale gegebenen Verkehrsinformationen und -unterstützungen abzuhören und zu berücksichtigen.",
+        "highlighted_keywords": [
+          "abzuhören",
+          "berücksichtigen",
+          "gegebenen",
+          "unterstützungen",
+          "verkehrsinformationen",
+          "von"
+        ]
       },
       {
         "letter": "b",
@@ -2334,7 +2764,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein weißes Rundumlicht."
+        "text": "Ein weißes Rundumlicht.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -2359,7 +2790,14 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Es darf in der Zeit, in der die Lichterführung vorgeschrieben ist, nicht fahren, es sei denn, dass ein Notstand vorliegt."
+        "text": "Es darf in der Zeit, in der die Lichterführung vorgeschrieben ist, nicht fahren, es sei denn, dass ein Notstand vorliegt.",
+        "highlighted_keywords": [
+          "dass",
+          "denn",
+          "notstand",
+          "sei",
+          "vorliegt"
+        ]
       },
       {
         "letter": "b",
@@ -2384,7 +2822,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ein langer Ton."
+        "text": "Ein langer Ton.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -2414,7 +2853,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Allgemeines \"Gefahr- und Warnsignal\"."
+        "text": "Allgemeines \"Gefahr- und Warnsignal\".",
+        "highlighted_keywords": [
+          "allgemeines",
+          "gefahr",
+          "und",
+          "warnsignal"
+        ]
       },
       {
         "letter": "b",
@@ -2439,7 +2884,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Zwei Gruppen von je einem langen und vier kurzen Tönen."
+        "text": "Zwei Gruppen von je einem langen und vier kurzen Tönen.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -2464,7 +2910,15 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Wenn ein Fahrzeug ein anderes Fahrzeug gefährdet oder durch dieses selbst gefährdet wird."
+        "text": "Wenn ein Fahrzeug ein anderes Fahrzeug gefährdet oder durch dieses selbst gefährdet wird.",
+        "highlighted_keywords": [
+          "dieses",
+          "durch",
+          "gefährdet",
+          "oder",
+          "selbst",
+          "wird"
+        ]
       },
       {
         "letter": "b",
@@ -2489,7 +2943,14 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Sie haben die Vorfahrt der dem Fahrwasserverlauf folgenden Fahrzeuge zu beachten."
+        "text": "Sie haben die Vorfahrt der dem Fahrwasserverlauf folgenden Fahrzeuge zu beachten.",
+        "highlighted_keywords": [
+          "beachten",
+          "dem",
+          "der",
+          "fahrwasserverlauf",
+          "folgenden"
+        ]
       },
       {
         "letter": "b",
@@ -2514,7 +2975,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Sie haben untereinander nach den Regeln der KVR auszuweichen, wenn sie dadurch vorfahrtberechtigte Fahrzeuge nicht gefährden oder behindern."
+        "text": "Sie haben untereinander nach den Regeln der KVR auszuweichen, wenn sie dadurch vorfahrtberechtigte Fahrzeuge nicht gefährden oder behindern.",
+        "highlighted_keywords": [
+          "kvr"
+        ]
       },
       {
         "letter": "b",
@@ -2539,7 +3003,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die Regeln der KVR."
+        "text": "Die Regeln der KVR.",
+        "highlighted_keywords": [
+          "kvr"
+        ]
       },
       {
         "letter": "b",
@@ -2564,7 +3031,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "An Engstellen, unübersichtlichen Krümmungen, in Schleusenbereichen, innerhalb durch Überholverbotszeichen gekennzeichneter Strecken, in der Nähe nicht frei fahrender Fähren in Fahrt."
+        "text": "An Engstellen, unübersichtlichen Krümmungen, in Schleusenbereichen, innerhalb durch Überholverbotszeichen gekennzeichneter Strecken, in der Nähe nicht frei fahrender Fähren in Fahrt.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -2589,7 +3057,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Außerhalb des Fahrwassers, wenn es nicht von der Generaldirektion Wasserstraßen und Schifffahrt (GDWS) durch Bekanntmachung verboten ist. Im Fahrwasser auf Abschnitten, die durch die GDWS bekanntgemacht oder durch blaue Tafeln mit dem weißen Symbol eines Wasserskiläufers, eines Wassermotorrades oder eines Segelsurfers bezeichnet sind."
+        "text": "Außerhalb des Fahrwassers, wenn es nicht von der Generaldirektion Wasserstraßen und Schifffahrt (GDWS) durch Bekanntmachung verboten ist. Im Fahrwasser auf Abschnitten, die durch die GDWS bekanntgemacht oder durch blaue Tafeln mit dem weißen Symbol eines Wasserskiläufers, eines Wassermotorrades oder eines Segelsurfers bezeichnet sind.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -2614,7 +3083,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Sie haben auszuweichen."
+        "text": "Sie haben auszuweichen.",
+        "highlighted_keywords": [
+          "auszuweichen"
+        ]
       },
       {
         "letter": "b",
@@ -2639,7 +3111,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Im Fahrwasser, an Engstellen und in unübersichtlichen Krümmungen; im Umkreis von 300 m von schwimmenden Geräten, Wracks und sonstigen Schifffahrtshindernissen, Kabeltonnen und sonstigen Stellen für militärische und zivile Zwecke; vor Hafeneinfahrten, Schleusen, Anlegestellen und Sielen sowie in den Zufahrten des Nord-Ostsee-Kanals; innerhalb von Fähr- und Brückenstrecken; 300 m vor und hinter Ankerverbotszeichen."
+        "text": "Im Fahrwasser, an Engstellen und in unübersichtlichen Krümmungen; im Umkreis von 300 m von schwimmenden Geräten, Wracks und sonstigen Schifffahrtshindernissen, Kabeltonnen und sonstigen Stellen für militärische und zivile Zwecke; vor Hafeneinfahrten, Schleusen, Anlegestellen und Sielen sowie in den Zufahrten des Nord-Ostsee-Kanals; innerhalb von Fähr- und Brückenstrecken; 300 m vor und hinter Ankerverbotszeichen.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -2664,7 +3137,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Man informiert die Schifffahrtspolizeibehörde und gibt nach Möglichkeit die Position an."
+        "text": "Man informiert die Schifffahrtspolizeibehörde und gibt nach Möglichkeit die Position an.",
+        "highlighted_keywords": [
+          "schifffahrtspolizeibehörde"
+        ]
       },
       {
         "letter": "b",
@@ -2689,7 +3165,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Wenn ein weißes unterbrochenes Licht gezeigt wird."
+        "text": "Wenn ein weißes unterbrochenes Licht gezeigt wird.",
+        "highlighted_keywords": [
+          "licht",
+          "unterbrochenes"
+        ]
       },
       {
         "letter": "b",
@@ -2714,7 +3194,15 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ergänzende Vorschriften für den NOK in der Seeschifffahrtsstraßen-Ordnung sowie in den Bekanntmachungen der Generaldirektion Wasserstraßen und Schifffahrt (GDWS)."
+        "text": "Ergänzende Vorschriften für den NOK in der Seeschifffahrtsstraßen-Ordnung sowie in den Bekanntmachungen der Generaldirektion Wasserstraßen und Schifffahrt (GDWS).",
+        "highlighted_keywords": [
+          "bekanntmachungen",
+          "gdws",
+          "generaldirektion",
+          "schifffahrt",
+          "und",
+          "wasserstraßen"
+        ]
       },
       {
         "letter": "b",
@@ -2739,7 +3227,17 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ausfahren für alle Fahrzeuge verboten; Aufhebung des Signals abwarten."
+        "text": "Ausfahren für alle Fahrzeuge verboten; Aufhebung des Signals abwarten.",
+        "highlighted_keywords": [
+          "abwarten",
+          "alle",
+          "aufhebung",
+          "ausfahren",
+          "des",
+          "fahrzeuge",
+          "für",
+          "signals"
+        ]
       },
       {
         "letter": "b",
@@ -2769,7 +3267,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die Geschwindigkeit durch das Wasser inkm/h, auf dem Nord-Ostsee-Kanal (NOK) über Grund in km/h, die nicht überschritten werden darf."
+        "text": "Die Geschwindigkeit durch das Wasser inkm/h, auf dem Nord-Ostsee-Kanal (NOK) über Grund in km/h, die nicht überschritten werden darf.",
+        "highlighted_keywords": [
+          "inkm"
+        ]
       },
       {
         "letter": "b",
@@ -2803,7 +3304,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Schutzbedürftige Anlage."
+        "text": "Schutzbedürftige Anlage.",
+        "highlighted_keywords": [
+          "anlage",
+          "schutzbedürftige"
+        ]
       },
       {
         "letter": "b",
@@ -2833,7 +3338,17 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Brücke, Sperrwerk, Schleuse kann vorübergehend nicht geöffnet werden; Fahrt unterbrechen, Freigabe abwarten."
+        "text": "Brücke, Sperrwerk, Schleuse kann vorübergehend nicht geöffnet werden; Fahrt unterbrechen, Freigabe abwarten.",
+        "highlighted_keywords": [
+          "abwarten",
+          "freigabe",
+          "geöffnet",
+          "kann",
+          "nicht",
+          "unterbrechen",
+          "vorübergehend",
+          "werden"
+        ]
       },
       {
         "letter": "b",
@@ -2863,7 +3378,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Geschwindigkeit von 8 km/h Fahrt durch das Wasser, die innerhalb eines Bereiches von 500 m von der jeweiligen Uferlinie wegen Badebetriebs nicht überschritten werden darf."
+        "text": "Geschwindigkeit von 8 km/h Fahrt durch das Wasser, die innerhalb eines Bereiches von 500 m von der jeweiligen Uferlinie wegen Badebetriebs nicht überschritten werden darf.",
+        "highlighted_keywords": [
+          "bereiches"
+        ]
       },
       {
         "letter": "b",
@@ -2893,7 +3411,14 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Gesperrt für alle Maschinenfahrzeuge und Wassermotorräder wegen Badebetriebs."
+        "text": "Gesperrt für alle Maschinenfahrzeuge und Wassermotorräder wegen Badebetriebs.",
+        "highlighted_keywords": [
+          "alle",
+          "für",
+          "gesperrt",
+          "maschinenfahrzeuge",
+          "wassermotorräder"
+        ]
       },
       {
         "letter": "b",
@@ -2918,7 +3443,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "4,3 Knoten."
+        "text": "4,3 Knoten.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -2948,7 +3474,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Kennzeichnung von besonderen Gebieten und Stellen."
+        "text": "Kennzeichnung von besonderen Gebieten und Stellen.",
+        "highlighted_keywords": [
+          "besonderen",
+          "gebieten",
+          "stellen",
+          "und"
+        ]
       },
       {
         "letter": "b",
@@ -2973,7 +3505,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "An bestimmten Tag- und Nachtsignalen, die nach der Sperr- und Warngebietsverordnung der Generaldirektion Wasserstraßen und Schifffahrt (GDWS) für militärische Sperr- und Warngebiete an entsprechenden Signalstellen und auf Sicherungsfahrzeugen gezeigt werden."
+        "text": "An bestimmten Tag- und Nachtsignalen, die nach der Sperr- und Warngebietsverordnung der Generaldirektion Wasserstraßen und Schifffahrt (GDWS) für militärische Sperr- und Warngebiete an entsprechenden Signalstellen und auf Sicherungsfahrzeugen gezeigt werden.",
+        "highlighted_keywords": [
+          "warngebietsverordnung"
+        ]
       },
       {
         "letter": "b",
@@ -3011,7 +3546,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Sperrgebiet."
+        "text": "Sperrgebiet.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -3041,7 +3577,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Anhalten."
+        "text": "Anhalten.",
+        "highlighted_keywords": [
+          "anhalten"
+        ]
       },
       {
         "letter": "b",
@@ -3071,7 +3610,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Polizeifahrzeug fordert zum Anhalten auf."
+        "text": "Polizeifahrzeug fordert zum Anhalten auf.",
+        "highlighted_keywords": [
+          "anhalten",
+          "fordert",
+          "polizeifahrzeug",
+          "zum"
+        ]
       },
       {
         "letter": "b",
@@ -3105,7 +3650,14 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Dauernde Sperrung der Seeschifffahrtsstraße. Weiterfahrt verboten."
+        "text": "Dauernde Sperrung der Seeschifffahrtsstraße. Weiterfahrt verboten.",
+        "highlighted_keywords": [
+          "dauernde",
+          "der",
+          "seeschifffahrtsstraße",
+          "sperrung",
+          "verboten"
+        ]
       },
       {
         "letter": "b",
@@ -3135,7 +3687,14 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Sperrung der Seeschifffahrtsstraße, Weiterfahrt verboten."
+        "text": "Sperrung der Seeschifffahrtsstraße, Weiterfahrt verboten.",
+        "highlighted_keywords": [
+          "der",
+          "seeschifffahrtsstraße",
+          "sperrung",
+          "verboten",
+          "weiterfahrt"
+        ]
       },
       {
         "letter": "b",
@@ -3169,7 +3728,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Außergewöhnliche Schifffahrtsbehinderung."
+        "text": "Außergewöhnliche Schifffahrtsbehinderung.",
+        "highlighted_keywords": [
+          "außergewöhnliche",
+          "schifffahrtsbehinderung"
+        ]
       },
       {
         "letter": "b",
@@ -3199,7 +3762,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Kennzeichnung der Mitte von Schifffahrtswegen."
+        "text": "Kennzeichnung der Mitte von Schifffahrtswegen.",
+        "highlighted_keywords": [
+          "mitte",
+          "schifffahrtswegen"
+        ]
       },
       {
         "letter": "b",
@@ -3229,7 +3796,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die Steuerbordseite des Fahrwassers."
+        "text": "Die Steuerbordseite des Fahrwassers.",
+        "highlighted_keywords": [
+          "steuerbordseite"
+        ]
       },
       {
         "letter": "b",
@@ -3259,7 +3829,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die Backbordseite des Fahrwassers."
+        "text": "Die Backbordseite des Fahrwassers.",
+        "highlighted_keywords": [
+          "backbordseite"
+        ]
       },
       {
         "letter": "b",
@@ -3289,7 +3862,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die Steuerbordseite des Fahrwassers."
+        "text": "Die Steuerbordseite des Fahrwassers.",
+        "highlighted_keywords": [
+          "steuerbordseite"
+        ]
       },
       {
         "letter": "b",
@@ -3319,7 +3895,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die Backbordseite des Fahrwassers."
+        "text": "Die Backbordseite des Fahrwassers.",
+        "highlighted_keywords": [
+          "backbordseite"
+        ]
       },
       {
         "letter": "b",
@@ -3349,7 +3928,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Steuerbordseite des durchgehenden Fahrwassers/Backbordseite des abzweigenden oder einmündenden Fahrwassers."
+        "text": "Steuerbordseite des durchgehenden Fahrwassers/Backbordseite des abzweigenden oder einmündenden Fahrwassers.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -3379,7 +3959,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Backbordseite des durchgehenden Fahrwassers, Steuerbordseite des abzweigenden oder einmündenden Fahrwassers."
+        "text": "Backbordseite des durchgehenden Fahrwassers, Steuerbordseite des abzweigenden oder einmündenden Fahrwassers.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -3404,7 +3985,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Unterbrochen (2) rot, Heultonne."
+        "text": "Unterbrochen (2) rot, Heultonne.",
+        "highlighted_keywords": [
+          "heultonne",
+          "unterbrochen"
+        ]
       },
       {
         "letter": "b",
@@ -3429,7 +4014,12 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Grünes Blitzfeuer, Funkelfeuer oder unterbrochenes Feuer in Gruppen."
+        "text": "Grünes Blitzfeuer, Funkelfeuer oder unterbrochenes Feuer in Gruppen.",
+        "highlighted_keywords": [
+          "feuer",
+          "gruppen",
+          "unterbrochenes"
+        ]
       },
       {
         "letter": "b",
@@ -3454,7 +4044,12 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Rotes Blitzfeuer, Funkelfeuer oder unterbrochenes Feuer in Gruppen."
+        "text": "Rotes Blitzfeuer, Funkelfeuer oder unterbrochenes Feuer in Gruppen.",
+        "highlighted_keywords": [
+          "feuer",
+          "gruppen",
+          "unterbrochenes"
+        ]
       },
       {
         "letter": "b",
@@ -3484,7 +4079,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, Nordquadrant."
+        "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, Nordquadrant.",
+        "highlighted_keywords": [
+          "nordquadrant"
+        ]
       },
       {
         "letter": "b",
@@ -3514,7 +4112,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, Ostquadrant."
+        "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, Ostquadrant.",
+        "highlighted_keywords": [
+          "ostquadrant"
+        ]
       },
       {
         "letter": "b",
@@ -3544,7 +4145,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, Südquadrant."
+        "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, Südquadrant.",
+        "highlighted_keywords": [
+          "südquadrant"
+        ]
       },
       {
         "letter": "b",
@@ -3574,7 +4178,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, Westquadrant."
+        "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, Westquadrant.",
+        "highlighted_keywords": [
+          "westquadrant"
+        ]
       },
       {
         "letter": "b",
@@ -3604,7 +4211,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, die nördlich zu passieren ist."
+        "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, die nördlich zu passieren ist.",
+        "highlighted_keywords": [
+          "nördlich"
+        ]
       },
       {
         "letter": "b",
@@ -3634,7 +4244,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, die östlich zu passieren ist."
+        "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, die östlich zu passieren ist.",
+        "highlighted_keywords": [
+          "östlich"
+        ]
       },
       {
         "letter": "b",
@@ -3664,7 +4277,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, Südquadrant."
+        "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, Südquadrant.",
+        "highlighted_keywords": [
+          "südquadrant"
+        ]
       },
       {
         "letter": "b",
@@ -3694,7 +4310,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, Westquadrant. Sie ist westlich zu passieren."
+        "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, Westquadrant. Sie ist westlich zu passieren.",
+        "highlighted_keywords": [
+          "westlich",
+          "westquadrant"
+        ]
       },
       {
         "letter": "b",
@@ -3724,7 +4344,14 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Eine Einzelgefahrenstelle, die an allen Seiten passiert werden kann."
+        "text": "Eine Einzelgefahrenstelle, die an allen Seiten passiert werden kann.",
+        "highlighted_keywords": [
+          "allen",
+          "eine",
+          "einzelgefahrenstelle",
+          "kann",
+          "seiten"
+        ]
       },
       {
         "letter": "b",
@@ -3749,7 +4376,14 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Eine Einzelgefahrenstelle, die an allen Seiten passiert werden kann."
+        "text": "Eine Einzelgefahrenstelle, die an allen Seiten passiert werden kann.",
+        "highlighted_keywords": [
+          "allen",
+          "eine",
+          "einzelgefahrenstelle",
+          "kann",
+          "seiten"
+        ]
       },
       {
         "letter": "b",
@@ -3774,7 +4408,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Sektorenfeuer, das ein Fahrwasser bezeichnet."
+        "text": "Sektorenfeuer, das ein Fahrwasser bezeichnet.",
+        "highlighted_keywords": [
+          "bezeichnet",
+          "ein"
+        ]
       },
       {
         "letter": "b",
@@ -3799,7 +4437,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "In Fahrtrichtung an der rechten Seite des weißen Leitsektors halten."
+        "text": "In Fahrtrichtung an der rechten Seite des weißen Leitsektors halten.",
+        "highlighted_keywords": [
+          "rechten"
+        ]
       },
       {
         "letter": "b",
@@ -3824,7 +4465,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ober- und Unterfeuer, die in Deckung zu bringen sind."
+        "text": "Ober- und Unterfeuer, die in Deckung zu bringen sind.",
+        "highlighted_keywords": [
+          "bringen",
+          "deckung",
+          "die",
+          "sind"
+        ]
       },
       {
         "letter": "b",
@@ -3849,7 +4496,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Sektorenfeuer, das auf eine Kursänderung im Fahrwasser hinweist."
+        "text": "Sektorenfeuer, das auf eine Kursänderung im Fahrwasser hinweist.",
+        "highlighted_keywords": [
+          "auf",
+          "eine",
+          "hinweist",
+          "kursänderung"
+        ]
       },
       {
         "letter": "b",
@@ -3874,7 +4527,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Beim Übergang vom Ankündigungssektor in den Kursänderungssektor die Kursänderung vornehmen."
+        "text": "Beim Übergang vom Ankündigungssektor in den Kursänderungssektor die Kursänderung vornehmen.",
+        "highlighted_keywords": [
+          "ankündigungssektor",
+          "kursänderungssektor",
+          "vom",
+          "übergang"
+        ]
       },
       {
         "letter": "b",
@@ -3899,7 +4558,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die Lichterscheinung ist stets länger als die Verdunkelung."
+        "text": "Die Lichterscheinung ist stets länger als die Verdunkelung.",
+        "highlighted_keywords": [
+          "länger"
+        ]
       },
       {
         "letter": "b",
@@ -3924,7 +4586,17 @@
     "answers": [
       {
         "letter": "a",
-        "text": "In Seekarten und Sportschifffahrtskarten des Bundesamtes für Seeschifffahrt und Hydrographie."
+        "text": "In Seekarten und Sportschifffahrtskarten des Bundesamtes für Seeschifffahrt und Hydrographie.",
+        "highlighted_keywords": [
+          "bundesamtes",
+          "des",
+          "für",
+          "hydrographie",
+          "seekarten",
+          "seeschifffahrt",
+          "sportschifffahrtskarten",
+          "und"
+        ]
       },
       {
         "letter": "b",
@@ -3949,7 +4621,17 @@
     "answers": [
       {
         "letter": "a",
-        "text": "In Seekarten und Sportschifffahrtskarten des Bundesamtes für Seeschifffahrt und Hydrographie."
+        "text": "In Seekarten und Sportschifffahrtskarten des Bundesamtes für Seeschifffahrt und Hydrographie.",
+        "highlighted_keywords": [
+          "bundesamtes",
+          "des",
+          "für",
+          "hydrographie",
+          "seekarten",
+          "seeschifffahrt",
+          "sportschifffahrtskarten",
+          "und"
+        ]
       },
       {
         "letter": "b",
@@ -3974,7 +4656,16 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die Tiere sollen nicht gestört oder vertrieben werden."
+        "text": "Die Tiere sollen nicht gestört oder vertrieben werden.",
+        "highlighted_keywords": [
+          "die",
+          "gestört",
+          "oder",
+          "sollen",
+          "tiere",
+          "vertrieben",
+          "werden"
+        ]
       },
       {
         "letter": "b",
@@ -3999,7 +4690,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "300mbis 500 m."
+        "text": "300mbis 500 m.",
+        "highlighted_keywords": [
+          "300mbis",
+          "500"
+        ]
       },
       {
         "letter": "b",
@@ -4024,7 +4719,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Lichterscheinung kürzer als Verdunkelung, Blink mindestens 2slang."
+        "text": "Lichterscheinung kürzer als Verdunkelung, Blink mindestens 2slang.",
+        "highlighted_keywords": [
+          "2slang"
+        ]
       },
       {
         "letter": "b",
@@ -4049,7 +4747,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Lichterscheinung kürzer als Verdunkelung, Blitz weniger als 2 s lang."
+        "text": "Lichterscheinung kürzer als Verdunkelung, Blitz weniger als 2 s lang.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -4074,7 +4773,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "50 bis 60 aufeinanderfolgende Lichterscheinungen pro Minute."
+        "text": "50 bis 60 aufeinanderfolgende Lichterscheinungen pro Minute.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -4099,7 +4799,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Lichterscheinung und Verdunkelung von gleicher Länge."
+        "text": "Lichterscheinung und Verdunkelung von gleicher Länge.",
+        "highlighted_keywords": [
+          "gleicher",
+          "länge",
+          "und",
+          "von"
+        ]
       },
       {
         "letter": "b",
@@ -4124,7 +4830,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Zeitraum vom Einsetzen der Taktkennung bis zum Einsetzen der nächsten gleichen Taktkennung."
+        "text": "Zeitraum vom Einsetzen der Taktkennung bis zum Einsetzen der nächsten gleichen Taktkennung.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -4149,7 +4856,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Befahrensregelungen beachten."
+        "text": "Befahrensregelungen beachten.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -4174,7 +4882,15 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Befahrensverbote, Befahrensbeschränkungen, Geschwindigkeitsbeschränkungen, besondere Regelungen für das Wasserskilaufen, das Fahren mit Wassermotorrädern und das Segelsurfen."
+        "text": "Befahrensverbote, Befahrensbeschränkungen, Geschwindigkeitsbeschränkungen, besondere Regelungen für das Wasserskilaufen, das Fahren mit Wassermotorrädern und das Segelsurfen.",
+        "highlighted_keywords": [
+          "fahren",
+          "mit",
+          "segelsurfen",
+          "und",
+          "wassermotorrädern",
+          "wasserskilaufen"
+        ]
       },
       {
         "letter": "b",
@@ -4199,7 +4915,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Bestimmte Wassersportgeräte."
+        "text": "Bestimmte Wassersportgeräte.",
+        "highlighted_keywords": [
+          "wassersportgeräte"
+        ]
       },
       {
         "letter": "b",
@@ -4224,7 +4943,12 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Ausgewiesene Wasserflächen für den gewerblichen Verkehr."
+        "text": "Ausgewiesene Wasserflächen für den gewerblichen Verkehr.",
+        "highlighted_keywords": [
+          "den",
+          "gewerblichen",
+          "verkehr"
+        ]
       },
       {
         "letter": "b",
@@ -4249,7 +4973,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "12 Knoten über Grund."
+        "text": "12 Knoten über Grund.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -4274,7 +4999,18 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Sämtliche Abfälle einschließlich Öle und Betriebsstoffe an Bord in geeigneten Behältern sammeln und an Land vorschriftsmäßig entsorgen."
+        "text": "Sämtliche Abfälle einschließlich Öle und Betriebsstoffe an Bord in geeigneten Behältern sammeln und an Land vorschriftsmäßig entsorgen.",
+        "highlighted_keywords": [
+          "behältern",
+          "betriebsstoffe",
+          "bord",
+          "einschließlich",
+          "geeigneten",
+          "land",
+          "sammeln",
+          "sämtliche",
+          "vorschriftsmäßig"
+        ]
       },
       {
         "letter": "b",
@@ -4299,7 +5035,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Seekarten, Leuchtfeuerverzeichnis, Seehandbücher, Gezeitentafeln oder -kalender, Funkdienst für die Klein- und Sportschifffahrt, Nachrichten für Seefahrer (NfS), Bekanntmachungen für Seefahrer (BfS)."
+        "text": "Seekarten, Leuchtfeuerverzeichnis, Seehandbücher, Gezeitentafeln oder -kalender, Funkdienst für die Klein- und Sportschifffahrt, Nachrichten für Seefahrer (NfS), Bekanntmachungen für Seefahrer (BfS).",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -4324,7 +5061,12 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Sie enthalten alle Veränderungen hinsichtlich Betonnung, Befeuerung, Wracks, Untiefen sowie andere die Schifffahrt betreffende Maßnahmen und Ereignisse."
+        "text": "Sie enthalten alle Veränderungen hinsichtlich Betonnung, Befeuerung, Wracks, Untiefen sowie andere die Schifffahrt betreffende Maßnahmen und Ereignisse.",
+        "highlighted_keywords": [
+          "ereignisse",
+          "maßnahmen",
+          "und"
+        ]
       },
       {
         "letter": "b",
@@ -4349,7 +5091,14 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Steile und aufbäumende Seen (Brecher)."
+        "text": "Steile und aufbäumende Seen (Brecher).",
+        "highlighted_keywords": [
+          "aufbäumende",
+          "brecher",
+          "seen",
+          "steile",
+          "und"
+        ]
       },
       {
         "letter": "b",
@@ -4374,7 +5123,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "In den See- und Hafenhandbüchern."
+        "text": "In den See- und Hafenhandbüchern.",
+        "highlighted_keywords": [
+          "hafenhandbüchern",
+          "see"
+        ]
       },
       {
         "letter": "b",
@@ -4399,7 +5152,14 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Dass die Karte auf den neuesten Stand berichtigt ist."
+        "text": "Dass die Karte auf den neuesten Stand berichtigt ist.",
+        "highlighted_keywords": [
+          "berichtigt",
+          "den",
+          "karte",
+          "neuesten",
+          "stand"
+        ]
       },
       {
         "letter": "b",
@@ -4424,7 +5184,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "In Meter und Dezimeter."
+        "text": "In Meter und Dezimeter.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -4449,7 +5210,12 @@
     "answers": [
       {
         "letter": "a",
-        "text": "In der INT1/Karte 1."
+        "text": "In der INT1/Karte 1.",
+        "highlighted_keywords": [
+          "der",
+          "int1",
+          "karte"
+        ]
       },
       {
         "letter": "b",
@@ -4474,7 +5240,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Leuchtfeuerverzeichnis, Seehandbuch, Seekarten."
+        "text": "Leuchtfeuerverzeichnis, Seehandbuch, Seekarten.",
+        "highlighted_keywords": [
+          "seekarten"
+        ]
       },
       {
         "letter": "b",
@@ -4499,7 +5268,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Am rechten oder linken Kartenrand in Höhe des Standortes."
+        "text": "Am rechten oder linken Kartenrand in Höhe des Standortes.",
+        "highlighted_keywords": [
+          "linken",
+          "rechten"
+        ]
       },
       {
         "letter": "b",
@@ -4524,7 +5297,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die Länge einer Bogenminute auf einem größten Kreis der Erdkugel, 1.852 m."
+        "text": "Die Länge einer Bogenminute auf einem größten Kreis der Erdkugel, 1.852 m.",
+        "highlighted_keywords": [
+          "852",
+          "erdkugel",
+          "größten",
+          "kreis"
+        ]
       },
       {
         "letter": "b",
@@ -4549,7 +5328,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Das sind die in einer Stunde zurückgelegten Seemeilen."
+        "text": "Das sind die in einer Stunde zurückgelegten Seemeilen.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -4574,7 +5354,14 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Aus der für das betreffende Schiff aufgestellten Deviationstabelle."
+        "text": "Aus der für das betreffende Schiff aufgestellten Deviationstabelle.",
+        "highlighted_keywords": [
+          "aufgestellten",
+          "betreffende",
+          "das",
+          "deviationstabelle",
+          "schiff"
+        ]
       },
       {
         "letter": "b",
@@ -4599,7 +5386,12 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Das Feststellen der Richtung eines bekannten feststehenden Objektes durch Winkelmessung."
+        "text": "Das Feststellen der Richtung eines bekannten feststehenden Objektes durch Winkelmessung.",
+        "highlighted_keywords": [
+          "eines",
+          "objektes",
+          "richtung"
+        ]
       },
       {
         "letter": "b",
@@ -4624,7 +5416,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Durch die Peilung eines bekannten feststehenden Objektes und Eintragung der rechtweisenden Peilung in die Seekarte."
+        "text": "Durch die Peilung eines bekannten feststehenden Objektes und Eintragung der rechtweisenden Peilung in die Seekarte.",
+        "highlighted_keywords": [
+          "bekannten",
+          "feststehenden",
+          "objektes",
+          "und"
+        ]
       },
       {
         "letter": "b",
@@ -4649,7 +5447,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die Versetzung des Schiffes über Grund in Richtung und Distanz."
+        "text": "Die Versetzung des Schiffes über Grund in Richtung und Distanz.",
+        "highlighted_keywords": [
+          "grund",
+          "über"
+        ]
       },
       {
         "letter": "b",
@@ -4674,7 +5476,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die Versetzung des Schiffes über Grund in Richtung und Distanz."
+        "text": "Die Versetzung des Schiffes über Grund in Richtung und Distanz.",
+        "highlighted_keywords": [
+          "grund",
+          "über"
+        ]
       },
       {
         "letter": "b",
@@ -4699,7 +5505,14 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Schiffsort, der unter Berücksichtigung der gesteuerten Kurse und zurückgelegten Distanzen und aller vorhersehbaren Einflüsse rechnerisch und zeichnerisch ermittelt wird."
+        "text": "Schiffsort, der unter Berücksichtigung der gesteuerten Kurse und zurückgelegten Distanzen und aller vorhersehbaren Einflüsse rechnerisch und zeichnerisch ermittelt wird.",
+        "highlighted_keywords": [
+          "aller",
+          "einflüsse",
+          "rechnerisch",
+          "vorhersehbaren",
+          "zeichnerisch"
+        ]
       },
       {
         "letter": "b",
@@ -4724,7 +5537,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Der Steuerstrich muss parallel zur Kiellinie verlaufen. Der Kompass muss gut ablesbar sein und darf nicht in der Nähe von Eisenteilen aufgestellt werden."
+        "text": "Der Steuerstrich muss parallel zur Kiellinie verlaufen. Der Kompass muss gut ablesbar sein und darf nicht in der Nähe von Eisenteilen aufgestellt werden.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -4749,7 +5563,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Das Fallen des Wassers vom Hochwasser zum folgenden Niedrigwasser."
+        "text": "Das Fallen des Wassers vom Hochwasser zum folgenden Niedrigwasser.",
+        "highlighted_keywords": [
+          "das",
+          "des",
+          "fallen",
+          "wassers"
+        ]
       },
       {
         "letter": "b",
@@ -4774,7 +5594,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Das Steigen des Wassers vom Niedrigwasser zum folgenden Hochwasser."
+        "text": "Das Steigen des Wassers vom Niedrigwasser zum folgenden Hochwasser.",
+        "highlighted_keywords": [
+          "das",
+          "des",
+          "steigen",
+          "wassers"
+        ]
       },
       {
         "letter": "b",
@@ -4799,7 +5625,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Der Zeitraum zwischen einem Niedrigwasser und dem nächstfolgenden Niedrigwasser."
+        "text": "Der Zeitraum zwischen einem Niedrigwasser und dem nächstfolgenden Niedrigwasser.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -4824,7 +5651,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Eintritt des niedrigsten Wasserstands beim Übergang vom Fallen zum Steigen."
+        "text": "Eintritt des niedrigsten Wasserstands beim Übergang vom Fallen zum Steigen.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -4849,7 +5677,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Eintritt des höchsten Wasserstands beim Übergang vom Steigen zum Fallen."
+        "text": "Eintritt des höchsten Wasserstands beim Übergang vom Steigen zum Fallen.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -4874,7 +5703,12 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Unterschied zwischen den Höhen des Hoch- und des Niedrigwassers."
+        "text": "Unterschied zwischen den Höhen des Hoch- und des Niedrigwassers.",
+        "highlighted_keywords": [
+          "des",
+          "hoch",
+          "niedrigwassers"
+        ]
       },
       {
         "letter": "b",
@@ -4899,7 +5733,14 @@
     "answers": [
       {
         "letter": "a",
-        "text": "In den Gezeitentafeln oder dem Gezeitenkalender des Bundesamtes für Seeschifffahrt und Hydrographie."
+        "text": "In den Gezeitentafeln oder dem Gezeitenkalender des Bundesamtes für Seeschifffahrt und Hydrographie.",
+        "highlighted_keywords": [
+          "dem",
+          "den",
+          "gezeitenkalender",
+          "gezeitentafeln",
+          "oder"
+        ]
       },
       {
         "letter": "b",
@@ -4924,7 +5765,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Mindestens zwei- oder dreifache Wellenlänge."
+        "text": "Mindestens zwei- oder dreifache Wellenlänge.",
+        "highlighted_keywords": [
+          "wellenlänge"
+        ]
       },
       {
         "letter": "b",
@@ -4949,7 +5793,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Die Schleppleine ist den Seegangsverhältnissen anzupassen. Die Schleppgeschwindigkeit darf nicht größer sein als die Geschwindigkeit, die der Anhang frei fahrend bei Verdrängerfahrt erreichen kann. Ein ruckartiges Steifkommen der Schleppleine ist zu vermeiden."
+        "text": "Die Schleppleine ist den Seegangsverhältnissen anzupassen. Die Schleppgeschwindigkeit darf nicht größer sein als die Geschwindigkeit, die der Anhang frei fahrend bei Verdrängerfahrt erreichen kann. Ein ruckartiges Steifkommen der Schleppleine ist zu vermeiden.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -4974,7 +5819,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Mit dem Treibanker oder anderen geeigneten schwimmfähigen Gegenständen."
+        "text": "Mit dem Treibanker oder anderen geeigneten schwimmfähigen Gegenständen.",
+        "highlighted_keywords": [
+          "dem"
+        ]
       },
       {
         "letter": "b",
@@ -4999,7 +5847,12 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Um Schäden durch Seeschlag zu vermeiden."
+        "text": "Um Schäden durch Seeschlag zu vermeiden.",
+        "highlighted_keywords": [
+          "durch",
+          "schäden",
+          "seeschlag"
+        ]
       },
       {
         "letter": "b",
@@ -5029,7 +5882,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Wind aus Richtung Nordwest; Stärke:Bft. 3; wolkenlos."
+        "text": "Wind aus Richtung Nordwest; Stärke:Bft. 3; wolkenlos.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -5054,7 +5908,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Windstärken von 0 bis 12 und die Auswirkungen auf die See."
+        "text": "Windstärken von 0 bis 12 und die Auswirkungen auf die See.",
+        "highlighted_keywords": [
+          "see"
+        ]
       },
       {
         "letter": "b",
@@ -5079,7 +5936,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Durch Isobaren und in Hektopascal."
+        "text": "Durch Isobaren und in Hektopascal.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -5104,7 +5962,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Mit Starkwind oder Sturm."
+        "text": "Mit Starkwind oder Sturm.",
+        "highlighted_keywords": [
+          "starkwind",
+          "sturm"
+        ]
       },
       {
         "letter": "b",
@@ -5129,7 +5991,11 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Orte gleichen Luftdrucks."
+        "text": "Orte gleichen Luftdrucks.",
+        "highlighted_keywords": [
+          "gleichen",
+          "luftdrucks"
+        ]
       },
       {
         "letter": "b",
@@ -5159,7 +6025,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Abbildung eines Hochdruckgebietes auf der Nordhalbkugel, Isobaren mit Angabe des Luftdrucks inhPa."
+        "text": "Abbildung eines Hochdruckgebietes auf der Nordhalbkugel, Isobaren mit Angabe des Luftdrucks inhPa.",
+        "highlighted_keywords": [
+          "inhpa"
+        ]
       },
       {
         "letter": "b",
@@ -5189,7 +6058,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Abbildung eines Tiefdruckgebietes auf der Nordhalbkugel mit Warm- und Kaltfront, Isobaren mit Angabe des Luftdrucks in hPa, warme und kalte Luftströmung."
+        "text": "Abbildung eines Tiefdruckgebietes auf der Nordhalbkugel mit Warm- und Kaltfront, Isobaren mit Angabe des Luftdrucks in hPa, warme und kalte Luftströmung.",
+        "highlighted_keywords": [
+          "warm"
+        ]
       },
       {
         "letter": "b",
@@ -5214,7 +6086,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Windstärke 6 und 7 der Beaufortskala."
+        "text": "Windstärke 6 und 7 der Beaufortskala.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -5239,7 +6112,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Windstärke 8 und mehr der Beaufortskala."
+        "text": "Windstärke 8 und mehr der Beaufortskala.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -5264,7 +6138,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Windstärke 5 der Beaufortskala."
+        "text": "Windstärke 5 der Beaufortskala.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -5289,7 +6164,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Windstärken 10, 11 und 12 der Beaufortskala."
+        "text": "Windstärken 10, 11 und 12 der Beaufortskala.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -5314,7 +6190,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Das Fahrwasser verlassen und wenn möglich, Flachwassergebiet aufsuchen und ankern. Wenn dies nicht möglich ist, im Fahrwasser äußerst rechts halten."
+        "text": "Das Fahrwasser verlassen und wenn möglich, Flachwassergebiet aufsuchen und ankern. Wenn dies nicht möglich ist, im Fahrwasser äußerst rechts halten.",
+        "highlighted_keywords": [
+          "aufsuchen",
+          "das",
+          "flachwassergebiet",
+          "verlassen"
+        ]
       },
       {
         "letter": "b",
@@ -5339,7 +6221,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Der Kollisionsverhütung."
+        "text": "Der Kollisionsverhütung.",
+        "highlighted_keywords": [
+          "kollisionsverhütung"
+        ]
       },
       {
         "letter": "b",
@@ -5364,7 +6249,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Schiffsdaten (statisch und dynamisch), reisebezogene Daten."
+        "text": "Schiffsdaten (statisch und dynamisch), reisebezogene Daten.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -5389,7 +6275,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Insbesondere alle Navigationsanlagen sorgfältig gebrauchen, die Sichtbarkeit des eigenen Fahrzeugs erhöhen (z. B. Radarreflektor, AIS) und in einem Revier mit Landradarberatung die Radarberatung über UKW-Sprechfunk mithören."
+        "text": "Insbesondere alle Navigationsanlagen sorgfältig gebrauchen, die Sichtbarkeit des eigenen Fahrzeugs erhöhen (z. B. Radarreflektor, AIS) und in einem Revier mit Landradarberatung die Radarberatung über UKW-Sprechfunk mithören.",
+        "highlighted_keywords": [
+          "mithören"
+        ]
       },
       {
         "letter": "b",
@@ -5414,7 +6303,15 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Verschlusszustand herbeiführen, lose Gegenstände festzurren, Rettungsweste anlegen und andere Rettungsmittel bereithalten; wenn erforderlich und möglich Schutzhafen anlaufen."
+        "text": "Verschlusszustand herbeiführen, lose Gegenstände festzurren, Rettungsweste anlegen und andere Rettungsmittel bereithalten; wenn erforderlich und möglich Schutzhafen anlaufen.",
+        "highlighted_keywords": [
+          "anlaufen",
+          "anlegen",
+          "erforderlich",
+          "möglich",
+          "schutzhafen",
+          "wenn"
+        ]
       },
       {
         "letter": "b",
@@ -5439,7 +6336,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Leinenverbindung, Rettungsschlaufe, Bergenetz, Talje, Badeleiter, Großbaum."
+        "text": "Leinenverbindung, Rettungsschlaufe, Bergenetz, Talje, Badeleiter, Großbaum.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -5464,7 +6362,8 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Möglichst am Fahrzeug bleiben und die Besatzung zusammenhalten; unnötigen Kräfteverschleiß vermeiden und Aufmerksamkeit zur Hilfeleistung erregen."
+        "text": "Möglichst am Fahrzeug bleiben und die Besatzung zusammenhalten; unnötigen Kräfteverschleiß vermeiden und Aufmerksamkeit zur Hilfeleistung erregen.",
+        "highlighted_keywords": []
       },
       {
         "letter": "b",
@@ -5489,7 +6388,13 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Sicherheitsleinen bzw. -gurte spannen, Sicherheitsgurt anlegen und an den dafür vorgesehenen Stellen einpicken."
+        "text": "Sicherheitsleinen bzw. -gurte spannen, Sicherheitsgurt anlegen und an den dafür vorgesehenen Stellen einpicken.",
+        "highlighted_keywords": [
+          "dafür",
+          "den",
+          "stellen",
+          "vorgesehenen"
+        ]
       },
       {
         "letter": "b",
@@ -5514,7 +6419,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Leuchtrakete mit rotem Leuchtstern oder rot brennende Handfackel, anhaltendes Ertönen eines Nebelsignalgerätes, dreimaliges Gebenper Licht oder Ton, dreimal das Wort MAYDAY über Sprechfunk, seitliches Heben und Senken der Arme, FlaggensignalNC,EPIRB,DSC, Radartransponder."
+        "text": "Leuchtrakete mit rotem Leuchtstern oder rot brennende Handfackel, anhaltendes Ertönen eines Nebelsignalgerätes, dreimaliges Gebenper Licht oder Ton, dreimal das Wort MAYDAY über Sprechfunk, seitliches Heben und Senken der Arme, FlaggensignalNC,EPIRB,DSC, Radartransponder.",
+        "highlighted_keywords": [
+          "flaggensignalnc"
+        ]
       },
       {
         "letter": "b",
@@ -5539,7 +6447,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Fahrzeug in Seenot."
+        "text": "Fahrzeug in Seenot.",
+        "highlighted_keywords": [
+          "seenot"
+        ]
       },
       {
         "letter": "b",
@@ -5564,7 +6475,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Fahrzeug in Seenot."
+        "text": "Fahrzeug in Seenot.",
+        "highlighted_keywords": [
+          "seenot"
+        ]
       },
       {
         "letter": "b",
@@ -5594,7 +6508,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Seenotsignal."
+        "text": "Seenotsignal.",
+        "highlighted_keywords": [
+          "seenotsignal"
+        ]
       },
       {
         "letter": "b",
@@ -5619,7 +6536,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Seenotfall."
+        "text": "Seenotfall.",
+        "highlighted_keywords": [
+          "seenotfall"
+        ]
       },
       {
         "letter": "b",
@@ -5649,7 +6569,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Fahrzeug in Seenot."
+        "text": "Fahrzeug in Seenot.",
+        "highlighted_keywords": [
+          "seenot"
+        ]
       },
       {
         "letter": "b",
@@ -5679,7 +6602,10 @@
     "answers": [
       {
         "letter": "a",
-        "text": "Fahrzeug in Seenot."
+        "text": "Fahrzeug in Seenot.",
+        "highlighted_keywords": [
+          "seenot"
+        ]
       },
       {
         "letter": "b",

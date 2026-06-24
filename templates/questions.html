@@ -6,6 +6,11 @@
     <title>Alle Fragen - Quiz-App</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     <style>
+		.keyword-highlight {
+			font-weight: bold;
+			text-decoration: underline;
+			color: #d32f2f; /* Ein dezentes Rot/Dunkelgelb sticht gut hervor */
+		}
         .questions-header {
             margin-top: 15px;
             display: flex;
@@ -343,6 +348,20 @@
     </div>
 
     <script>
+		function highlightText(text, keywords) {
+			if (!keywords || !Array.isArray(keywords) || keywords.length === 0) {
+				return text;
+			}
+			let highlightedText = text;
+			keywords.forEach(keyword => {
+				if (keyword.trim() !== "") {
+					// "g" für global, "i" für Case-Insensitive, "b" für Wortgrenzen bei Bedarf weggelassen
+					const regex = new RegExp(`(${keyword})`, 'gi');
+					highlightedText = highlightedText.replace(regex, '<span class="keyword-highlight">$1</span>');
+				}
+			});
+			return highlightedText;
+		}
         let allQuestions = [];
         let currentFilter = 'all';
 
@@ -426,18 +445,21 @@
                 console.log(`  Keine Bilder vorhanden (images=${question.images})`);
             }
 
-            const answersHtml = question.answers
-                .map(ans => {
-                    const isCorrect = ans.letter === question.correct_answer;
-                    return `
-                        <div class="answer-item ${isCorrect ? 'correct' : ''}">
-                            <span class="answer-letter">${ans.letter.toUpperCase()})</span>
-                            <span class="answer-text">${ans.text}</span>
-                            ${isCorrect ? '<span class="correct-badge">✓ Richtig</span>' : ''}
-                        </div>
-                    `;
-                })
-                .join('');
+			const answersHtml = question.answers
+				.map(ans => {
+					const isCorrect = ans.letter === question.correct_answer;
+					// Text mit Keywords formatieren
+					const formattedText = highlightText(ans.text, ans.highlighted_keywords);
+					
+					return `
+						<div class="answer-item ${isCorrect ? 'correct' : ''}">
+							<span class="answer-letter">${ans.letter.toUpperCase()})</span>
+							<span class="answer-text">${formattedText}</span>
+							${isCorrect ? '<span class="correct-badge">✓ Richtig</span>' : ''}
+						</div>
+					`;
+				})
+				.join('');
 
             return `
                 <div class="question-item collapsed">
