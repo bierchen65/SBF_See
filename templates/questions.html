@@ -385,45 +385,20 @@
         function renderQuestions() {
             const searchTerm = document.getElementById('searchBox').value.toLowerCase();
             const container = document.getElementById('questionsContainer');
-
+        
             let filteredQuestions = allQuestions;
-
+        
             // Filter nach Kategorie
             if (currentFilter !== 'all') {
-                // Wir filtern hier nach der Position in den original JSON-Kategorien
-                // Da wir das info nicht haben, zeigen wir alle für 'all' und implementieren 
-                // später ein besseres system
+                filteredQuestions = filteredQuestions.filter(q => q.category === currentFilter);
             }
-
+        
             // Filter nach Suchtext
             if (searchTerm) {
                 filteredQuestions = filteredQuestions.filter(q => 
                     q.question.toLowerCase().includes(searchTerm)
                 );
             }
-
-            if (filteredQuestions.length === 0) {
-                container.innerHTML = '<div class="no-results">Keine Fragen gefunden.</div>';
-                return;
-            }
-
-            container.innerHTML = filteredQuestions
-                .map((q, index) => createQuestionHTML(q, index + 1))
-                .join('');
-
-            // Event Listener für Collapse/Expand
-            document.querySelectorAll('.question-item.collapsed').forEach(item => {
-                item.addEventListener('click', function() {
-                    toggleQuestion(this);
-                });
-            });
-
-            // Zeige Anzahl
-            const countDiv = document.createElement('div');
-            countDiv.className = 'results-count';
-            countDiv.textContent = `${filteredQuestions.length} Frage(n) gefunden`;
-            container.appendChild(countDiv);
-        }
 
         function createQuestionHTML(question, number) {
             let imagesHtml = '';

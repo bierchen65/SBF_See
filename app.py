@@ -327,13 +327,14 @@ def get_all_questions():
     """Gebe alle Fragen mit Antworten und korrekter Markierung zurück"""
     result = []
     
-    for cat_questions in QUESTIONS.values():
+    for category, cat_questions in QUESTIONS.items():
         for q in cat_questions:
             original_correct = q.get('correct_answer') or q.get('correct') or 'a'
             correct_idx = ord(str(original_correct).lower()) - ord('a')
             
             question_data = {
                 'id': q['id'],
+                'category': category,
                 'question': clean_question_text(q['question']),
                 'images': q.get('images', []),
                 'answers': q['answers'],
@@ -341,6 +342,8 @@ def get_all_questions():
                 'correct_idx': correct_idx
             }
             result.append(question_data)
+    
+    return jsonify(result)
     
     return jsonify(result)
 def get_struggling_questions():
