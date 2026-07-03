@@ -390,7 +390,9 @@
         
             // Filter nach Kategorie
             if (currentFilter !== 'all') {
-                filteredQuestions = filteredQuestions.filter(q => q.category === currentFilter);
+                // Wir filtern hier nach der Position in den original JSON-Kategorien
+                // Da wir das info nicht haben, zeigen wir alle für 'all' und implementieren 
+                // später ein besseres system
             }
         
             // Filter nach Suchtext
