@@ -130,13 +130,16 @@
         
         // Lade die erste Frage
         async function loadFirstQuestion() {
+            const params = new URLSearchParams(window.location.search);
+            const category = params.get('category') || null;
+            
             try {
                 const response = await fetch('/api/start-quiz', {
                     method: 'POST',
                     headers: {
                         'Content-Type': 'application/json'
                     },
-                    body: JSON.stringify({})
+                    body: JSON.stringify({ category: category })
                 });
                 
                 if (response.ok) {

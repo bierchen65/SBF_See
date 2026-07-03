@@ -126,29 +126,12 @@
             return card;
         }
         
-        async function startQuiz(category) {
-            try {
-                const response = await fetch('/api/start-quiz', {
-                    method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json'
-                    },
-                    body: JSON.stringify({
-                        category: category === 'all' ? null : category
-                    })
-                });
-                
-                if (response.ok) {
-                    window.location.href = '/quiz';
-                } else {
-                    alert('Fehler beim Starten des Quiz');
-                }
-            } catch (error) {
-                console.error('Fehler:', error);
-                alert('Fehler beim Starten des Quiz');
-            }
-        }
-        
+  
+        function startQuiz(category) {
+            const query = category === 'all' ? '' : '?category=' + encodeURIComponent(category);
+            window.location.href = '/quiz' + query;
+        }     
+                 
         loadCategories();
     </script>
 </body>
