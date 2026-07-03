@@ -35,7 +35,7 @@
       {
         "letter": "a",
         "text": "Wenn man infolge körperlicher oder geistiger Mängel oder infolge des Genusses alkoholischer Getränke oder anderer berauschender Mittel in der sicheren Führung behindert ist oder wenn eine Blutalkoholkonzentration von 0,5 ‰ oder mehr im Körper vorhanden ist.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["0,5 ‰"]
       },
       {
         "letter": "b",
@@ -61,7 +61,7 @@
       {
         "letter": "a",
         "text": "Wenn es weder vor Anker liegt noch an Land festgemacht ist noch auf Grund sitzt.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["noch auf Grund sitzt"]
       },
       {
         "letter": "b",
@@ -92,7 +92,7 @@
       {
         "letter": "a",
         "text": "Etwa 1 Sekunde.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Etwa"]
       },
       {
         "letter": "b",
@@ -123,7 +123,7 @@
       {
         "letter": "a",
         "text": "Etwa 4 - 6 Sekunden.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["4"]
       },
       {
         "letter": "b",
@@ -149,11 +149,7 @@
       {
         "letter": "a",
         "text": "Wenn es gleichzeitig mit Maschinenkraft fährt.",
-        "highlighted_keywords": [
-          "fährt",
-          "gleichzeitig",
-          "maschinenkraft"
-        ]
+        "highlighted_keywords": ["maschinenkraft"]
       },
       {
         "letter": "b",
@@ -263,7 +259,7 @@
       {
         "letter": "a",
         "text": "Von Sonnenuntergang bis Sonnenaufgang und bei verminderter Sicht.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Sonnenuntergang bis Sonnenaufgang"]
       },
       {
         "letter": "b",
@@ -311,13 +307,13 @@
   },
   {
     "id": 12,
-    "question": "Was für eine Laterne kann ein Segelfahrzeug von weniger als 20mLänge anstelle der Seitenlichter und des Hecklichtes führen?",
+    "question": "Was für eine Laterne kann ein Segelfahrzeug von weniger als 20m Länge anstelle der Seitenlichter und des Hecklichtes führen?",
     "images": [],
     "answers": [
       {
         "letter": "a",
         "text": "Eine Dreifarbenlaterne an oder nahe der Mastspitze.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Dreifarbenlaterne", "Mastspitze"]
       },
       {
         "letter": "b",
@@ -434,10 +430,6 @@
         "text": "Bleib-weg-Signal, Gefahrenbereich sofort verlassen.",
         "highlighted_keywords": [
           "bleib",
-          "gefahrenbereich",
-          "signal",
-          "sofort",
-          "verlassen",
           "weg"
         ]
       },
@@ -503,7 +495,7 @@
         "text": "Begegnungsverbot an einer Engstelle.",
         "highlighted_keywords": [
           "einer",
-          "engstelle"
+          "Engstelle"
         ]
       },
       {
@@ -537,8 +529,6 @@
         "text": "Sog und Wellenschlag vermeiden.",
         "highlighted_keywords": [
           "sog",
-          "und",
-          "vermeiden",
           "wellenschlag"
         ]
       },
@@ -605,13 +595,8 @@
         "letter": "a",
         "text": "Haltegebot vor beweglichen Brücken, Sperrwerken und Schleusen.",
         "highlighted_keywords": [
-          "beweglichen",
-          "brücken",
-          "haltegebot",
           "schleusen",
-          "sperrwerken",
-          "und",
-          "vor"
+          "sperrwerken"
         ]
       },
       {
@@ -681,7 +666,7 @@
       {
         "letter": "a",
         "text": "Festmache- und Liegeverbot.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Festmache- und Liegeverbot."]
       },
       {
         "letter": "b",
@@ -712,7 +697,7 @@
       {
         "letter": "a",
         "text": "Abgabe eines langen Tons.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["eines langen"]
       },
       {
         "letter": "b",
@@ -748,12 +733,8 @@
         "letter": "a",
         "text": "Wasserflächen, auf denen mit Wasserski oder Wassermotorrädern gefahren werden darf.",
         "highlighted_keywords": [
-          "auf",
-          "darf",
-          "denen",
-          "gefahren",
           "wasserflächen",
-          "werden"
+          "darf"
         ]
       },
       {
@@ -786,10 +767,7 @@
         "letter": "a",
         "text": "Ende einer Gebots- oder Verbotsstrecke.",
         "highlighted_keywords": [
-          "einer",
           "ende",
-          "gebots",
-          "oder",
           "verbotsstrecke"
         ]
       },
@@ -856,11 +834,7 @@
         "letter": "a",
         "text": "Brücke, Sperrwerk oder Schleuse geschlossen.",
         "highlighted_keywords": [
-          "brücke",
-          "geschlossen",
-          "oder",
-          "schleuse",
-          "sperrwerk"
+          "geschlossen"
         ]
       },
       {
@@ -893,8 +867,6 @@
         "letter": "a",
         "text": "Anlage dauerhaft gesperrt.",
         "highlighted_keywords": [
-          "anlage",
-          "dauerhaft",
           "gesperrt"
         ]
       },
@@ -956,7 +928,7 @@
       {
         "letter": "a",
         "text": "Die 10 goldenen Regeln für Wassersportler.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["10 goldenen"]
       },
       {
         "letter": "b",
@@ -983,12 +955,8 @@
         "letter": "a",
         "text": "Durch umweltbewusstes Verhalten und Beachtung der \"Zehn goldenen Regeln für das Verhalten von Wassersportlern in der Natur\".",
         "highlighted_keywords": [
-          "das",
           "goldenen",
-          "natur",
-          "regeln",
-          "von",
-          "wassersportlern"
+          "regeln"
         ]
       },
       {
@@ -1016,14 +984,6 @@
         "letter": "a",
         "text": "Weil diese Zonen vielfach Rast- und Brutplätze besonders schutzwürdiger Vögel oder Fischlaichplätze sind.",
         "highlighted_keywords": [
-          "besonders",
-          "brutplätze",
-          "diese",
-          "fischlaichplätze",
-          "oder",
-          "rast",
-          "schutzwürdiger",
-          "und",
           "vielfach",
           "vögel"
         ]
@@ -1053,10 +1013,7 @@
         "letter": "a",
         "text": "Es kann durch dessen Bug- oder Heckwelle kentern oder durch den Sog mit dem Fahrzeug kollidieren.",
         "highlighted_keywords": [
-          "den",
           "kentern",
-          "kollidieren",
-          "mit",
           "sog"
         ]
       },
@@ -1085,12 +1042,7 @@
         "letter": "a",
         "text": "Weil sich das Fahrzeug dabei sicherer manövrieren lässt.",
         "highlighted_keywords": [
-          "dabei",
-          "das",
-          "fahrzeug",
-          "lässt",
           "manövrieren",
-          "sich",
           "sicherer"
         ]
       },
@@ -1119,11 +1071,8 @@
         "letter": "a",
         "text": "Geschwindigkeit herabsetzen und ausreichenden Passierabstand halten.",
         "highlighted_keywords": [
-          "ausreichenden",
-          "halten",
           "herabsetzen",
-          "passierabstand",
-          "und"
+          "passierabstand"
         ]
       },
       {
@@ -1150,7 +1099,7 @@
       {
         "letter": "a",
         "text": "Das kleinere Fahrzeug kann durch Stau, Sog oder Schwell aus dem Kurs laufen und kollidieren oder querschlagen, in flachen Gewässern auf Grund laufen.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["und kollidieren"]
       },
       {
         "letter": "b",
@@ -1204,7 +1153,7 @@
       {
         "letter": "a",
         "text": "Wenn beim Handauflegen auf die Ankerkette oder -leine kein Rucken zu verspüren ist und sich die Ankerpeilung nicht ändert.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Ankerpeilung nicht ändert"]
       },
       {
         "letter": "b",
@@ -1258,7 +1207,7 @@
       {
         "letter": "a",
         "text": "Das Heck dreht nach Backbord.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Heck", "Backbord"]
       },
       {
         "letter": "b",
@@ -1285,9 +1234,7 @@
         "letter": "a",
         "text": "Unterbrechung von Zündkontakt bzw. Kraftstoffzufuhr.",
         "highlighted_keywords": [
-          "bzw",
           "kraftstoffzufuhr",
-          "von",
           "zündkontakt"
         ]
       },
@@ -1316,10 +1263,7 @@
         "letter": "a",
         "text": "Mit Lappen aufnehmen und umweltgerecht entsorgen.",
         "highlighted_keywords": [
-          "aufnehmen",
-          "entsorgen",
-          "lappen",
-          "umweltgerecht"
+          "lappen"
         ]
       },
       {
@@ -1346,7 +1290,7 @@
       {
         "letter": "a",
         "text": "Von achtern gesehen in Vorausfahrt Drehung des Propellers im Uhrzeigersinn.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["achtern", "im Uhrzeigersinn"]
       },
       {
         "letter": "b",
@@ -1372,7 +1316,7 @@
       {
         "letter": "a",
         "text": "Von achtern gesehen in Vorausfahrt Drehung des Propellers gegen den Uhrzeigersinn.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["achtern", "gegen den Uhrzeigersinn"]
       },
       {
         "letter": "b",
@@ -1454,7 +1398,7 @@
       {
         "letter": "a",
         "text": "Die Backbordseite - der Radeffekt zieht das Fahrzeug an die Pier.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Backbordseite"]
       },
       {
         "letter": "b",
@@ -1480,7 +1424,7 @@
       {
         "letter": "a",
         "text": "Motor abstellen, keine elektrischen Schalter betätigen, Vorbereitung gegen das Überlaufen von Kraftstoff treffen, kein offenes Feuer.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Motor abstellen, keine elektrischen Schalter betätigen,"]
       },
       {
         "letter": "b",
@@ -1501,7 +1445,7 @@
   {
     "id": 50,
     "question": "Wodurch wird bei einem Fahrzeug mit Außenbordmotor und ohne Ruderanlage die Ruderwirkung erzielt?",
-    "images": [],
+    "images": ["Schraubenstrom", "Richtung"],
     "answers": [
       {
         "letter": "a",
@@ -1533,13 +1477,7 @@
         "letter": "a",
         "text": "Weil sie erst mit Anströmung des Ruderblattes einsetzt.",
         "highlighted_keywords": [
-          "anströmung",
-          "des",
-          "einsetzt",
-          "erst",
-          "mit",
-          "ruderblattes",
-          "sie"
+          "anströmung"
         ]
       },
       {
@@ -1595,7 +1533,7 @@
       {
         "letter": "a",
         "text": "Defektes Thermostat, defekte Impellerpumpe, geschlossenes Seeventil, zu niedriger Kühlwasserstand.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Defektes Thermostat, defekte Impellerpumpe, geschlossenes Seeventil, zu niedriger Kühlwasserstand."]
       },
       {
         "letter": "b",
@@ -1622,11 +1560,7 @@
         "letter": "a",
         "text": "Lichtmaschine bzw. Regler der Lichtmaschine defekt.",
         "highlighted_keywords": [
-          "bzw",
-          "defekt",
-          "der",
-          "lichtmaschine",
-          "regler"
+          "lichtmaschine"
         ]
       },
       {
@@ -1744,7 +1678,7 @@
       {
         "letter": "a",
         "text": "Nautische Publikationen wie „Sicherheit auf dem Wasser“ und „Sicher auf See\".",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Wasser“ und „Sicher"]
       },
       {
         "letter": "b",
@@ -1771,10 +1705,7 @@
         "letter": "a",
         "text": "Die Antriebsleistung beträgt höchstens 7,5 Kilowatt BetriebsartS1(Dauerbetrieb).",
         "highlighted_keywords": [
-          "betriebsarts1",
-          "beträgt",
-          "die",
-          "höchstens"
+          "7,5 Kilowatt"
         ]
       },
       {
@@ -1803,10 +1734,6 @@
         "text": "Alle Seeventile schließen und den Hauptschalter des Bordnetzes ausschalten.",
         "highlighted_keywords": [
           "alle",
-          "ausschalten",
-          "bordnetzes",
-          "des",
-          "hauptschalter",
           "seeventile"
         ]
       },
@@ -1862,7 +1789,7 @@
       {
         "letter": "a",
         "text": "Möglichst an Deck, geschützt vor Sonneneinstrahlung, sonst in einem besonders abgeschlossenen Raum für Gasbehälter, der in Bodenhöhe eine Öffnung nach außenbords hat.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["an Deck", "Bodenhöhe"]
       },
       {
         "letter": "b",
@@ -1888,7 +1815,7 @@
       {
         "letter": "a",
         "text": "Beide Gase sind schwerer als Luft und bilden mit Luft ein explosives Gemisch.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["schwerer als Luft"]
       },
       {
         "letter": "b",
@@ -2006,7 +1933,7 @@
       {
         "letter": "a",
         "text": "Entsprechend der Herstellerangabe, mindestens alle 2 Jahre.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["alle 2 Jahre"]
       },
       {
         "letter": "b",
