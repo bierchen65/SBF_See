@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#667eea">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="SBF See">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <script src="api.js"></script>
+    <title>Quiz-App - Prüfungsfragen</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .header-nav {
+            margin-top: 15px;
+            text-align: center;
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .stats-nav-btn {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 2px solid white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.2s;
+            display: inline-block;
+        }
+        .stats-nav-btn:hover {
+            background: white;
+            color: var(--secondary-color);
+        }
+        .section-title {
+            grid-column: 1 / -1;
+            margin: 20px 0 0;
+            font-size: 20px;
+            color: var(--text-color);
+        }
+        .progress-text {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 8px;
+        }
+        .progress-bar {
+            height: 8px;
+            background: #eee;
+            border-radius: 4px;
+            overflow: hidden;
+            margin-bottom: 16px;
+        }
+        .progress-bar > div {
+            height: 100%;
+            background: var(--success-color);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📚 Quiz-App</h1>
+            <p class="subtitle">Prüfungsfragen zum Sportbootführerschein</p>
+            <div class="header-nav">
+                <a href="pruefung.html" class="stats-nav-btn">📝 Prüfungsmodus</a>
+                <a href="stats.html" class="stats-nav-btn">📊 Zu den Statistiken</a>
+                <a href="questions.html" class="stats-nav-btn">📋 Alle Fragen ansehen</a>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="welcome-card">
+                <h2>Wähle ein Lerngebiet</h2>
+                <p>Du kannst aus verschiedenen Themen lernen oder alle Fragen gemischt üben.</p>
+            </div>
+
+            <div class="categories-grid" id="categories">
+                <div class="loading">Lade Kategorien...</div>
+            </div>
+
+            <div class="info-section">
+                <div class="info-card">
+                    <h3>💡 Wie es funktioniert:</h3>
+                    <ul>
+                        <li>Wähle ein Lerngebiet oder "Alle Fragen"</li>
+                        <li>Die Fragen werden in zufälliger Reihenfolge angezeigt</li>
+                        <li>Die Antworten werden auch gemischt</li>
+                        <li>Am Ende siehst du dein Ergebnis</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3>🎯 Tipps zum Lernen:</h3>
+                    <ul>
+                        <li>Fange mit einer Kategorie an</li>
+                        <li>Wiederhole falsch beantwortete Fragen im Statistikbereich</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        async function loadCategories() {
+            try {
+                const response = await fetch('/api/stats');
+                if (response.ok) {
+                    const data = await response.json();
+                    renderCategories(data);
+                } else {
+                    document.getElementById('categories').innerHTML = '<div class="error">Fehler beim Laden der Kategorien.</div>';
+                }
+            } catch (error) {
+                console.error('Fehler:', error);
+                document.getElementById('categories').innerHTML = '<div class="error">Verbindung zum Server fehlgeschlagen.</div>';
+            }
+        }
+        
+        const SECTION_TITLES = {
+            main: 'Fragenkataloge',
+            sub: 'Themen'
+        };
+
+        const ICONS = {
+            all: '📖', basisfragen: '🔤', speziell: '🌊',
+            recht: '⚖️', zeichen: '🚧', umwelt: '🌦️', motor: '⚙️', sicherheit: '🛟',
+            regeln: '↔️', lichter: '💡', betonnung: '🛢️', leuchtfeuer: '🗼', navigation: '🧭'
+        };
+
+        function renderCategories(data) {
+            const container = document.getElementById('categories');
+            container.innerHTML = '';
+            let lastGroup = null;
+
+            data.order.forEach(key => {
+                const cat = data.categories[key];
+                if (cat.group !== lastGroup && SECTION_TITLES[cat.group]) {
+                    const title = document.createElement('h2');
+                    title.className = 'section-title';
+                    title.textContent = SECTION_TITLES[cat.group];
+                    container.appendChild(title);
+                }
+                lastGroup = cat.group;
+                container.appendChild(createCategoryCard(key, cat));
+            });
+        }
+
+        function createCategoryCard(categoryKey, cat) {
+            const m = cat.metrics;
+            const percent = m.total ? Math.round((m.mastered / m.total) * 100) : 0;
+            const card = document.createElement('div');
+            card.className = `category-card ${categoryKey === 'all' ? 'all-questions' : ''}`;
+
+            card.innerHTML = `
+                <div class="category-icon">${ICONS[categoryKey] || '📋'}</div>
+                <h3>${cat.name}</h3>
+                <p class="progress-text">${m.mastered} von ${m.total} Fragen sicher gelernt</p>
+                <div class="progress-bar"><div style="width: ${percent}%"></div></div>
+                <button class="start-btn" onclick="startQuiz('${categoryKey}')">
+                    Starten →
+                </button>
+            `;
+
+            return card;
+        }
+        
+  
+        function startQuiz(category) {
+            const query = category === 'all' ? '' : '?category=' + encodeURIComponent(category);
+            window.location.href = 'quiz.html' + query;
+        }     
+                 
+        loadCategories();
+    </script>
+</body>
+</html>

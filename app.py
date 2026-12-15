@@ -630,6 +630,34 @@ def exam_reset():
         return jsonify({'error': f'Fehler beim Zurücksetzen: {str(e)}'}), 500
 
 
+@app.route('/api/export')
+def export_progress():
+    """Lernstand als JSON (zum Übertragen zwischen PC und iPhone-App)"""
+    return jsonify({
+        'format': 'sbf-see-lernstand',
+        'version': 1,
+        'exported_at': datetime.now().isoformat(timespec='seconds'),
+        'user_stats': load_user_stats(),
+        'exam_results': load_exam_results(),
+    })
+
+
+@app.route('/api/import', methods=['POST'])
+def import_progress():
+    """Ersetzt den Lernstand durch einen exportierten Stand"""
+    data = request.json or {}
+    if data.get('format') != 'sbf-see-lernstand':
+        return jsonify({'error': 'Das ist keine gültige Lernstand-Datei.'}), 400
+    user_stats = data.get('user_stats') or {}
+    exam_results = data.get('exam_results') or []
+    if not isinstance(user_stats, dict) or not isinstance(exam_results, list):
+        return jsonify({'error': 'Die Lernstand-Datei ist beschädigt.'}), 400
+    save_user_stats(user_stats)
+    with open(EXAM_RESULTS_FILE, 'w', encoding='utf-8') as f:
+        json.dump(exam_results, f, ensure_ascii=False, indent=2)
+    return jsonify({'success': True, 'questions': len(user_stats), 'exams': len(exam_results)})
+
+
 @app.route('/api/reset-stats', methods=['POST'])
 def reset_stats():
     """Setzt alle Statistiken zurück, indem die user_stats.json geleert wird"""

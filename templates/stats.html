@@ -143,6 +143,26 @@
             display: none; /* Verstecke Bild-Captions */
         }
 
+        .transfer-box {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .transfer-box h2 { margin-top: 0; }
+        .transfer-box p { color: #666; }
+        .transfer-btn {
+            display: inline-block;
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 15px;
+            cursor: pointer;
+            margin: 5px 5px 0 0;
+        }
         .stats-section-title {
             margin: 30px 0 10px;
             color: var(--text-color);
@@ -174,6 +194,16 @@
 
         <div class="stats-container" id="statsContainer">
             <div class="loading">Statistiken werden berechnet...</div>
+        </div>
+
+        <div class="transfer-box">
+            <h2>💾 Lernstand sichern &amp; übertragen</h2>
+            <p>Speichere deinen Lernstand (Fragen-Statistik und Prüfungsbögen) als Datei und lade ihn auf einem anderen Gerät wieder hoch – z.&nbsp;B. vom PC auf die iPhone-App.</p>
+            <button class="transfer-btn" onclick="exportProgress()">⬇️ Lernstand exportieren</button>
+            <label class="transfer-btn">
+                ⬆️ Lernstand importieren
+                <input type="file" accept="application/json,.json" onchange="importProgress(this)" hidden>
+            </label>
         </div>
 
         <div class="wackel-section" id="wackelSection">
@@ -363,6 +393,56 @@
                 console.error("Fehler:", error);
                 alert("Serverfehler beim Zurücksetzen.");
             }
+        }
+
+        async function exportProgress() {
+            const response = await fetch('/api/export');
+            const data = await response.json();
+            const blob = new Blob([JSON.stringify(data, null, 2)], {type: 'application/json'});
+            const fileName = `sbf-see-lernstand-${new Date().toISOString().slice(0, 10)}.json`;
+            const file = new File([blob], fileName, {type: 'application/json'});
+
+            // Auf dem iPhone: Teilen-Menü (Dateien, AirDrop, Mail ...), sonst normaler Download
+            if (navigator.canShare && navigator.canShare({files: [file]})) {
+                try {
+                    await navigator.share({files: [file], title: 'SBF See Lernstand'});
+                    return;
+                } catch (e) {
+                    if (e.name === 'AbortError') return;
+                }
+            }
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = fileName;
+            link.click();
+            URL.revokeObjectURL(link.href);
+        }
+
+        async function importProgress(input) {
+            const file = input.files[0];
+            input.value = '';
+            if (!file) return;
+            let data;
+            try {
+                data = JSON.parse(await file.text());
+            } catch (e) {
+                alert('Die Datei konnte nicht gelesen werden.');
+                return;
+            }
+            if (!confirm('Dein aktueller Lernstand auf diesem Gerät wird durch den Stand aus der Datei ERSETZT. Fortfahren?')) return;
+
+            const response = await fetch('/api/import', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify(data)
+            });
+            const result = await response.json();
+            if (!response.ok) {
+                alert(result.error || 'Import fehlgeschlagen.');
+                return;
+            }
+            alert(`Lernstand importiert: ${result.questions} Fragen, ${result.exams} Prüfungsergebnisse.`);
+            window.location.reload();
         }
 
         loadStats();

@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#667eea">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="SBF See">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <script src="api.js"></script>
+    <title>Lernstatistiken</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .stats-container {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+            margin-top: 20px;
+        }
+        .category-stat-block {
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .category-stat-block:last-child {
+            border-bottom: none;
+        }
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .stat-box {
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            color: white;
+            font-weight: bold;
+        }
+        .box-total { background: var(--info-color); }
+        .box-mastered { background: var(--success-color); }
+        .box-learning { background: var(--warning-color); }
+        .box-struggling { background: var(--error-color); cursor: pointer; transition: transform 0.2s; }
+        .box-struggling:hover { transform: scale(1.03); }
+        .box-unseen { background: #9e9e9e; }
+        
+        .stat-box .num {
+            font-size: 28px;
+            display: block;
+            margin-bottom: 5px;
+        }
+        .stat-box .label {
+            font-size: 12px;
+            opacity: 0.9;
+        }
+
+        /* Styles für die ausklappbare Wackelkandidaten-Ansicht */
+        .wackel-section {
+            margin-top: 35px;
+            display: none;
+            background: #fafafa;
+            border-radius: 12px;
+            padding: 25px;
+            border: 2px dashed var(--error-color);
+        }
+        .wackel-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .learn-struggling-btn {
+            background: var(--error-color);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            box-shadow: var(--shadow);
+            transition: background 0.2s;
+        }
+        .learn-struggling-btn:hover {
+            background: #c62828;
+        }
+        .question-inspect-card {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 15px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            border-left: 5px solid var(--error-color);
+        }
+        .inspect-q-text {
+            font-weight: bold;
+            font-size: 16px;
+            margin-bottom: 12px;
+            color: #333;
+        }
+        .inspect-answers {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .inspect-ans-line {
+            padding: 8px 12px;
+            border-radius: 4px;
+            background: #f5f5f5;
+            font-size: 14px;
+        }
+        .inspect-ans-line.correct-highlight {
+            background: #e8f5e9;
+            border: 1px solid var(--success-color);
+            color: #2e7d32;
+            font-weight: bold;
+        }
+
+        /* Bilder in der Wackelkandidaten-Ansicht */
+        .inspect-images-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 12px;
+            margin: 12px 0;
+            padding: 12px;
+            background: #f5f5f5;
+            border-radius: 6px;
+        }
+
+        .inspect-image-wrapper {
+            text-align: center;
+        }
+
+        .inspect-image {
+            max-width: 100%;
+            max-height: 200px;
+            height: auto;
+            border-radius: 4px;
+            margin-bottom: 6px;
+            display: block;
+        }
+
+        .inspect-image-title {
+            display: none; /* Verstecke Bild-Captions */
+        }
+
+        .transfer-box {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .transfer-box h2 { margin-top: 0; }
+        .transfer-box p { color: #666; }
+        .transfer-btn {
+            display: inline-block;
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 15px;
+            cursor: pointer;
+            margin: 5px 5px 0 0;
+        }
+        .stats-section-title {
+            margin: 30px 0 10px;
+            color: var(--text-color);
+        }
+        .stat-learn-link {
+            float: right;
+            font-size: 14px;
+            font-weight: bold;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+        .stat-learn-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📊 Dein Lernfortschritt</h1>
+            <p class="subtitle">Hier siehst du, wie gut du die Fragen beherrschst</p>
+            <div style="margin-top:15px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+                <a href="index.html" class="stats-nav-btn" style="background: rgba(255, 255, 255, 0.2); color: white; border: 2px solid white; padding: 8px 20px; border-radius: 20px; text-decoration: none; font-weight: bold;">← Startseite</a>
+                <a href="questions.html" class="stats-nav-btn" style="background: rgba(255, 255, 255, 0.2); color: white; border: 2px solid white; padding: 8px 20px; border-radius: 20px; text-decoration: none; font-weight: bold;">📋 Alle Fragen</a>
+                <button onclick="toggleStrugglingView()" class="stats-nav-btn" style="background: var(--error-color); color: white; border: 2px solid var(--error-color); padding: 8px 20px; border-radius: 20px; text-decoration: none; font-weight: bold; cursor:pointer;">🔍 Wackelkandidaten ansehen</button>
+                <button onclick="resetStats()" class="stats-nav-btn" style="background: #333; color: white; border: 2px solid #333; padding: 8px 20px; border-radius: 20px; text-decoration: none; font-weight: bold; cursor:pointer;">🗑️ Statistik zurücksetzen</button>
+            </div>
+        </div>
+
+        <div class="stats-container" id="statsContainer">
+            <div class="loading">Statistiken werden berechnet...</div>
+        </div>
+
+        <div class="transfer-box">
+            <h2>💾 Lernstand sichern &amp; übertragen</h2>
+            <p>Speichere deinen Lernstand (Fragen-Statistik und Prüfungsbögen) als Datei und lade ihn auf einem anderen Gerät wieder hoch – z.&nbsp;B. vom PC auf die iPhone-App.</p>
+            <button class="transfer-btn" onclick="exportProgress()">⬇️ Lernstand exportieren</button>
+            <label class="transfer-btn">
+                ⬆️ Lernstand importieren
+                <input type="file" accept="application/json,.json" onchange="importProgress(this)" hidden>
+            </label>
+        </div>
+
+        <div class="wackel-section" id="wackelSection">
+            <div class="wackel-header">
+                <div>
+                    <h2 style="color: var(--error-color); margin: 0;">🎯 Wackelkandidaten Fokus</h2>
+                    <p style="margin: 5px 0 0 0; color: #666;">Diese Fragen hast du häufiger falsch als richtig beantwortet.</p>
+                </div>
+                <button class="learn-struggling-btn" id="startStrugglingQuizBtn" onclick="startStrugglingQuiz()">🔥 Diese Fragen jetzt gezielt lernen</button>
+            </div>
+            <div id="wackelQuestionsList">
+            </div>
+        </div>
+    </div>
+
+    <script>
+        async function loadStats() {
+            try {
+                const response = await fetch('/api/stats');
+                if (response.ok) {
+                    const data = await response.json();
+                    renderStats(data);
+                } else {
+                    document.getElementById('statsContainer').innerHTML = 'Fehler beim Laden der Daten.';
+                }
+            } catch (error) {
+                document.getElementById('statsContainer').innerHTML = 'Serverfehler.';
+            }
+        }
+
+        const SECTION_TITLES = {
+            main: 'Fragenkataloge',
+            sub: 'Themen'
+        };
+
+        function renderStats(data) {
+            const container = document.getElementById('statsContainer');
+            container.innerHTML = '';
+            let lastGroup = null;
+
+            data.order.forEach(key => {
+                const cat = data.categories[key];
+                const m = cat.metrics;
+
+                if (cat.group !== lastGroup && SECTION_TITLES[cat.group]) {
+                    const title = document.createElement('h2');
+                    title.className = 'stats-section-title';
+                    title.textContent = SECTION_TITLES[cat.group];
+                    container.appendChild(title);
+                }
+                lastGroup = cat.group;
+
+                const block = document.createElement('div');
+                block.className = 'category-stat-block';
+                block.innerHTML = `
+                    <h2>${cat.name}
+                        <a href="quiz.html?category=${encodeURIComponent(key === 'all' ? '' : key)}" class="stat-learn-link">Lernen →</a>
+                    </h2>
+                    <div class="stat-grid">
+                        <div class="stat-box box-total">
+                            <span class="num">${m.total}</span>
+                            <span class="label">Fragen Gesamt</span>
+                        </div>
+                        <div class="stat-box box-mastered">
+                            <span class="num">${m.mastered}</span>
+                            <span class="label">Sicher im Kopf</span>
+                        </div>
+                        <div class="stat-box box-learning">
+                            <span class="num">${m.learning}</span>
+                            <span class="label">In Bearbeitung</span>
+                        </div>
+                        <div class="stat-box box-struggling" onclick="toggleStrugglingView(true)" title="Klicken zum Anzeigen">
+                            <span class="num">${m.struggling}</span>
+                            <span class="label">Wackelkandidaten 🔍</span>
+                        </div>
+                        <div class="stat-box box-unseen">
+                            <span class="num">${m.unseen}</span>
+                            <span class="label">Noch nicht gesehen</span>
+                        </div>
+                    </div>
+                `;
+                container.appendChild(block);
+            });
+        }
+
+        // Blendet die Detailansicht ein/aus und zieht die Fragen aus der API
+        async function toggleStrugglingView(forceOpen = false) {
+            const section = document.getElementById('wackelSection');
+            
+            if (section.style.display === 'block' && !forceOpen) {
+                section.style.display = 'none';
+                return;
+            }
+
+            section.style.display = 'block';
+            section.scrollIntoView({ behavior: 'smooth' });
+
+            const listContainer = document.getElementById('wackelQuestionsList');
+            listContainer.innerHTML = '<div style="text-align:center; padding: 20px;">Lade Wackelkandidaten...</div>';
+
+            try {
+                const response = await fetch('/api/struggling-questions');
+                if (response.ok) {
+                    const questions = await response.json();
+                    
+                    if (questions.length === 0) {
+                        listContainer.innerHTML = '<div style="text-align:center; padding: 20px; font-weight: bold; color: var(--success-color);">Super! Du hast aktuell keine Wackelkandidaten. 🎉</div>';
+                        document.getElementById('startStrugglingQuizBtn').style.display = 'none';
+                        return;
+                    }
+
+                    document.getElementById('startStrugglingQuizBtn').style.display = 'block';
+                    listContainer.innerHTML = '';
+                    
+                    questions.forEach(q => {
+                        const card = document.createElement('div');
+                        card.className = 'question-inspect-card';
+                        
+                        let ansHtml = '';
+                        q.answers.forEach(ans => {
+                            const isCorrect = ans.letter === q.correct_answer;
+                            ansHtml += `
+                                <div class="inspect-ans-line ${isCorrect ? 'correct-highlight' : ''}">
+                                    <strong>${ans.letter.toUpperCase()}:</strong> ${ans.text} ${isCorrect ? ' ✓ (Richtige Antwort)' : ''}
+                                </div>
+                            `;
+                        });
+
+                        let imagesHtml = '';
+                        if (q.images && q.images.length > 0) {
+                            imagesHtml = '<div class="inspect-images-container">';
+                            q.images.forEach(img => {
+                                imagesHtml += `
+                                    <div class="inspect-image-wrapper">
+                                        <img src="${img.url}" alt="${img.title}" class="inspect-image" />
+                                        <p class="inspect-image-title">${img.title}</p>
+                                    </div>
+                                `;
+                            });
+                            imagesHtml += '</div>';
+                        }
+
+                        card.innerHTML = `
+                            <div class="inspect-q-text">Frage-ID ${q.id}: ${q.question}</div>
+                            ${imagesHtml}
+                            <div class="inspect-answers">
+                                ${ansHtml}
+                            </div>
+                        `;
+                        listContainer.appendChild(card);
+                    });
+                } else {
+                    listContainer.innerHTML = 'Fehler beim Laden der Detailfragen.';
+                }
+            } catch (e) {
+                listContainer.innerHTML = 'Verbindungsfehler.';
+            }
+        }
+
+        // Startet das Spezial-Quiz mit Kategorie 'struggling'
+        // quiz.html liest die Kategorie aus der URL und startet das Quiz selbst
+        function startStrugglingQuiz() {
+            window.location.href = 'quiz.html?category=struggling';
+        }
+
+        // Setzt alle Statistiken via API-Call zurück
+        async function resetStats() {
+            if (!confirm("Möchtest du deine gesamten Lernstatistiken wirklich unwiderruflich zurücksetzen?")) {
+                return;
+            }
+
+            try {
+                const response = await fetch('/api/reset-stats', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    }
+                });
+
+                if (response.ok) {
+                    alert("Statistiken wurden zurückgesetzt!");
+                    window.location.reload();
+                } else {
+                    alert("Fehler beim Zurücksetzen der Statistiken.");
+                }
+            } catch (error) {
+                console.error("Fehler:", error);
+                alert("Serverfehler beim Zurücksetzen.");
+            }
+        }
+
+        async function exportProgress() {
+            const response = await fetch('/api/export');
+            const data = await response.json();
+            const blob = new Blob([JSON.stringify(data, null, 2)], {type: 'application/json'});
+            const fileName = `sbf-see-lernstand-${new Date().toISOString().slice(0, 10)}.json`;
+            const file = new File([blob], fileName, {type: 'application/json'});
+
+            // Auf dem iPhone: Teilen-Menü (Dateien, AirDrop, Mail ...), sonst normaler Download
+            if (navigator.canShare && navigator.canShare({files: [file]})) {
+                try {
+                    await navigator.share({files: [file], title: 'SBF See Lernstand'});
+                    return;
+                } catch (e) {
+                    if (e.name === 'AbortError') return;
+                }
+            }
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = fileName;
+            link.click();
+            URL.revokeObjectURL(link.href);
+        }
+
+        async function importProgress(input) {
+            const file = input.files[0];
+            input.value = '';
+            if (!file) return;
+            let data;
+            try {
+                data = JSON.parse(await file.text());
+            } catch (e) {
+                alert('Die Datei konnte nicht gelesen werden.');
+                return;
+            }
+            if (!confirm('Dein aktueller Lernstand auf diesem Gerät wird durch den Stand aus der Datei ERSETZT. Fortfahren?')) return;
+
+            const response = await fetch('/api/import', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify(data)
+            });
+            const result = await response.json();
+            if (!response.ok) {
+                alert(result.error || 'Import fehlgeschlagen.');
+                return;
+            }
+            alert(`Lernstand importiert: ${result.questions} Fragen, ${result.exams} Prüfungsergebnisse.`);
+            window.location.reload();
+        }
+
+        loadStats();
+    </script>
+</body>
+</html>

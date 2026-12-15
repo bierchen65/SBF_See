@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#667eea">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="SBF See">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <script src="api.js"></script>
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Kleiner CSS-Zusatz für den Weiter-Button */
+        .next-action-container {
+            margin-top: 20px;
+            text-align: right;
+            display: none; /* Standardmäßig unsichtbar */
+        }
+		.keyword-highlight {
+			font-weight: bold;
+			text-decoration: underline;
+			color: #d32f2f; /* Ein dezentes Rot/Dunkelgelb sticht gut hervor */
+		}
+        .next-btn {
+            background: var(--success-color);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            box-shadow: var(--shadow);
+            transition: background 0.2s;
+        }
+        .next-btn:hover {
+            background: #43a047;
+        }
+
+        /* Bilder-Styling */
+        .images-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+            padding: 20px;
+            background: #f9f9f9;
+            border-radius: 10px;
+        }
+
+        .image-wrapper {
+            text-align: center;
+            padding: 15px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        .question-image {
+            max-width: 100%;
+            max-height: 300px;
+            height: auto;
+            border-radius: 6px;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .image-title {
+            display: none !important; /* Forciere - verstecke Bild-Captions */
+            visibility: hidden !important;
+            height: 0 !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        @media (max-width: 768px) {
+            .images-container {
+                grid-template-columns: 1fr;
+            }
+
+            .question-image {
+                max-height: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="quiz-header">
+            <a href="index.html" class="back-btn">← Zurück</a>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressBar"></div>
+            </div>
+            <span id="questionCounter" class="question-counter">1/10</span>
+        </div>
+
+        <div class="quiz-content">
+            <div class="question-container" id="questionContainer">
+                <div class="loading-spinner">
+                    <div class="spinner"></div>
+                    <p>Frage wird geladen...</p>
+                </div>
+            </div>
+            
+            <div class="next-action-container" id="nextActionContainer">
+                <button class="next-btn" id="nextQuestionBtn" onclick="advanceQuiz()">Weiter →</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+		function highlightText(text, keywords) {
+			if (!keywords || !Array.isArray(keywords) || keywords.length === 0) {
+				return text;
+			}
+			let highlightedText = text;
+			keywords.forEach(keyword => {
+				if (keyword.trim() !== "") {
+					// "g" für global, "i" für Case-Insensitive, "b" für Wortgrenzen bei Bedarf weggelassen
+					const regex = new RegExp(`(${keyword})`, 'gi');
+					highlightedText = highlightedText.replace(regex, '<span class="keyword-highlight">$1</span>');
+				}
+			});
+			return highlightedText;
+		}
+        let currentQuestion = null;
+        let totalQuestions = 0;
+        let currentIndex = 0;
+        let answered = false;
+        
+        // NEU: Wir speichern die Antwort-Daten der API global, 
+        // um erst beim Klick auf "Weiter" zu entscheiden, wie es weitergeht.
+        let nextQuestionData = null; 
+        
+        // Lade die erste Frage
+        async function loadFirstQuestion() {
+            const params = new URLSearchParams(window.location.search);
+            const category = params.get('category') || null;
+            
+            try {
+                const response = await fetch('/api/start-quiz', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ category: category })
+                });
+                
+                if (response.ok) {
+                    const data = await response.json();
+                    totalQuestions = data.total;
+                    currentIndex = data.current;
+                    displayQuestion(data);
+                } else {
+                    const err = await response.json().catch(() => ({}));
+                    showError(err.error || 'Fehler beim Laden des Quiz');
+                }
+            } catch (error) {
+                console.error('Fehler:', error);
+                showError('Verbindung zum Server fehlgeschlagen');
+            }
+        }
+        
+        function displayQuestion(data) {
+            currentQuestion = data;
+            answered = false;
+            nextQuestionData = null; // Reset für diese Runde
+            
+            // Verstecke den Weiter-Button für die neue Frage wieder
+            document.getElementById('nextActionContainer').style.display = 'none';
+            
+            // UI Counter & Progress aktualisieren
+            document.getElementById('questionCounter').innerText = `${data.current}/${data.total}`;
+            const progressPercent = (data.current / data.total) * 100;
+            document.getElementById('progressBar').style.width = `${progressPercent}%`;
+            
+            const container = document.getElementById('questionContainer');
+            
+            // Bilder-HTML generieren, falls vorhanden
+            let imagesHtml = '';
+            if (data.images && data.images.length > 0) {
+                imagesHtml = '<div class="images-container">';
+				data.images.forEach(img => {
+					imagesHtml += `
+						<div class="image-wrapper">
+							<img src="${img.url}" alt="Bild zur Frage" class="question-image" loading="lazy" />
+						</div>
+					`;
+				});
+                imagesHtml += '</div>';
+            }
+            
+            let answersHtml = '';
+            data.answers.forEach(ans => {
+                answersHtml += `
+                    <button class="answer-btn" id="answer-${ans.letter}" onclick="submitAnswer('${ans.letter}')">
+                        <span class="answer-letter">${ans.letter.toUpperCase()}</span>
+                        <span class="answer-text">${ans.text}</span>
+                    </button>
+                `;
+            });
+            
+            container.innerHTML = `
+                <div class="question-text">${data.question}</div>
+                ${imagesHtml}
+                <div class="answers-grid">
+                    ${answersHtml}
+                </div>
+                <div id="feedbackContainer"></div>
+            `;
+        }
+        
+        async function submitAnswer(letter) {
+            if (answered) return;
+            answered = true;
+            
+            // Visuelles Feedback für den geklickten Button
+            const selectedBtn = document.getElementById(`answer-${letter}`);
+            selectedBtn.classList.add('selected');
+            
+            try {
+                const response = await fetch('/api/answer', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ answer: letter })
+                });
+                
+                if (response.ok) {
+                    const data = await response.json();
+                    // NEU: Daten zwischenspeichern statt direkt auszuführen
+                    nextQuestionData = data; 
+                    showFeedback(data, letter);
+                } else {
+                    showError('Fehler beim Übermitteln der Antwort');
+                }
+            } catch (error) {
+                console.error('Fehler:', error);
+                showError('Verbindung zum Server verloren');
+            }
+        }
+        
+		function showFeedback(data, selectedLetter) {
+			const isCorrect = data.is_correct;
+			const feedbackContainer = document.getElementById('feedbackContainer');
+			const selectedBtn = document.getElementById(`answer-${selectedLetter}`);
+			
+			// Highlighte gewählte Antwort
+			if (isCorrect) {
+				selectedBtn.classList.add('correct');
+			} else {
+				selectedBtn.classList.add('incorrect');
+				const correctBtn = document.getElementById(`answer-${data.correct_answer}`);
+				if (correctBtn) {
+					correctBtn.classList.add('correct-highlighted');
+				}
+			}
+			
+			// Zeige Feedback-Nachricht
+			const feedbackClass = isCorrect ? 'feedback-correct' : 'feedback-incorrect';
+			const feedbackMessage = isCorrect ? 
+				'<strong>✓ Richtig!</strong>' : 
+				`<strong>✗ Falsch!</strong><br>Richtige Antwort: ${data.correct_answer.toUpperCase()})<br>${data.correct_answer_text}`;
+			
+			feedbackContainer.innerHTML = `
+				<div class="feedback ${feedbackClass}">
+					${feedbackMessage}
+				</div>
+			`;
+			
+			// NEU: Deaktiviere Buttons UND wende Keyword-Highlighting an
+			document.querySelectorAll('.answer-btn').forEach(btn => {
+				btn.disabled = true;
+				
+				// Finde die originale Antwort aus dem currentQuestion-Objekt anhand des Letters
+				const btnLetter = btn.id.replace('answer-', '');
+				const originalAnswerObj = currentQuestion.answers.find(a => a.letter === btnLetter);
+				
+				if (originalAnswerObj && originalAnswerObj.highlighted_keywords) {
+					const textSpan = btn.querySelector('.answer-text');
+					if (textSpan) {
+						// Ersetze den Text im Button mit der gehighlighteten Version
+						textSpan.innerHTML = highlightText(originalAnswerObj.text, originalAnswerObj.highlighted_keywords);
+					}
+				}
+			});
+
+			// Weiter-Button sichtbar machen
+			document.getElementById('nextActionContainer').style.display = 'block';
+		}
+
+        // NEU: Diese Funktion steuert nun den Wechsel, wenn der "Weiter"-Button geklickt wird
+        function advanceQuiz() {
+            if (!nextQuestionData) return;
+
+            if (nextQuestionData.quiz_finished) {
+                goToResults();
+            } else if (nextQuestionData.next_question) {
+                displayQuestion(nextQuestionData.next_question);
+            }
+        }
+        
+        function goToResults() {
+            window.location.href = 'results.html';
+        }
+        
+        function showError(message) {
+            const container = document.getElementById('questionContainer');
+            container.innerHTML = `
+                <div class="error-message">
+                    <p>${message}</p>
+                    <a href="index.html" class="btn">Zurück zur Startseite</a>
+                </div>
+            `;
+            document.getElementById('nextActionContainer').style.display = 'none';
+        }
+        
+        // Starte beim Laden der Seite
+        loadFirstQuestion();
+    </script>
+</body>
+</html>
