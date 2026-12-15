@@ -344,11 +344,6 @@ def questions_overview():
     """Zeige alle Fragen mit Antworten und korrekter Markierung"""
     return render_template('questions.html')
 
-@app.route('/debug')
-def debug():
-    """Debug-Seite für Fragen und Bilder"""
-    return render_template('debug.html')
-
 @app.route('/stats')
 def stats_page():
     return render_template('stats.html')
