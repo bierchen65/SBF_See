@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prüfungsmodus - Quiz-App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        .view { display: none; }
+        .view.active { display: block; }
+
+        .nav-links {
+            margin-top: 15px;
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .nav-links a {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 2px solid white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* --- Auswahl --- */
+        .exam-info {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        .sheet-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 12px;
+        }
+        .sheet-card {
+            background: white;
+            border: 2px solid var(--border-color);
+            border-radius: 12px;
+            padding: 16px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .sheet-card:hover {
+            border-color: var(--primary-color);
+            transform: translateY(-3px);
+        }
+        .sheet-card.passed { border-color: var(--success-color); }
+        .sheet-card.failed { border-color: var(--error-color); }
+        .sheet-card .num { font-size: 28px; font-weight: bold; color: var(--text-color); }
+        .sheet-card .status { font-size: 13px; color: #666; margin-top: 6px; }
+        .sheet-card { position: relative; }
+        .sheet-reset {
+            position: absolute;
+            top: 6px;
+            right: 8px;
+            border: none;
+            background: none;
+            cursor: pointer;
+            font-size: 15px;
+            color: #999;
+        }
+        .sheet-reset:hover { color: var(--error-color); }
+        .reset-row { text-align: center; margin-top: 20px; }
+        .reset-btn {
+            background: #333;
+            color: white;
+            border: 2px solid #333;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .sheet-card.random { background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); color: white; border: none; }
+        .sheet-card.random .num, .sheet-card.random .status { color: white; }
+
+        /* --- Prüfung --- */
+        .exam-bar {
+            background: white;
+            border-radius: 12px;
+            padding: 12px 16px;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            box-shadow: var(--shadow);
+        }
+        .timer { font-size: 22px; font-weight: bold; font-variant-numeric: tabular-nums; }
+        .timer.low { color: var(--error-color); }
+        .q-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 15px;
+        }
+        .q-dot {
+            width: 34px;
+            height: 34px;
+            border-radius: 6px;
+            border: 2px solid var(--border-color);
+            background: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .q-dot.basis { border-style: dashed; }
+        .q-dot.answered { background: #e3e8fc; border-color: var(--primary-color); }
+        .q-dot.current { background: var(--primary-color); color: white; border-color: var(--primary-color); }
+        .q-dot.right { background: #e8f5e9; border-color: var(--success-color); }
+        .q-dot.wrong { background: #ffebee; border-color: var(--error-color); }
+        .part-label {
+            display: inline-block;
+            font-size: 13px;
+            font-weight: bold;
+            padding: 3px 10px;
+            border-radius: 10px;
+            background: #eee;
+            margin-bottom: 10px;
+        }
+        .answer-btn.selected {
+            border-color: var(--primary-color);
+            background: #e3e8fc;
+            font-weight: bold;
+        }
+        .answers-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .exam-actions {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+        .submit-btn { background: var(--success-color) !important; }
+
+        /* --- Ergebnis --- */
+        .result-card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .result-card h2 { font-size: 32px; margin-bottom: 10px; }
+        .result-card.passed h2 { color: var(--success-color); }
+        .result-card.failed h2 { color: var(--error-color); }
+        .score-row {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 15px 0;
+        }
+        .score-box {
+            padding: 12px 20px;
+            border-radius: 10px;
+            border: 2px solid;
+            min-width: 160px;
+        }
+        .score-box.ok { border-color: var(--success-color); color: #2e7d32; }
+        .score-box.nok { border-color: var(--error-color); color: #c62828; }
+        .score-box .big { font-size: 26px; font-weight: bold; }
+        .review-item {
+            background: white;
+            border-radius: 10px;
+            padding: 16px;
+            margin-bottom: 10px;
+            border-left: 5px solid var(--success-color);
+        }
+        .review-item.wrong { border-left-color: var(--error-color); }
+        .review-item .q { font-weight: bold; margin-bottom: 8px; }
+        .review-item .a { font-size: 14px; margin-top: 4px; }
+        .review-filter { margin-bottom: 12px; color: white; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📝 Prüfungsmodus</h1>
+            <p class="subtitle">Die 15 amtlichen Fragebögen SBF See</p>
+            <div class="nav-links">
+                <a href="/">← Startseite</a>
+                <a href="/stats">📊 Statistiken</a>
+            </div>
+        </div>
+
+        <!-- Auswahl -->
+        <div class="view active" id="selectView">
+            <div class="exam-info" id="examInfo">Lade Fragebögen...</div>
+            <div class="sheet-grid" id="sheetGrid"></div>
+            <div class="reset-row">
+                <button class="reset-btn" onclick="resetExamStats(null)">🗑️ Statistik aller Prüfungsbögen zurücksetzen</button>
+            </div>
+        </div>
+
+        <!-- Prüfung -->
+        <div class="view" id="examView">
+            <div class="exam-bar">
+                <strong id="examTitle">Fragebogen</strong>
+                <span id="answeredCount">0/30 beantwortet</span>
+                <span class="timer" id="timer">60:00</span>
+            </div>
+            <div class="quiz-content">
+            <div class="q-nav" id="qNav"></div>
+            <div class="question-container" id="questionBox"></div>
+            <div class="exam-actions">
+                <button class="btn btn-secondary" onclick="goTo(current - 1)">← Zurück</button>
+                <button class="btn btn-primary submit-btn" onclick="submitExam(false)">Abgeben</button>
+                <button class="btn btn-primary" onclick="goTo(current + 1)">Weiter →</button>
+            </div>
+            </div>
+        </div>
+
+        <!-- Ergebnis -->
+        <div class="view" id="resultView">
+            <div class="result-card" id="resultCard"></div>
+            <div class="review-filter">
+                <label><input type="checkbox" id="onlyWrong" checked onchange="renderReview()"> Nur falsche bzw. unbeantwortete Fragen zeigen</label>
+            </div>
+            <div id="reviewList"></div>
+        </div>
+    </div>
+
+    <script>
+        let config = null;
+        let exam = null;          // {sheet, questions, duration_minutes}
+        let answers = {};         // {questionId: letter}
+        let current = 0;
+        let deadline = null;
+        let startedAt = null;
+        let timerHandle = null;
+        let lastResult = null;
+
+        function show(viewId) {
+            document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+            document.getElementById(viewId).classList.add('active');
+            window.scrollTo(0, 0);
+        }
+
+        function highlightText(text, keywords) {
+            if (!keywords || keywords.length === 0) return text;
+            let result = text;
+            keywords.forEach(k => {
+                if (k.trim() !== '') {
+                    result = result.replace(new RegExp(`(${k})`, 'gi'), '<span class="keyword-highlight">$1</span>');
+                }
+            });
+            return result;
+        }
+
+        // ---------- Auswahl ----------
+        async function loadSheets() {
+            const res = await fetch('/api/exam/sheets');
+            config = await res.json();
+
+            document.getElementById('examInfo').innerHTML = `
+                <strong>So läuft die Prüfung ab:</strong> Du bekommst einen der 15 festen Fragebögen mit
+                <strong>30 Fragen</strong>: 7 Basisfragen und 23 spezifische Fragen See. Die Fragen kommen in fester
+                Reihenfolge, nur die Antworten sind gemischt. Du kannst zwischen den Fragen springen und Antworten ändern.
+                Rückmeldung gibt es erst nach dem Abgeben.<br>
+                <strong>Bestanden</strong> ab ${config.pass_basis} von 7 Basisfragen <em>und</em> ${config.pass_see} von 23
+                spezifischen Fragen. Zeit: ${config.duration_minutes} Minuten (in der echten Prüfung inklusive
+                Navigationsaufgabe, die hier nicht enthalten ist).
+            `;
+
+            const grid = document.getElementById('sheetGrid');
+            grid.innerHTML = '';
+
+            const random = document.createElement('div');
+            random.className = 'sheet-card random';
+            random.innerHTML = '<div class="num">🎲</div><div class="status">Zufälliger Bogen</div>';
+            random.onclick = () => startExam(null);
+            grid.appendChild(random);
+
+            config.sheets.forEach(s => {
+                const card = document.createElement('div');
+                let status = 'Noch nicht geübt';
+                if (s.last) {
+                    card.classList.add(s.last.passed ? 'passed' : 'failed');
+                    const fehler = (s.last.basis_total - s.last.basis_correct) + (s.last.see_total - s.last.see_correct);
+                    status = `${s.last.passed ? '✅ bestanden' : '❌ nicht bestanden'} · ${fehler} Fehler<br>${s.passed_count}/${s.attempts} bestanden`;
+                }
+                card.classList.add('sheet-card');
+                card.innerHTML = `<div class="num">${s.number}</div><div class="status">${status}</div>`;
+                if (s.attempts > 0) {
+                    const reset = document.createElement('button');
+                    reset.className = 'sheet-reset';
+                    reset.title = `Statistik von Fragebogen ${s.number} zurücksetzen`;
+                    reset.textContent = '↺';
+                    reset.onclick = (e) => { e.stopPropagation(); resetExamStats(s.number); };
+                    card.appendChild(reset);
+                }
+                card.onclick = () => startExam(s.number);
+                grid.appendChild(card);
+            });
+        }
+
+        async function resetExamStats(sheet) {
+            const what = sheet === null ? 'die Ergebnisse aller Prüfungsbögen' : `die Ergebnisse von Fragebogen ${sheet}`;
+            if (!confirm(`Möchtest du ${what} wirklich unwiderruflich zurücksetzen?\n\nDein Lernstand pro Frage bleibt erhalten.`)) return;
+
+            const res = await fetch('/api/exam/reset', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({sheet: sheet})
+            });
+            if (!res.ok) {
+                alert('Fehler beim Zurücksetzen.');
+                return;
+            }
+            loadSheets();
+        }
+
+        // ---------- Prüfung ----------
+        async function startExam(sheet) {
+            const res = await fetch('/api/exam/start', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({sheet: sheet})
+            });
+            exam = await res.json();
+            if (!res.ok) { alert(exam.error || 'Fehler beim Starten'); return; }
+
+            answers = {};
+            current = 0;
+            startedAt = Date.now();
+            deadline = startedAt + exam.duration_minutes * 60 * 1000;
+            document.getElementById('examTitle').textContent = `Fragebogen ${exam.sheet}`;
+
+            const nav = document.getElementById('qNav');
+            nav.innerHTML = '';
+            exam.questions.forEach((q, i) => {
+                const dot = document.createElement('button');
+                dot.className = 'q-dot' + (q.part === 'basis' ? ' basis' : '');
+                dot.title = q.part === 'basis' ? 'Basisfrage' : 'Spezifische Frage See';
+                dot.textContent = i + 1;
+                dot.onclick = () => goTo(i);
+                nav.appendChild(dot);
+            });
+
+            clearInterval(timerHandle);
+            timerHandle = setInterval(tick, 500);
+            tick();
+            show('examView');
+            goTo(0);
+        }
+
+        function tick() {
+            const left = Math.max(0, deadline - Date.now());
+            const min = Math.floor(left / 60000);
+            const sec = Math.floor((left % 60000) / 1000);
+            const el = document.getElementById('timer');
+            el.textContent = `${String(min).padStart(2, '0')}:${String(sec).padStart(2, '0')}`;
+            el.classList.toggle('low', left < 5 * 60000);
+            if (left === 0) {
+                clearInterval(timerHandle);
+                alert('Die Zeit ist abgelaufen. Der Bogen wird jetzt abgegeben.');
+                submitExam(true);
+            }
+        }
+
+        function goTo(index) {
+            if (index < 0 || index >= exam.questions.length) return;
+            current = index;
+            const q = exam.questions[index];
+
+            const images = (q.images || []).map(img =>
+                `<div class="image-wrapper"><img src="${img.url}" alt="Bild zur Frage" class="question-image" /></div>`
+            ).join('');
+
+            document.getElementById('questionBox').innerHTML = `
+                <span class="part-label">${q.part === 'basis' ? 'Basisfrage' : 'Spezifische Frage See'} · Frage ${index + 1} von ${exam.questions.length}</span>
+                <div class="question-text">${q.question}</div>
+                ${images ? `<div class="images-container">${images}</div>` : ''}
+                <div class="answers-grid">
+                    ${q.answers.map(a => `
+                        <button class="answer-btn ${answers[q.id] === a.letter ? 'selected' : ''}" onclick="choose(${q.id}, '${a.letter}')">
+                            <span class="answer-letter">${a.letter.toUpperCase()}</span>
+                            <span class="answer-text">${a.text}</span>
+                        </button>
+                    `).join('')}
+                </div>
+            `;
+            updateNav();
+        }
+
+        function choose(questionId, letter) {
+            answers[questionId] = letter;
+            goTo(current);
+        }
+
+        function updateNav() {
+            document.querySelectorAll('#qNav .q-dot').forEach((dot, i) => {
+                const q = exam.questions[i];
+                dot.classList.toggle('answered', !!answers[q.id]);
+                dot.classList.toggle('current', i === current);
+            });
+            const count = Object.keys(answers).length;
+            document.getElementById('answeredCount').textContent = `${count}/${exam.questions.length} beantwortet`;
+        }
+
+        async function submitExam(timeUp) {
+            const open = exam.questions.length - Object.keys(answers).length;
+            if (!timeUp) {
+                const msg = open > 0
+                    ? `Du hast noch ${open} Frage(n) nicht beantwortet. Trotzdem abgeben?`
+                    : 'Fragebogen jetzt abgeben?';
+                if (!confirm(msg)) return;
+            }
+            clearInterval(timerHandle);
+
+            const res = await fetch('/api/exam/submit', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({
+                    answers: answers,
+                    duration_seconds: Math.round((Date.now() - startedAt) / 1000)
+                })
+            });
+            lastResult = await res.json();
+            if (!res.ok) { alert(lastResult.error || 'Fehler beim Auswerten'); return; }
+            renderResult();
+        }
+
+        // ---------- Ergebnis ----------
+        function renderResult() {
+            const r = lastResult;
+            const basisOk = r.basis_correct >= r.pass_basis;
+            const seeOk = r.see_correct >= r.pass_see;
+            const minutes = Math.floor((r.duration_seconds || 0) / 60);
+
+            const card = document.getElementById('resultCard');
+            card.className = 'result-card ' + (r.passed ? 'passed' : 'failed');
+            card.innerHTML = `
+                <h2>${r.passed ? '✅ Bestanden' : '❌ Nicht bestanden'}</h2>
+                <p>Fragebogen ${r.sheet} · Bearbeitungszeit ${minutes} Min.</p>
+                <div class="score-row">
+                    <div class="score-box ${basisOk ? 'ok' : 'nok'}">
+                        <div class="big">${r.basis_correct} / ${r.basis_total}</div>
+                        Basisfragen (mind. ${r.pass_basis})
+                    </div>
+                    <div class="score-box ${seeOk ? 'ok' : 'nok'}">
+                        <div class="big">${r.see_correct} / ${r.see_total}</div>
+                        Spezifische Fragen See (mind. ${r.pass_see})
+                    </div>
+                </div>
+                <div class="nav-links" style="margin-top: 10px;">
+                    <button class="btn btn-primary" onclick="startExam(${r.sheet})">Diesen Bogen wiederholen</button>
+                    <button class="btn btn-secondary" onclick="backToSelection()">Anderen Bogen wählen</button>
+                </div>
+            `;
+            renderReview();
+            show('resultView');
+        }
+
+        function renderReview() {
+            const onlyWrong = document.getElementById('onlyWrong').checked;
+            const byId = {};
+            exam.questions.forEach(q => byId[q.id] = q);
+
+            const items = lastResult.details
+                .map((d, i) => ({d, i, q: byId[d.id]}))
+                .filter(x => !onlyWrong || !x.d.is_correct);
+
+            if (items.length === 0) {
+                document.getElementById('reviewList').innerHTML =
+                    '<div class="review-item">Alles richtig – keine Fehler! 🎉</div>';
+                return;
+            }
+
+            document.getElementById('reviewList').innerHTML = items.map(({d, i, q}) => {
+                const userText = d.user_answer
+                    ? q.answers.find(a => a.letter === d.user_answer).text
+                    : '<em>nicht beantwortet</em>';
+                return `
+                    <div class="review-item ${d.is_correct ? '' : 'wrong'}">
+                        <div class="q">${i + 1}. ${q.question} <small>(Katalog-Nr. ${d.id})</small></div>
+                        ${d.is_correct ? '' : `<div class="a">❌ Deine Antwort: ${userText}</div>`}
+                        <div class="a">✅ Richtig: ${highlightText(d.correct_text, d.highlighted_keywords)}</div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function backToSelection() {
+            loadSheets();
+            show('selectView');
+        }
+
+        // Warnung beim Verlassen während einer laufenden Prüfung
+        window.addEventListener('beforeunload', e => {
+            if (document.getElementById('examView').classList.contains('active')) {
+                e.preventDefault();
+                e.returnValue = '';
+            }
+        });
+
+        loadSheets();
+    </script>
+</body>
+</html>

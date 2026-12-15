@@ -7,9 +7,7 @@
       {
         "letter": "a",
         "text": "Der verantwortliche Schiffsführer muss bestimmt werden.",
-        "highlighted_keywords": [
-          "bestimmt"
-        ]
+        "highlighted_keywords": ["bestimmt"]
       },
       {
         "letter": "b",
@@ -25,7 +23,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 2,
@@ -51,7 +50,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 3,
@@ -77,7 +77,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 4,
@@ -108,7 +109,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 5,
@@ -139,7 +141,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 6,
@@ -165,7 +168,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 7,
@@ -175,9 +179,7 @@
       {
         "letter": "a",
         "text": "Einen schwarzen Kegel, Spitze unten.",
-        "highlighted_keywords": [
-          "unten"
-        ]
+        "highlighted_keywords": ["Spitze unten"]
       },
       {
         "letter": "b",
@@ -193,7 +195,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 8,
@@ -203,9 +206,7 @@
       {
         "letter": "a",
         "text": "Die dem Wind zugekehrte Seite.",
-        "highlighted_keywords": [
-          "zugekehrte"
-        ]
+        "highlighted_keywords": ["zugekehrte"]
       },
       {
         "letter": "b",
@@ -221,7 +222,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 9,
@@ -231,9 +233,7 @@
       {
         "letter": "a",
         "text": "Die dem Wind abgewandte Seite.",
-        "highlighted_keywords": [
-          "abgewandte"
-        ]
+        "highlighted_keywords": ["abgewandte"]
       },
       {
         "letter": "b",
@@ -249,7 +249,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 10,
@@ -275,7 +276,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 11,
@@ -285,9 +287,7 @@
       {
         "letter": "a",
         "text": "Sie zeigt Fahrtrichtung und Lage eines Fahrzeugs an.",
-        "highlighted_keywords": [
-          "lage"
-        ]
+        "highlighted_keywords": ["und Lage"]
       },
       {
         "letter": "b",
@@ -303,7 +303,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 12,
@@ -329,7 +330,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 13,
@@ -339,9 +341,7 @@
       {
         "letter": "a",
         "text": "Die für ein Maschinenfahrzeug vorgeschriebenen Lichter.",
-        "highlighted_keywords": [
-          "maschinenfahrzeug"
-        ]
+        "highlighted_keywords": ["Maschinenfahrzeug"]
       },
       {
         "letter": "b",
@@ -357,7 +357,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 14,
@@ -367,9 +368,7 @@
       {
         "letter": "a",
         "text": "Jedes Fahrzeug muss seinen Kurs nach Steuerbord ändern.",
-        "highlighted_keywords": [
-          "steuerbord"
-        ]
+        "highlighted_keywords": ["Steuerbord"]
       },
       {
         "letter": "b",
@@ -385,7 +384,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 15,
@@ -395,9 +395,7 @@
       {
         "letter": "a",
         "text": "Dasjenige Fahrzeug muss ausweichen, welches das Andere an seiner Steuerbordseite hat.",
-        "highlighted_keywords": [
-          "steuerbordseite"
-        ]
+        "highlighted_keywords": ["Steuerbordseite"]
       },
       {
         "letter": "b",
@@ -413,7 +411,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 16,
@@ -428,10 +427,7 @@
       {
         "letter": "a",
         "text": "Bleib-weg-Signal, Gefahrenbereich sofort verlassen.",
-        "highlighted_keywords": [
-          "bleib",
-          "weg"
-        ]
+        "highlighted_keywords": ["bleib", "weg"]
       },
       {
         "letter": "b",
@@ -447,7 +443,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 17,
@@ -462,7 +459,7 @@
       {
         "letter": "a",
         "text": "Überholverbot.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Überholverbot."]
       },
       {
         "letter": "b",
@@ -478,7 +475,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 18,
@@ -493,10 +491,7 @@
       {
         "letter": "a",
         "text": "Begegnungsverbot an einer Engstelle.",
-        "highlighted_keywords": [
-          "einer",
-          "Engstelle"
-        ]
+        "highlighted_keywords": ["einer", "Engstelle"]
       },
       {
         "letter": "b",
@@ -512,7 +507,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 19,
@@ -527,10 +523,7 @@
       {
         "letter": "a",
         "text": "Sog und Wellenschlag vermeiden.",
-        "highlighted_keywords": [
-          "sog",
-          "wellenschlag"
-        ]
+        "highlighted_keywords": ["sog", "wellenschlag"]
       },
       {
         "letter": "b",
@@ -546,7 +539,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 20,
@@ -561,9 +555,7 @@
       {
         "letter": "a",
         "text": "Mindestabstand in Metern, der in der nachfolgenden Strecke vom Aufstellungsort der Tafel an eingehalten werden muss.",
-        "highlighted_keywords": [
-          "mindestabstand"
-        ]
+        "highlighted_keywords": ["Mindestabstand"]
       },
       {
         "letter": "b",
@@ -579,7 +571,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 21,
@@ -594,10 +587,7 @@
       {
         "letter": "a",
         "text": "Haltegebot vor beweglichen Brücken, Sperrwerken und Schleusen.",
-        "highlighted_keywords": [
-          "schleusen",
-          "sperrwerken"
-        ]
+        "highlighted_keywords": ["schleusen", "sperrwerken"]
       },
       {
         "letter": "b",
@@ -613,7 +603,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 22,
@@ -628,10 +619,7 @@
       {
         "letter": "a",
         "text": "Ankern verboten für alle Fahrzeuge.",
-        "highlighted_keywords": [
-          "alle",
-          "fahrzeuge"
-        ]
+        "highlighted_keywords": ["für alle Fahrzeuge"]
       },
       {
         "letter": "b",
@@ -647,7 +635,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 23,
@@ -682,7 +671,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 24,
@@ -713,7 +703,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 25,
@@ -732,10 +723,7 @@
       {
         "letter": "a",
         "text": "Wasserflächen, auf denen mit Wasserski oder Wassermotorrädern gefahren werden darf.",
-        "highlighted_keywords": [
-          "wasserflächen",
-          "darf"
-        ]
+        "highlighted_keywords": ["wasserflächen", "darf"]
       },
       {
         "letter": "b",
@@ -751,7 +739,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 26,
@@ -766,10 +755,7 @@
       {
         "letter": "a",
         "text": "Ende einer Gebots- oder Verbotsstrecke.",
-        "highlighted_keywords": [
-          "ende",
-          "verbotsstrecke"
-        ]
+        "highlighted_keywords": ["ende", "verbotsstrecke"]
       },
       {
         "letter": "b",
@@ -785,7 +771,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 27,
@@ -800,9 +787,7 @@
       {
         "letter": "a",
         "text": "Verbot der Durchfahrt und Sperrung der Schifffahrt.",
-        "highlighted_keywords": [
-          "schifffahrt"
-        ]
+        "highlighted_keywords": ["Sperrung der Schifffahrt"]
       },
       {
         "letter": "b",
@@ -818,7 +803,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 28,
@@ -833,9 +819,7 @@
       {
         "letter": "a",
         "text": "Brücke, Sperrwerk oder Schleuse geschlossen.",
-        "highlighted_keywords": [
-          "geschlossen"
-        ]
+        "highlighted_keywords": ["geschlossen"]
       },
       {
         "letter": "b",
@@ -851,7 +835,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 29,
@@ -866,9 +851,7 @@
       {
         "letter": "a",
         "text": "Anlage dauerhaft gesperrt.",
-        "highlighted_keywords": [
-          "gesperrt"
-        ]
+        "highlighted_keywords": ["gesperrt"]
       },
       {
         "letter": "b",
@@ -884,7 +867,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 30,
@@ -899,10 +883,7 @@
       {
         "letter": "a",
         "text": "Einfahrt frei, Gegenverkehr gesperrt.",
-        "highlighted_keywords": [
-          "gegenverkehr",
-          "gesperrt"
-        ]
+        "highlighted_keywords": ["Gegenverkehr gesperrt"]
       },
       {
         "letter": "b",
@@ -918,7 +899,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 31,
@@ -944,7 +926,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 32,
@@ -954,10 +937,7 @@
       {
         "letter": "a",
         "text": "Durch umweltbewusstes Verhalten und Beachtung der \"Zehn goldenen Regeln für das Verhalten von Wassersportlern in der Natur\".",
-        "highlighted_keywords": [
-          "goldenen",
-          "regeln"
-        ]
+        "highlighted_keywords": ["goldenen", "regeln"]
       },
       {
         "letter": "b",
@@ -973,7 +953,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 33,
@@ -983,10 +964,7 @@
       {
         "letter": "a",
         "text": "Weil diese Zonen vielfach Rast- und Brutplätze besonders schutzwürdiger Vögel oder Fischlaichplätze sind.",
-        "highlighted_keywords": [
-          "vielfach",
-          "vögel"
-        ]
+        "highlighted_keywords": ["vielfach", "vögel"]
       },
       {
         "letter": "b",
@@ -1002,7 +980,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 34,
@@ -1012,10 +991,7 @@
       {
         "letter": "a",
         "text": "Es kann durch dessen Bug- oder Heckwelle kentern oder durch den Sog mit dem Fahrzeug kollidieren.",
-        "highlighted_keywords": [
-          "kentern",
-          "sog"
-        ]
+        "highlighted_keywords": ["kentern", "sog"]
       },
       {
         "letter": "b",
@@ -1031,7 +1007,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 35,
@@ -1041,10 +1018,7 @@
       {
         "letter": "a",
         "text": "Weil sich das Fahrzeug dabei sicherer manövrieren lässt.",
-        "highlighted_keywords": [
-          "manövrieren",
-          "sicherer"
-        ]
+        "highlighted_keywords": ["manövrieren", "sicherer"]
       },
       {
         "letter": "b",
@@ -1060,7 +1034,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "motor"
   },
   {
     "id": 36,
@@ -1070,10 +1045,7 @@
       {
         "letter": "a",
         "text": "Geschwindigkeit herabsetzen und ausreichenden Passierabstand halten.",
-        "highlighted_keywords": [
-          "herabsetzen",
-          "passierabstand"
-        ]
+        "highlighted_keywords": ["herabsetzen", "passierabstand"]
       },
       {
         "letter": "b",
@@ -1089,7 +1061,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 37,
@@ -1115,7 +1088,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 38,
@@ -1125,9 +1099,7 @@
       {
         "letter": "a",
         "text": "Beim Umweltbundesamt.",
-        "highlighted_keywords": [
-          "umweltbundesamt"
-        ]
+        "highlighted_keywords": ["Umweltbundesamt"]
       },
       {
         "letter": "b",
@@ -1143,7 +1115,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 39,
@@ -1169,7 +1142,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "motor"
   },
   {
     "id": 40,
@@ -1179,9 +1153,7 @@
       {
         "letter": "a",
         "text": "Ein möglichst spitzer Winkel.",
-        "highlighted_keywords": [
-          "spitzer"
-        ]
+        "highlighted_keywords": ["spitzer"]
       },
       {
         "letter": "b",
@@ -1197,7 +1169,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "motor"
   },
   {
     "id": 41,
@@ -1223,7 +1196,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "motor"
   },
   {
     "id": 42,
@@ -1233,10 +1207,7 @@
       {
         "letter": "a",
         "text": "Unterbrechung von Zündkontakt bzw. Kraftstoffzufuhr.",
-        "highlighted_keywords": [
-          "kraftstoffzufuhr",
-          "zündkontakt"
-        ]
+        "highlighted_keywords": ["kraftstoffzufuhr", "zündkontakt"]
       },
       {
         "letter": "b",
@@ -1252,7 +1223,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "motor"
   },
   {
     "id": 43,
@@ -1262,9 +1234,7 @@
       {
         "letter": "a",
         "text": "Mit Lappen aufnehmen und umweltgerecht entsorgen.",
-        "highlighted_keywords": [
-          "lappen"
-        ]
+        "highlighted_keywords": ["lappen"]
       },
       {
         "letter": "b",
@@ -1280,7 +1250,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "motor"
   },
   {
     "id": 44,
@@ -1306,7 +1277,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "motor"
   },
   {
     "id": 45,
@@ -1332,7 +1304,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "motor"
   },
   {
     "id": 46,
@@ -1342,9 +1315,7 @@
       {
         "letter": "a",
         "text": "Das seitliche Versetzen des Hecks.",
-        "highlighted_keywords": [
-          "hecks"
-        ]
+        "highlighted_keywords": ["Hecks"]
       },
       {
         "letter": "b",
@@ -1360,7 +1331,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "motor"
   },
   {
     "id": 47,
@@ -1370,9 +1342,7 @@
       {
         "letter": "a",
         "text": "Sie hilft beim Manövrieren.",
-        "highlighted_keywords": [
-          "manövrieren"
-        ]
+        "highlighted_keywords": ["Manövrieren"]
       },
       {
         "letter": "b",
@@ -1388,7 +1358,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "motor"
   },
   {
     "id": 48,
@@ -1414,7 +1385,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "motor"
   },
   {
     "id": 49,
@@ -1440,17 +1412,21 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "motor"
   },
   {
     "id": 50,
     "question": "Wodurch wird bei einem Fahrzeug mit Außenbordmotor und ohne Ruderanlage die Ruderwirkung erzielt?",
-    "images": ["Schraubenstrom", "Richtung"],
+    "images": [
+      "Schraubenstrom",
+      "Richtung"
+    ],
     "answers": [
       {
         "letter": "a",
         "text": "Durch Schraubenstrom und Richtung des Propellers.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Schraubenstrom und Richtung"]
       },
       {
         "letter": "b",
@@ -1466,7 +1442,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "motor"
   },
   {
     "id": 51,
@@ -1476,9 +1453,7 @@
       {
         "letter": "a",
         "text": "Weil sie erst mit Anströmung des Ruderblattes einsetzt.",
-        "highlighted_keywords": [
-          "anströmung"
-        ]
+        "highlighted_keywords": ["anströmung"]
       },
       {
         "letter": "b",
@@ -1494,7 +1469,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "motor"
   },
   {
     "id": 52,
@@ -1504,10 +1480,7 @@
       {
         "letter": "a",
         "text": "Motortemperatur, Öldruck, Ladekontrolle.",
-        "highlighted_keywords": [
-          "ladekontrolle",
-          "motortemperatur"
-        ]
+        "highlighted_keywords": ["Motortemperatur", "Ladekontrolle"]
       },
       {
         "letter": "b",
@@ -1523,7 +1496,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "motor"
   },
   {
     "id": 53,
@@ -1549,7 +1523,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "motor"
   },
   {
     "id": 54,
@@ -1559,9 +1534,7 @@
       {
         "letter": "a",
         "text": "Lichtmaschine bzw. Regler der Lichtmaschine defekt.",
-        "highlighted_keywords": [
-          "lichtmaschine"
-        ]
+        "highlighted_keywords": ["lichtmaschine"]
       },
       {
         "letter": "b",
@@ -1577,7 +1550,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "motor"
   },
   {
     "id": 55,
@@ -1587,12 +1561,7 @@
       {
         "letter": "a",
         "text": "Druckschalter bzw. Öldruckpumpe defekt.",
-        "highlighted_keywords": [
-          "bzw",
-          "defekt",
-          "druckschalter",
-          "öldruckpumpe"
-        ]
+        "highlighted_keywords": ["Druckschalter", "Öldruckpumpe"]
       },
       {
         "letter": "b",
@@ -1608,7 +1577,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "motor"
   },
   {
     "id": 56,
@@ -1618,10 +1588,7 @@
       {
         "letter": "a",
         "text": "Blockierter Propeller.",
-        "highlighted_keywords": [
-          "blockierter",
-          "propeller"
-        ]
+        "highlighted_keywords": ["Propeller"]
       },
       {
         "letter": "b",
@@ -1637,7 +1604,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "motor"
   },
   {
     "id": 57,
@@ -1647,12 +1615,7 @@
       {
         "letter": "a",
         "text": "Belüftungsschraube geschlossen; verstopfte Kraftstoffleitung.",
-        "highlighted_keywords": [
-          "belüftungsschraube",
-          "geschlossen",
-          "kraftstoffleitung",
-          "verstopfte"
-        ]
+        "highlighted_keywords": ["Belüftungsschraube", "Kraftstoffleitung"]
       },
       {
         "letter": "b",
@@ -1668,7 +1631,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "motor"
   },
   {
     "id": 58,
@@ -1694,7 +1658,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 59,
@@ -1704,9 +1669,7 @@
       {
         "letter": "a",
         "text": "Die Antriebsleistung beträgt höchstens 7,5 Kilowatt BetriebsartS1(Dauerbetrieb).",
-        "highlighted_keywords": [
-          "7,5 Kilowatt"
-        ]
+        "highlighted_keywords": ["7,5 Kilowatt"]
       },
       {
         "letter": "b",
@@ -1722,7 +1685,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 60,
@@ -1732,10 +1696,7 @@
       {
         "letter": "a",
         "text": "Alle Seeventile schließen und den Hauptschalter des Bordnetzes ausschalten.",
-        "highlighted_keywords": [
-          "alle",
-          "seeventile"
-        ]
+        "highlighted_keywords": ["alle", "seeventile"]
       },
       {
         "letter": "b",
@@ -1751,7 +1712,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "motor"
   },
   {
     "id": 61,
@@ -1761,9 +1723,7 @@
       {
         "letter": "a",
         "text": "Verringerung der Geschwindigkeit, um schädlichen Sog und Wellenschlag zu vermeiden.",
-        "highlighted_keywords": [
-          "vermeiden"
-        ]
+        "highlighted_keywords": ["Verringerung", "zu vermeiden"]
       },
       {
         "letter": "b",
@@ -1779,7 +1739,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 62,
@@ -1805,7 +1766,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 63,
@@ -1831,7 +1793,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 64,
@@ -1841,10 +1804,7 @@
       {
         "letter": "a",
         "text": "Gaszuführung absperren und für Lüftung sorgen. Außerdem keine elektrischen Schalter betätigen und keinen Funk und keine Mobiltelefone benutzen.",
-        "highlighted_keywords": [
-          "keinen",
-          "mobiltelefone"
-        ]
+        "highlighted_keywords": ["Gaszuführung absperren", "keinen Funk"]
       },
       {
         "letter": "b",
@@ -1860,7 +1820,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 65,
@@ -1870,12 +1831,7 @@
       {
         "letter": "a",
         "text": "Die Anlage muss abgenommen sein, Leitungen und Anschlüsse müssen dicht sein. Haupthahn und andere Absperrventile sind zu öffnen.",
-        "highlighted_keywords": [
-          "anschlüsse",
-          "dicht",
-          "leitungen",
-          "müssen"
-        ]
+        "highlighted_keywords": ["Leitungen und Anschlüsse", "dicht"]
       },
       {
         "letter": "b",
@@ -1891,7 +1847,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 66,
@@ -1901,13 +1858,7 @@
       {
         "letter": "a",
         "text": "Haupthahn und Absperrventile sind zu schließen.",
-        "highlighted_keywords": [
-          "absperrventile",
-          "haupthahn",
-          "schließen",
-          "sind",
-          "und"
-        ]
+        "highlighted_keywords": ["zu schließen"]
       },
       {
         "letter": "b",
@@ -1923,7 +1874,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 67,
@@ -1949,7 +1901,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 68,
@@ -1959,11 +1912,7 @@
       {
         "letter": "a",
         "text": "ABC-Pulver- und Schaumlöscher, mindestens alle 2 Jahre.",
-        "highlighted_keywords": [
-          "pulver",
-          "schaumlöscher",
-          "und"
-        ]
+        "highlighted_keywords": ["ABC-Pulver- und Schaumlöscher", "alle 2 Jahre"]
       },
       {
         "letter": "b",
@@ -1979,7 +1928,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 69,
@@ -1989,10 +1939,7 @@
       {
         "letter": "a",
         "text": "Luftzufuhr verhindern, Feuerlöscher erst am Brandherd einsetzen und das Feuer möglichst von unten bekämpfen.",
-        "highlighted_keywords": [
-          "brandherd",
-          "erst"
-        ]
+        "highlighted_keywords": ["erst am Brandherd", "von unten"]
       },
       {
         "letter": "b",
@@ -2008,7 +1955,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 70,
@@ -2018,12 +1966,7 @@
       {
         "letter": "a",
         "text": "Hilfe leisten und so lange am Unfallort bleiben, bis ein weiterer Beistand nicht mehr erforderlich ist; alle erforderlichen Daten austauschen.",
-        "highlighted_keywords": [
-          "alle",
-          "austauschen",
-          "daten",
-          "erforderlichen"
-        ]
+        "highlighted_keywords": ["Daten austauschen"]
       },
       {
         "letter": "b",
@@ -2039,7 +1982,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 71,
@@ -2049,7 +1993,7 @@
       {
         "letter": "a",
         "text": "Luftdruckänderung, Luftfeuchtigkeit und Temperatur.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Luftfeuchtigkeit und Temperatur"]
       },
       {
         "letter": "b",
@@ -2065,7 +2009,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 72,
@@ -2075,7 +2020,7 @@
       {
         "letter": "a",
         "text": "Wenn Gefahr für Leib oder Leben von Personen besteht und daher Hilfe benötigt wird.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Personen besteht und daher"]
       },
       {
         "letter": "b",
@@ -2091,6 +2036,7 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   }
 ]

@@ -148,7 +148,8 @@
                     currentIndex = data.current;
                     displayQuestion(data);
                 } else {
-                    showError('Fehler beim Laden des Quiz');
+                    const err = await response.json().catch(() => ({}));
+                    showError(err.error || 'Fehler beim Laden des Quiz');
                 }
             } catch (error) {
                 console.error('Fehler:', error);

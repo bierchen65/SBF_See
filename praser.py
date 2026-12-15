@@ -190,10 +190,36 @@ def save_as_csv(questions, output_file_path):
 # ----------------------------
 # Main
 # ----------------------------
+def html_args():
+    """Kommandozeilen-Argumente ohne Optionen wie --force"""
+    import sys
+    return [a for a in sys.argv[1:] if not a.startswith('--')]
+
+
+def force_overwrite():
+    """True, wenn das Skript mit --force gestartet wurde"""
+    import sys
+    return '--force' in sys.argv[1:]
+
+
 def run_parser(html_input: str):
     base_name = Path(html_input).stem
     json_output = f'{base_name}.json'
     csv_output = f'{base_name}.csv'
+
+    # Überschreibschutz: Die JSON-Dateien enthalten von Hand gepflegte Daten
+    # (highlighted_keywords, subcategory). Ohne --force wird deshalb nie eine
+    # vorhandene JSON überschrieben, sondern in <name>.neu.json geschrieben.
+    if Path(json_output).exists():
+        if force_overwrite():
+            backup = f'{json_output}.bak'
+            Path(backup).write_bytes(Path(json_output).read_bytes())
+            print(f"⚠ --force: '{json_output}' wird überschrieben, Sicherung in '{backup}'")
+        else:
+            json_output = f'{base_name}.neu.json'
+            csv_output = f'{base_name}.neu.csv'
+            print(f"🛡 '{base_name}.json' existiert bereits und wird NICHT überschrieben.")
+            print(f"   Ausgabe geht nach '{json_output}'. Zum Überschreiben: python praser.py --force")
 
     try:
         if not Path(html_input).exists():
@@ -225,9 +251,8 @@ def run_parser(html_input: str):
 
 
 def main1():
-    import sys
-    if len(sys.argv) > 1:
-        html_input = sys.argv[1]
+    if html_args():
+        html_input = html_args()[0]
     else:
         for candidate in ['basisfragen.html']:
             if Path(candidate).exists():
@@ -240,9 +265,8 @@ def main1():
 
 
 def main2():
-    import sys
-    if len(sys.argv) > 1:
-        html_input = sys.argv[1]
+    if html_args():
+        html_input = html_args()[0]
     else:
         for candidate in ['Spezifische Fragen See.html']:
             if Path(candidate).exists():

@@ -29,6 +29,28 @@
             background: white;
             color: var(--secondary-color);
         }
+        .section-title {
+            grid-column: 1 / -1;
+            margin: 20px 0 0;
+            font-size: 20px;
+            color: var(--text-color);
+        }
+        .progress-text {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 8px;
+        }
+        .progress-bar {
+            height: 8px;
+            background: #eee;
+            border-radius: 4px;
+            overflow: hidden;
+            margin-bottom: 16px;
+        }
+        .progress-bar > div {
+            height: 100%;
+            background: var(--success-color);
+        }
     </style>
 </head>
 <body>
@@ -37,6 +59,7 @@
             <h1>📚 Quiz-App</h1>
             <p class="subtitle">Prüfungsfragen zum Sportbootführerschein</p>
             <div class="header-nav">
+                <a href="/pruefung" class="stats-nav-btn">📝 Prüfungsmodus</a>
                 <a href="/stats" class="stats-nav-btn">📊 Zu den Statistiken</a>
                 <a href="/questions" class="stats-nav-btn">📋 Alle Fragen ansehen</a>
             </div>
@@ -89,40 +112,51 @@
             }
         }
         
-        function renderCategories(stats) {
+        const SECTION_TITLES = {
+            main: 'Fragenkataloge',
+            sub: 'Themen'
+        };
+
+        const ICONS = {
+            all: '📖', basisfragen: '🔤', speziell: '🌊',
+            recht: '⚖️', zeichen: '🚧', umwelt: '🌦️', motor: '⚙️', sicherheit: '🛟',
+            regeln: '↔️', lichter: '💡', betonnung: '🛢️', leuchtfeuer: '🗼', navigation: '🧭'
+        };
+
+        function renderCategories(data) {
             const container = document.getElementById('categories');
             container.innerHTML = '';
-            
-            // "Alle Fragen" zuerst rendern
-            if (stats.all) {
-                container.appendChild(createCategoryCard('all', stats.all.name, stats.all.metrics.total));
-            }
-            
-            // Spezifische Kategorien rendern
-            Object.keys(stats).forEach(key => {
-                if (key !== 'all') {
-                    container.appendChild(createCategoryCard(key, stats[key].name, stats[key].metrics.total));
+            let lastGroup = null;
+
+            data.order.forEach(key => {
+                const cat = data.categories[key];
+                if (cat.group !== lastGroup && SECTION_TITLES[cat.group]) {
+                    const title = document.createElement('h2');
+                    title.className = 'section-title';
+                    title.textContent = SECTION_TITLES[cat.group];
+                    container.appendChild(title);
                 }
+                lastGroup = cat.group;
+                container.appendChild(createCategoryCard(key, cat));
             });
         }
-        
-        function createCategoryCard(categoryKey, name, count) {
+
+        function createCategoryCard(categoryKey, cat) {
+            const m = cat.metrics;
+            const percent = m.total ? Math.round((m.mastered / m.total) * 100) : 0;
             const card = document.createElement('div');
             card.className = `category-card ${categoryKey === 'all' ? 'all-questions' : ''}`;
-            
-            const icon = categoryKey === 'all' ? '📖' : 
-                        categoryKey === 'basisfragen' ? '🔤' : 
-                        categoryKey === 'speziell' ? '🌊' : '📋';
-            
+
             card.innerHTML = `
-                <div class="category-icon">${icon}</div>
-                <h3>${name}</h3>
-                <p class="question-count">${count} Fragen</p>
-                <button class="start-btn" onclick="startQuiz('${categoryKey || 'all'}')">
+                <div class="category-icon">${ICONS[categoryKey] || '📋'}</div>
+                <h3>${cat.name}</h3>
+                <p class="progress-text">${m.mastered} von ${m.total} Fragen sicher gelernt</p>
+                <div class="progress-bar"><div style="width: ${percent}%"></div></div>
+                <button class="start-btn" onclick="startQuiz('${categoryKey}')">
                     Starten →
                 </button>
             `;
-            
+
             return card;
         }
         

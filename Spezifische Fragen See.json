@@ -7,11 +7,7 @@
       {
         "letter": "a",
         "text": "Auf der Hohen See und auf den mit dieser zusammenhängenden, von Seeschiffen befahrbaren Gewässern.",
-        "highlighted_keywords": [
-          "dieser",
-          "gewässern",
-          "zusammenhängenden"
-        ]
+        "highlighted_keywords": ["zusammenhängenden"]
       },
       {
         "letter": "b",
@@ -27,7 +23,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 74,
@@ -37,10 +34,7 @@
       {
         "letter": "a",
         "text": "Die Vorschrift der Seeschifffahrtsstraßen-Ordnung.",
-        "highlighted_keywords": [
-          "ordnung",
-          "seeschifffahrtsstraßen"
-        ]
+        "highlighted_keywords": ["Seeschifffahrtsstraßen-Ordnung"]
       },
       {
         "letter": "b",
@@ -56,7 +50,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 75,
@@ -66,15 +61,7 @@
       {
         "letter": "a",
         "text": "Sportboote ohne Antriebsmaschine oder solche mit einer größten, nicht überschreitbaren Nutzleistung von 11,03 Kilowatt (15 PS) bei Verwendung eines Verbrennungsmotorsbzw.7,5 Kilowatt bei Verwendung eines Elektromotors BetriebsartS1(Dauerbetrieb) oder weniger.",
-        "highlighted_keywords": [
-          "betriebsarts1",
-          "größten",
-          "ohne",
-          "verbrennungsmotorsbzw",
-          "von",
-          "weniger",
-          "überschreitbaren"
-        ]
+        "highlighted_keywords": ["ohne Antriebsmaschine", "oder weniger"]
       },
       {
         "letter": "b",
@@ -90,7 +77,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 76,
@@ -100,7 +88,7 @@
       {
         "letter": "a",
         "text": "Der Fahrzeugführer oder sein Stellvertreter.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["oder sein Stellvertreter"]
       },
       {
         "letter": "b",
@@ -116,7 +104,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 77,
@@ -126,16 +115,7 @@
       {
         "letter": "a",
         "text": "Die Verpflichtung zur Beachtung von Vorsichtsmaßregeln über die Verkehrsvorschriften hinaus, die Seemannsbrauch oder besondere Umstände des Falles erfordern.",
-        "highlighted_keywords": [
-          "besondere",
-          "erfordern",
-          "falles",
-          "hinaus",
-          "oder",
-          "seemannsbrauch",
-          "umstände",
-          "über"
-        ]
+        "highlighted_keywords": ["über die Verkehrsvorschriften hinaus", "Seemannsbrauch"]
       },
       {
         "letter": "b",
@@ -151,7 +131,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 78,
@@ -161,7 +142,7 @@
       {
         "letter": "a",
         "text": "Der Fahrzeugführer hat die Besatzungsmitglieder und Gäste über die Sicherheitsvorkehrungen an Bord zu unterrichten, in die Handhabung der Rettungs- und Feuerlöschmittel einzuweisen und auf geeignete Maßnahmen gegen das Überbordfallen hinzuweisen, zudem darauf, dass ständig angelegte Rettungswesten die Überlebenschancen im Wasser erhöhen.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["hat die Besatzungsmitglieder und Gäste"]
       },
       {
         "letter": "b",
@@ -177,7 +158,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 79,
@@ -187,7 +169,7 @@
       {
         "letter": "a",
         "text": "Ausweichmanöver des Kurshalters.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Kurshalters."]
       },
       {
         "letter": "b",
@@ -203,7 +185,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 80,
@@ -213,9 +196,7 @@
       {
         "letter": "a",
         "text": "Es muss durchgeführt werden, wenn ein Zusammenstoß durch Manöver des Ausweichpflichtigen allein nicht mehr vermieden werden kann.",
-        "highlighted_keywords": [
-          "ausweichpflichtigen"
-        ]
+        "highlighted_keywords": ["Ausweichpflichtigen allein"]
       },
       {
         "letter": "b",
@@ -231,7 +212,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 81,
@@ -241,7 +223,7 @@
       {
         "letter": "a",
         "text": "Wenn es sich einem anderen Fahrzeug aus einer Richtung von mehr als 22,5° achterlicher als querab (Bereich des Hecklichtes) nähert.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["22,5° achterlicher", "nähert"]
       },
       {
         "letter": "b",
@@ -257,7 +239,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 82,
@@ -267,13 +250,7 @@
       {
         "letter": "a",
         "text": "Wenn es wegen außergewöhnlicher Umstände,z. B.Ausfall der Ruder- oder Maschinenanlage, nicht so wie vorgeschrieben manövrieren und daher einem anderen Fahrzeug nicht ausweichen kann.",
-        "highlighted_keywords": [
-          "ausfall",
-          "außergewöhnlicher",
-          "maschinenanlage",
-          "ruder",
-          "umstände"
-        ]
+        "highlighted_keywords": ["außergewöhnlicher Umstände"]
       },
       {
         "letter": "b",
@@ -289,7 +266,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 83,
@@ -299,11 +277,7 @@
       {
         "letter": "a",
         "text": "Wenn es wegen der Art seines Einsatzes behindert ist und deshalb nicht so wie vorgeschrieben manövrieren und daher einem anderen Fahrzeug nicht ausweichen kann.",
-        "highlighted_keywords": [
-          "art",
-          "deshalb",
-          "einsatzes"
-        ]
+        "highlighted_keywords": ["Art seines Einsatzes"]
       },
       {
         "letter": "b",
@@ -319,7 +293,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 84,
@@ -329,9 +304,7 @@
       {
         "letter": "a",
         "text": "Es muss mit sicherer, den verminderten Sichtverhältnissen angepasster Geschwindigkeit gefahren werden, es müssen Schallsignale gegeben werden, es müssen Positionslichter eingeschaltet werden und es muss gehörig Ausguck gegangen werden.",
-        "highlighted_keywords": [
-          "gehörig"
-        ]
+        "highlighted_keywords": ["Positionslichter eingeschaltet", "gehörig Ausguck"]
       },
       {
         "letter": "b",
@@ -347,7 +320,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 85,
@@ -357,11 +331,7 @@
       {
         "letter": "a",
         "text": "Die Kollisionsverhütungsregeln (KVR), die Seeschifffahrtsstraßen-Ordnung (SeeSchStrO) und die Schifffahrtsordnung Emsmündung (EmsSchO).",
-        "highlighted_keywords": [
-          "emsmündung",
-          "emsscho",
-          "schifffahrtsordnung"
-        ]
+        "highlighted_keywords": ["Emsmündung"]
       },
       {
         "letter": "b",
@@ -377,7 +347,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 86,
@@ -387,26 +358,7 @@
       {
         "letter": "a",
         "text": "Solche, deren Baumuster vom Bundesamt für Seeschifffahrt und Hydrographie (BSH) zur Verwendung zugelassen sind oder eine als gleichwertig anerkannte Zulassung einesEU-Staates besitzen.",
-        "highlighted_keywords": [
-          "als",
-          "anerkannte",
-          "baumuster",
-          "besitzen",
-          "bsh",
-          "bundesamt",
-          "deren",
-          "eine",
-          "eineseu",
-          "gleichwertig",
-          "hydrographie",
-          "oder",
-          "seeschifffahrt",
-          "staates",
-          "verwendung",
-          "zugelassen",
-          "zulassung",
-          "zur"
-        ]
+        "highlighted_keywords": ["Bundesamt für Seeschifffahrt", "gleichwertig"]
       },
       {
         "letter": "b",
@@ -422,7 +374,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 87,
@@ -432,9 +385,7 @@
       {
         "letter": "a",
         "text": "Es sind bekannt gemachte Schifffahrtswege, die durch Trennlinien oder Trennzonen in Einbahnwege geteilt sind.",
-        "highlighted_keywords": [
-          "schifffahrtswege"
-        ]
+        "highlighted_keywords": ["Schifffahrtswege"]
       },
       {
         "letter": "b",
@@ -450,7 +401,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 88,
@@ -460,10 +412,7 @@
       {
         "letter": "a",
         "text": "Sie dürfen jeweils nur in der allgemeinen Verkehrsrichtung rechts der Trennlinie oder Trennzone befahren werden.",
-        "highlighted_keywords": [
-          "allgemeinen",
-          "verkehrsrichtung"
-        ]
+        "highlighted_keywords": ["allgemeinen Verkehrsrichtung rechts"]
       },
       {
         "letter": "b",
@@ -479,7 +428,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 89,
@@ -489,7 +439,7 @@
       {
         "letter": "a",
         "text": "Wenn jedes Fahrzeug vom anderen optisch wahrgenommen werden kann.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["jedes Fahrzeug vom anderen"]
       },
       {
         "letter": "b",
@@ -505,7 +455,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 90,
@@ -515,11 +466,7 @@
       {
         "letter": "a",
         "text": "Die Geschwindigkeit muss der Verkehrslage, den Sicht- und Witterungsverhältnissen angepasst sein und es muss jederzeit aufgestoppt werden können.",
-        "highlighted_keywords": [
-          "aufgestoppt",
-          "jederzeit",
-          "können"
-        ]
+        "highlighted_keywords": ["jederzeit aufgestoppt"]
       },
       {
         "letter": "b",
@@ -535,7 +482,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 91,
@@ -550,10 +498,7 @@
       {
         "letter": "a",
         "text": "Maschinenfahrzeug in Fahrt von weniger als 50 m Länge.",
-        "highlighted_keywords": [
-          "als",
-          "weniger"
-        ]
+        "highlighted_keywords": ["weniger als 50 m"]
       },
       {
         "letter": "b",
@@ -569,7 +514,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 92,
@@ -584,7 +530,7 @@
       {
         "letter": "a",
         "text": "Maschinenfahrzeug in Fahrt von 50 und mehr Meter Länge.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Maschinenfahrzeug", "50 und mehr"]
       },
       {
         "letter": "b",
@@ -600,7 +546,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 93,
@@ -615,7 +562,7 @@
       {
         "letter": "a",
         "text": "Manövrierbehinderter Schleppverband in Fahrt von 200 m Länge oder weniger.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["200 m Länge oder weniger."]
       },
       {
         "letter": "b",
@@ -631,7 +578,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 94,
@@ -646,7 +594,7 @@
       {
         "letter": "a",
         "text": "Manövrierbehinderter Schleppverband in Fahrt von mehr als 200 m Länge.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["mehr als 200 m Länge."]
       },
       {
         "letter": "b",
@@ -662,7 +610,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 95,
@@ -672,9 +621,7 @@
       {
         "letter": "a",
         "text": "Seitenlichter rot und grün und ein weißes Hecklicht.",
-        "highlighted_keywords": [
-          "hecklicht"
-        ]
+        "highlighted_keywords": ["weißes Hecklicht"]
       },
       {
         "letter": "b",
@@ -690,7 +637,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 96,
@@ -700,9 +648,7 @@
       {
         "letter": "a",
         "text": "Schleppverband von mehr als 200 m Länge.",
-        "highlighted_keywords": [
-          "200"
-        ]
+        "highlighted_keywords": ["mehr als 200 m"]
       },
       {
         "letter": "b",
@@ -718,7 +664,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 97,
@@ -733,9 +680,7 @@
       {
         "letter": "a",
         "text": "Ein manövrierunfähiges Fahrzeug in Fahrt.",
-        "highlighted_keywords": [
-          "manövrierunfähiges"
-        ]
+        "highlighted_keywords": ["manövrierunfähiges"]
       },
       {
         "letter": "b",
@@ -751,7 +696,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 98,
@@ -766,9 +712,7 @@
       {
         "letter": "a",
         "text": "Ein manövrierunfähiges Fahrzeug mit Fahrt durch das Wasser.",
-        "highlighted_keywords": [
-          "manövrierunfähiges"
-        ]
+        "highlighted_keywords": ["manövrierunfähiges"]
       },
       {
         "letter": "b",
@@ -784,7 +728,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 99,
@@ -799,9 +744,7 @@
       {
         "letter": "a",
         "text": "Ein manövrierunfähiges Fahrzeug.",
-        "highlighted_keywords": [
-          "manövrierunfähiges"
-        ]
+        "highlighted_keywords": ["manövrierunfähiges"]
       },
       {
         "letter": "b",
@@ -817,7 +760,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 100,
@@ -827,7 +771,7 @@
       {
         "letter": "a",
         "text": "Zwei rote Rundumlichter senkrecht übereinander.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Zwei rote Rundumlichter senkrecht übereinander."]
       },
       {
         "letter": "b",
@@ -843,7 +787,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 101,
@@ -853,7 +798,7 @@
       {
         "letter": "a",
         "text": "Zwei rote Rundumlichter senkrecht übereinander und zusätzlich die Seitenlichter und das Hecklicht.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Zwei rote", "zusätzlich die Seitenlichter"]
       },
       {
         "letter": "b",
@@ -869,7 +814,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 102,
@@ -884,9 +830,7 @@
       {
         "letter": "a",
         "text": "Ein manövrierbehindertes Fahrzeug in Fahrt.",
-        "highlighted_keywords": [
-          "manövrierbehindertes"
-        ]
+        "highlighted_keywords": ["manövrierbehindertes"]
       },
       {
         "letter": "b",
@@ -902,7 +846,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 103,
@@ -917,7 +862,7 @@
       {
         "letter": "a",
         "text": "Ein manövrierbehindertes Fahrzeug mit Fahrt durch das Wasser von 50 und mehr Meter Länge.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["manövrierbehindertes", "mit Fahrt"]
       },
       {
         "letter": "b",
@@ -933,7 +878,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 104,
@@ -948,9 +894,7 @@
       {
         "letter": "a",
         "text": "Ein manövrierbehindertes Fahrzeug.",
-        "highlighted_keywords": [
-          "manövrierbehindertes"
-        ]
+        "highlighted_keywords": ["manövrierbehindertes"]
       },
       {
         "letter": "b",
@@ -966,7 +910,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 105,
@@ -981,10 +926,7 @@
       {
         "letter": "a",
         "text": "Ein Grundsitzer von weniger als 50 m Länge.",
-        "highlighted_keywords": [
-          "als",
-          "weniger"
-        ]
+        "highlighted_keywords": ["Grundsitzer", "weniger als 50 m"]
       },
       {
         "letter": "b",
@@ -1000,7 +942,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 106,
@@ -1015,9 +958,7 @@
       {
         "letter": "a",
         "text": "Ein Grundsitzer.",
-        "highlighted_keywords": [
-          "grundsitzer"
-        ]
+        "highlighted_keywords": ["Grundsitzer"]
       },
       {
         "letter": "b",
@@ -1033,7 +974,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 107,
@@ -1048,11 +990,7 @@
       {
         "letter": "a",
         "text": "Ein Grundsitzer von 50 und mehr Meter Länge.",
-        "highlighted_keywords": [
-          "mehr",
-          "meter",
-          "und"
-        ]
+        "highlighted_keywords": ["Grundsitzer", "50 und mehr"]
       },
       {
         "letter": "b",
@@ -1068,7 +1006,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 108,
@@ -1083,13 +1022,7 @@
       {
         "letter": "a",
         "text": "Ein tiefgangbehindertes Fahrzeug von 50 und mehr Meter Länge in Fahrt.",
-        "highlighted_keywords": [
-          "fahrt",
-          "mehr",
-          "meter",
-          "tiefgangbehindertes",
-          "und"
-        ]
+        "highlighted_keywords": ["tiefgangbehindertes"]
       },
       {
         "letter": "b",
@@ -1105,7 +1038,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 109,
@@ -1120,9 +1054,7 @@
       {
         "letter": "a",
         "text": "Ein tiefgangbehindertes Fahrzeug in Fahrt.",
-        "highlighted_keywords": [
-          "tiefgangbehindertes"
-        ]
+        "highlighted_keywords": ["tiefgangbehindertes"]
       },
       {
         "letter": "b",
@@ -1138,7 +1070,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 110,
@@ -1153,19 +1086,7 @@
       {
         "letter": "a",
         "text": "Ein fischender Trawler (Fischereifahrzeug) mit Fahrt durch das Wasser von 50 und mehr Meter Länge.",
-        "highlighted_keywords": [
-          "durch",
-          "fischender",
-          "fischereifahrzeug",
-          "länge",
-          "mehr",
-          "meter",
-          "mit",
-          "trawler",
-          "und",
-          "von",
-          "wasser"
-        ]
+        "highlighted_keywords": ["fischender Trawler"]
       },
       {
         "letter": "b",
@@ -1181,7 +1102,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 111,
@@ -1196,16 +1118,7 @@
       {
         "letter": "a",
         "text": "Ein fischendes Fahrzeug in Fahrt oder vor Anker, das nicht trawlt, z. B. Treibnetzfischer.",
-        "highlighted_keywords": [
-          "anker",
-          "das",
-          "fischendes",
-          "nicht",
-          "oder",
-          "trawlt",
-          "treibnetzfischer",
-          "vor"
-        ]
+        "highlighted_keywords": ["nicht trawlt"]
       },
       {
         "letter": "b",
@@ -1221,7 +1134,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 112,
@@ -1236,12 +1150,7 @@
       {
         "letter": "a",
         "text": "Ein fischendes Fahrzeug in Fahrt oder vor Anker.",
-        "highlighted_keywords": [
-          "anker",
-          "fischendes",
-          "oder",
-          "vor"
-        ]
+        "highlighted_keywords": ["fischendes"]
       },
       {
         "letter": "b",
@@ -1257,7 +1166,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 113,
@@ -1267,7 +1177,7 @@
       {
         "letter": "a",
         "text": "Segelfahrzeuge, Ruderboote und geschleppte Fahrzeuge.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Ruderboote und geschleppte"]
       },
       {
         "letter": "b",
@@ -1283,7 +1193,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 114,
@@ -1293,9 +1204,7 @@
       {
         "letter": "a",
         "text": "Ein weißes Rundumlicht an gut sichtbarer Stelle.",
-        "highlighted_keywords": [
-          "weißes"
-        ]
+        "highlighted_keywords": ["Ein weißes"]
       },
       {
         "letter": "b",
@@ -1311,7 +1220,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 115,
@@ -1326,12 +1236,7 @@
       {
         "letter": "a",
         "text": "Ein vor Anker liegendes Fahrzeug von 100 und mehr Meter Länge.",
-        "highlighted_keywords": [
-          "100",
-          "anker",
-          "liegendes",
-          "vor"
-        ]
+        "highlighted_keywords": ["vor Anker", "100 und mehr"]
       },
       {
         "letter": "b",
@@ -1347,7 +1252,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 116,
@@ -1362,12 +1268,7 @@
       {
         "letter": "a",
         "text": "Ein Maschinenfahrzeug, das Fahrt durchs Wasser macht.",
-        "highlighted_keywords": [
-          "durchs",
-          "macht",
-          "maschinenfahrzeug",
-          "wasser"
-        ]
+        "highlighted_keywords": ["Maschinenfahrzeug", "Fahrt durchs Wasser macht"]
       },
       {
         "letter": "b",
@@ -1383,7 +1284,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 117,
@@ -1398,17 +1300,7 @@
       {
         "letter": "a",
         "text": "Ein Maschinenfahrzeug in Fahrt, das seine Maschine gestoppt hat und keine Fahrt durchs Wasser macht.",
-        "highlighted_keywords": [
-          "durchs",
-          "gestoppt",
-          "hat",
-          "keine",
-          "macht",
-          "maschine",
-          "maschinenfahrzeug",
-          "seine",
-          "wasser"
-        ]
+        "highlighted_keywords": ["Maschine gestoppt"]
       },
       {
         "letter": "b",
@@ -1424,7 +1316,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 118,
@@ -1439,7 +1332,7 @@
       {
         "letter": "a",
         "text": "Ein manövrierunfähiges Fahrzeug in Fahrt, ein manövrierbehindertes Fahrzeug in Fahrt oder vor Anker, ein tiefgangbehindertes Fahrzeug in Fahrt, ein Segelfahrzeug in Fahrt, ein schleppendes oder schiebendes Fahrzeug in Fahrt, ein fischendes Fahrzeug in Fahrt oder vor Anker.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Segelfahrzeug", "Fahrt, ein fischendes"]
       },
       {
         "letter": "b",
@@ -1455,7 +1348,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 119,
@@ -1474,14 +1368,7 @@
       {
         "letter": "a",
         "text": "Ein geschlepptes Fahrzeug oder das letzte bemannte Fahrzeug eines Schleppverbandes in Fahrt.",
-        "highlighted_keywords": [
-          "bemannte",
-          "eines",
-          "geschlepptes",
-          "letzte",
-          "oder",
-          "schleppverbandes"
-        ]
+        "highlighted_keywords": ["geschlepptes", "letzte bemannte"]
       },
       {
         "letter": "b",
@@ -1497,7 +1384,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 120,
@@ -1507,7 +1395,7 @@
       {
         "letter": "a",
         "text": "Mindestens alle zwei Minuten drei aufeinander folgende Töne mit der Pfeife, und zwar lang, kurz, kurz",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["lang, kurz, kurz"]
       },
       {
         "letter": "b",
@@ -1523,7 +1411,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 121,
@@ -1533,18 +1422,7 @@
       {
         "letter": "a",
         "text": "Mindestens alle zwei Minuten ein kräftiges Schallsignal, das mit den vorgeschriebenen nicht verwechselt werden kann.",
-        "highlighted_keywords": [
-          "das",
-          "den",
-          "ein",
-          "kann",
-          "kräftiges",
-          "nicht",
-          "schallsignal",
-          "verwechselt",
-          "vorgeschriebenen",
-          "werden"
-        ]
+        "highlighted_keywords": ["kräftiges Schallsignal"]
       },
       {
         "letter": "b",
@@ -1560,7 +1438,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 122,
@@ -1575,10 +1454,7 @@
       {
         "letter": "a",
         "text": "Ein Fahrzeug vor Anker von weniger als 100 m Länge.",
-        "highlighted_keywords": [
-          "als",
-          "weniger"
-        ]
+        "highlighted_keywords": ["weniger als 100 m"]
       },
       {
         "letter": "b",
@@ -1594,7 +1470,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 123,
@@ -1613,10 +1490,7 @@
       {
         "letter": "a",
         "text": "Ein Fahrzeug vor Anker von 100 und mehr Meter Länge.",
-        "highlighted_keywords": [
-          "mehr",
-          "meter"
-        ]
+        "highlighted_keywords": ["100 und mehr"]
       },
       {
         "letter": "b",
@@ -1632,7 +1506,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 124,
@@ -1642,7 +1517,7 @@
       {
         "letter": "a",
         "text": "Mit der Pfeife kurz, lang, kurz.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["kurz, lang, kurz"]
       },
       {
         "letter": "b",
@@ -1658,7 +1533,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 125,
@@ -1668,9 +1544,7 @@
       {
         "letter": "a",
         "text": "Wenn sich der Abstand zum anderen Fahrzeug verringert und sich die Peilung nicht oder nicht merklich ändert.",
-        "highlighted_keywords": [
-          "peilung"
-        ]
+        "highlighted_keywords": ["Peilung nicht"]
       },
       {
         "letter": "b",
@@ -1686,7 +1560,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 126,
@@ -1696,10 +1571,7 @@
       {
         "letter": "a",
         "text": "Das luvwärtige Fahrzeug dem leewärtigen Fahrzeug.",
-        "highlighted_keywords": [
-          "leewärtigen",
-          "luvwärtige"
-        ]
+        "highlighted_keywords": ["Das luvwärtige"]
       },
       {
         "letter": "b",
@@ -1715,7 +1587,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 127,
@@ -1725,9 +1598,7 @@
       {
         "letter": "a",
         "text": "Jedes Fahrzeug muss seinen Kurs nach Steuerbord ändern.",
-        "highlighted_keywords": [
-          "steuerbord"
-        ]
+        "highlighted_keywords": ["Steuerbord"]
       },
       {
         "letter": "b",
@@ -1743,7 +1614,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 128,
@@ -1753,9 +1625,7 @@
       {
         "letter": "a",
         "text": "Das Maschinenfahrzeug muss ausweichen.",
-        "highlighted_keywords": [
-          "ausweichen"
-        ]
+        "highlighted_keywords": ["ausweichen"]
       },
       {
         "letter": "b",
@@ -1771,7 +1641,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 129,
@@ -1781,9 +1652,7 @@
       {
         "letter": "a",
         "text": "Das Maschinenfahrzeug muss ausweichen.",
-        "highlighted_keywords": [
-          "ausweichen"
-        ]
+        "highlighted_keywords": ["ausweichen"]
       },
       {
         "letter": "b",
@@ -1799,7 +1668,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 130,
@@ -1809,9 +1679,7 @@
       {
         "letter": "a",
         "text": "Das Maschinenfahrzeug muss ausweichen.",
-        "highlighted_keywords": [
-          "ausweichen"
-        ]
+        "highlighted_keywords": ["ausweichen"]
       },
       {
         "letter": "b",
@@ -1827,7 +1695,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 131,
@@ -1837,9 +1706,7 @@
       {
         "letter": "a",
         "text": "Das Maschinenfahrzeug muss ausweichen.",
-        "highlighted_keywords": [
-          "ausweichen"
-        ]
+        "highlighted_keywords": ["ausweichen"]
       },
       {
         "letter": "b",
@@ -1855,7 +1722,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 132,
@@ -1865,9 +1733,7 @@
       {
         "letter": "a",
         "text": "Das Segelfahrzeug muss ausweichen.",
-        "highlighted_keywords": [
-          "ausweichen"
-        ]
+        "highlighted_keywords": ["ausweichen"]
       },
       {
         "letter": "b",
@@ -1883,7 +1749,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 133,
@@ -1898,16 +1765,7 @@
       {
         "letter": "a",
         "text": "Die sichere Durchfahrt des Fahrzeugs darf nicht behindert werden.",
-        "highlighted_keywords": [
-          "behindert",
-          "darf",
-          "des",
-          "die",
-          "durchfahrt",
-          "fahrzeugs",
-          "nicht",
-          "sichere"
-        ]
+        "highlighted_keywords": ["sichere Durchfahrt", "nicht behindert"]
       },
       {
         "letter": "b",
@@ -1923,7 +1781,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 134,
@@ -1938,16 +1797,7 @@
       {
         "letter": "a",
         "text": "Die sichere Durchfahrt des Fahrzeugs darf nicht behindert werden.",
-        "highlighted_keywords": [
-          "behindert",
-          "darf",
-          "des",
-          "die",
-          "durchfahrt",
-          "fahrzeugs",
-          "nicht",
-          "sichere"
-        ]
+        "highlighted_keywords": ["sichere Durchfahrt", "nicht behindert"]
       },
       {
         "letter": "b",
@@ -1963,7 +1813,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 135,
@@ -1973,7 +1824,7 @@
       {
         "letter": "a",
         "text": "Kurs und Geschwindigkeit zunächst beibehalten und dem Ausweichpflichtigen besondere Aufmerksamkeit widmen.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Kurs und Geschwindigkeit zunächst beibehalten"]
       },
       {
         "letter": "b",
@@ -1989,7 +1840,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 136,
@@ -1999,15 +1851,7 @@
       {
         "letter": "a",
         "text": "Das Ausweichmanöver muss frühzeitig, durchgreifend und klar erkennbar durchgeführt werden.",
-        "highlighted_keywords": [
-          "ausweichmanöver",
-          "durchgeführt",
-          "durchgreifend",
-          "erkennbar",
-          "frühzeitig",
-          "klar",
-          "und"
-        ]
+        "highlighted_keywords": ["frühzeitig, durchgreifend und klar erkennbar"]
       },
       {
         "letter": "b",
@@ -2023,7 +1867,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 137,
@@ -2033,10 +1878,7 @@
       {
         "letter": "a",
         "text": "Es hat dem zu überholenden Fahrzeug auszuweichen.",
-        "highlighted_keywords": [
-          "auszuweichen",
-          "hat"
-        ]
+        "highlighted_keywords": ["auszuweichen"]
       },
       {
         "letter": "b",
@@ -2052,7 +1894,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 138,
@@ -2062,24 +1905,7 @@
       {
         "letter": "a",
         "text": "Es ist ebenfalls ein Schallsignal abzugeben und die Fahrt soweit zu verlangsamen, dass die Steuerfähigkeit noch erhalten bleibt. Erforderlichenfalls ist ganz aufzustoppen. In jedem Fall ist vorsichtig zu manövrieren, bis die Gefahr eines Zusammenstoßes vorüber ist.",
-        "highlighted_keywords": [
-          "aufzustoppen",
-          "bleibt",
-          "dass",
-          "erforderlichenfalls",
-          "erhalten",
-          "fahrt",
-          "fall",
-          "ganz",
-          "gefahr",
-          "jedem",
-          "noch",
-          "soweit",
-          "steuerfähigkeit",
-          "verlangsamen",
-          "vorsichtig",
-          "vorüber"
-        ]
+        "highlighted_keywords": ["Steuerfähigkeit noch erhalten", "vorsichtig zu manövrieren"]
       },
       {
         "letter": "b",
@@ -2095,7 +1921,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 139,
@@ -2105,20 +1932,7 @@
       {
         "letter": "a",
         "text": "Man gibt mindestens fünf kurze Töne mit der Pfeife ab und führt das \"Manöver des letzten Augenblicks\" durch. Dabei ist so zu manövrieren, wie es zur Vermeidung eines Zusammenstoßes am dienlichsten ist.",
-        "highlighted_keywords": [
-          "augenblicks",
-          "dabei",
-          "das",
-          "des",
-          "dienlichsten",
-          "durch",
-          "führt",
-          "letzten",
-          "manöver",
-          "vermeidung",
-          "wie",
-          "zur"
-        ]
+        "highlighted_keywords": ["mindestens fünf kurze Töne", "Manöver des letzten Augenblicks"]
       },
       {
         "letter": "b",
@@ -2134,7 +1948,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 140,
@@ -2149,17 +1964,7 @@
       {
         "letter": "a",
         "text": "Ein ausweichpflichtiges Fahrzeug wird auf seine Ausweichpflicht aufmerksam gemacht.",
-        "highlighted_keywords": [
-          "auf",
-          "aufmerksam",
-          "ausweichpflicht",
-          "ausweichpflichtiges",
-          "ein",
-          "fahrzeug",
-          "gemacht",
-          "seine",
-          "wird"
-        ]
+        "highlighted_keywords": ["Ausweichpflicht aufmerksam"]
       },
       {
         "letter": "b",
@@ -2175,7 +1980,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 141,
@@ -2190,18 +1996,7 @@
       {
         "letter": "a",
         "text": "Ein Ankerlieger macht ein sich näherndes Fahrzeug auf eine gefährliche Annäherung aufmerksam.",
-        "highlighted_keywords": [
-          "ankerlieger",
-          "annäherung",
-          "auf",
-          "aufmerksam",
-          "ein",
-          "eine",
-          "fahrzeug",
-          "gefährliche",
-          "näherndes",
-          "sich"
-        ]
+        "highlighted_keywords": ["Ankerlieger"]
       },
       {
         "letter": "b",
@@ -2217,7 +2012,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 142,
@@ -2227,9 +2023,7 @@
       {
         "letter": "a",
         "text": "Auf dem entsprechenden Einbahnweg in der allgemeinen Verkehrsrichtung fahren, soweit wie möglich von der Trennzone/Trennlinie klar halten, in der Regel an den Enden des Einbahnweges ein- oder auslaufen, seitliches Ein- oder Auslaufen in möglichst kleinem Winkel zur allgemeinen Verkehrsrichtung.",
-        "highlighted_keywords": [
-          "kleinem"
-        ]
+        "highlighted_keywords": ["allgemeinen Verkehrsrichtung fahren", "kleinem Winkel"]
       },
       {
         "letter": "b",
@@ -2245,7 +2039,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 143,
@@ -2255,7 +2050,7 @@
       {
         "letter": "a",
         "text": "Das Queren ist möglichst zu vermeiden. Falls gequert werden muss, hat dies möglichst mit der Kielrichtung im rechten Winkel zur allgemeinen Verkehrsrichtung zu erfolgen. Die Kielrichtung des querenden Fahrzeugs muss auch dann einen rechten Winkel zur allgemeinen Verkehrsrichtung bilden, wenn das Fahrzeug durch Wind oder Strom versetzt wird.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Kielrichtung im rechten Winkel"]
       },
       {
         "letter": "b",
@@ -2271,7 +2066,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 144,
@@ -2281,7 +2077,7 @@
       {
         "letter": "a",
         "text": "In den Kollisionsverhütungsregeln.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Kollisionsverhütungsregeln."]
       },
       {
         "letter": "b",
@@ -2297,7 +2093,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 145,
@@ -2307,10 +2104,7 @@
       {
         "letter": "a",
         "text": "Es muss dem anderen Fahrzeug ausweichen.",
-        "highlighted_keywords": [
-          "anderen",
-          "ausweichen"
-        ]
+        "highlighted_keywords": ["ausweichen"]
       },
       {
         "letter": "b",
@@ -2326,7 +2120,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 146,
@@ -2336,16 +2131,7 @@
       {
         "letter": "a",
         "text": "Es darf die sichere Durchfahrt des Maschinenfahrzeugs nicht behindern.",
-        "highlighted_keywords": [
-          "behindern",
-          "darf",
-          "des",
-          "die",
-          "durchfahrt",
-          "maschinenfahrzeugs",
-          "nicht",
-          "sichere"
-        ]
+        "highlighted_keywords": ["nicht behindern"]
       },
       {
         "letter": "b",
@@ -2361,7 +2147,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 147,
@@ -2371,16 +2158,7 @@
       {
         "letter": "a",
         "text": "Sie dürfen die sichere Durchfahrt eines dem Einbahnweg folgenden Maschinenfahrzeugs nicht behindern.",
-        "highlighted_keywords": [
-          "behindern",
-          "dem",
-          "durchfahrt",
-          "einbahnweg",
-          "eines",
-          "folgenden",
-          "maschinenfahrzeugs",
-          "sichere"
-        ]
+        "highlighted_keywords": ["nicht behindern"]
       },
       {
         "letter": "b",
@@ -2396,7 +2174,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 148,
@@ -2411,9 +2190,7 @@
       {
         "letter": "a",
         "text": "Ein manövrierbehindertes Fahrzeug, das baggert oder Unterwasserarbeiten ausführt und dabei die Schifffahrt behindert. Es ist an der Seite zu passieren, an der zwei schwarze Rhomben senkrecht übereinander angeordnet sind.",
-        "highlighted_keywords": [
-          "rhomben"
-        ]
+        "highlighted_keywords": ["zwei schwarze Rhomben"]
       },
       {
         "letter": "b",
@@ -2429,7 +2206,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 149,
@@ -2444,9 +2222,7 @@
       {
         "letter": "a",
         "text": "Ein manövrierbehindertes Fahrzeug mit Fahrt durchs Wasser, das baggert oder Unterwasserarbeiten ausführt und dabei die Schifffahrt nicht behindert. Es ist an der Seite zu passieren, die in Fahrtrichtung rechts liegt.",
-        "highlighted_keywords": [
-          "nicht"
-        ]
+        "highlighted_keywords": ["nicht behindert", "rechts liegt"]
       },
       {
         "letter": "b",
@@ -2462,7 +2238,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 150,
@@ -2477,9 +2254,7 @@
       {
         "letter": "a",
         "text": "Ein manövrierbehindertes Fahrzeug ohne Fahrt durchs Wasser, das baggert oder Unterwasserarbeiten ausführt und dabei die Schifffahrt behindert. Es ist an der Seite zu passieren, an der zwei grüne Rundumlichter senkrecht übereinander angeordnet sind.",
-        "highlighted_keywords": [
-          "grüne"
-        ]
+        "highlighted_keywords": ["zwei grüne Rundumlichter"]
       },
       {
         "letter": "b",
@@ -2495,7 +2270,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 151,
@@ -2510,15 +2286,7 @@
       {
         "letter": "a",
         "text": "Fahrzeug mit gefährlichen Gütern, Abstand halten, Rauchen und offenes Feuer verboten.",
-        "highlighted_keywords": [
-          "feuer",
-          "gefährlichen",
-          "gütern",
-          "offenes",
-          "rauchen",
-          "und",
-          "verboten"
-        ]
+        "highlighted_keywords": ["gefährlichen Gütern"]
       },
       {
         "letter": "b",
@@ -2534,7 +2302,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 152,
@@ -2544,7 +2313,7 @@
       {
         "letter": "a",
         "text": "Seeschifffahrtsstraßen-Ordnung und Schifffahrtsordnung Emsmündung.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Seeschifffahrtsstraßen-Ordnung und Schifffahrtsordnung"]
       },
       {
         "letter": "b",
@@ -2560,7 +2329,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 153,
@@ -2570,14 +2340,7 @@
       {
         "letter": "a",
         "text": "Die Bekanntmachungen der Generaldirektion Wasserstraßen und Schifffahrt (GDWS), die besondere örtliche Regelungen enthalten und Hinweise für die einzelnen Seeschifffahrtsstraßen geben.",
-        "highlighted_keywords": [
-          "besondere",
-          "einzelnen",
-          "geben",
-          "hinweise",
-          "regelungen",
-          "örtliche"
-        ]
+        "highlighted_keywords": ["Bekanntmachungen der Generaldirektion", "örtliche Regelungen"]
       },
       {
         "letter": "b",
@@ -2593,7 +2356,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 154,
@@ -2608,14 +2372,7 @@
       {
         "letter": "a",
         "text": "Fahrzeug des öffentlichen Dienstes im Einsatz. Es darf von den Verkehrsvorschriften abweichen.",
-        "highlighted_keywords": [
-          "den",
-          "des",
-          "dienstes",
-          "verkehrsvorschriften",
-          "von",
-          "öffentlichen"
-        ]
+        "highlighted_keywords": ["öffentlichen Dienstes"]
       },
       {
         "letter": "b",
@@ -2631,7 +2388,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 155,
@@ -2641,15 +2399,7 @@
       {
         "letter": "a",
         "text": "Fahrzeug der Bundeswehr, der Bundespolizei oder Maschinenfahrzeug, das Schießscheiben schleppt bei Übungen. Man hält sich frei.",
-        "highlighted_keywords": [
-          "bundespolizei",
-          "bundeswehr",
-          "frei",
-          "hält",
-          "schießscheiben",
-          "schleppt",
-          "übungen"
-        ]
+        "highlighted_keywords": ["Schießscheiben"]
       },
       {
         "letter": "b",
@@ -2665,7 +2415,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 156,
@@ -2675,10 +2426,7 @@
       {
         "letter": "a",
         "text": "Es sind Wasserflächen, die durchgehend durch Fahrwasserseitenbezeichnung begrenzt oder gekennzeichnet sind, binnenwärts der Flussmündungen auch nicht gekennzeichnete Wasserflächen, die für die durchgehende Schifffahrt bestimmt sind.",
-        "highlighted_keywords": [
-          "bestimmt",
-          "gekennzeichnete"
-        ]
+        "highlighted_keywords": ["binnenwärts der Flussmündungen auch nicht gekennzeichnete"]
       },
       {
         "letter": "b",
@@ -2694,7 +2442,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 157,
@@ -2704,9 +2453,7 @@
       {
         "letter": "a",
         "text": "Es ist die Seite, die ein von See kommendes Schiff an seiner Steuerbordseite hat.",
-        "highlighted_keywords": [
-          "steuerbordseite"
-        ]
+        "highlighted_keywords": ["an seiner Steuerbordseite"]
       },
       {
         "letter": "b",
@@ -2722,7 +2469,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 158,
@@ -2732,14 +2480,7 @@
       {
         "letter": "a",
         "text": "Er ist verpflichtet, die von der Verkehrszentrale gegebenen Verkehrsinformationen und -unterstützungen abzuhören und zu berücksichtigen.",
-        "highlighted_keywords": [
-          "abzuhören",
-          "berücksichtigen",
-          "gegebenen",
-          "unterstützungen",
-          "verkehrsinformationen",
-          "von"
-        ]
+        "highlighted_keywords": ["Verkehrsinformationen", "abzuhören"]
       },
       {
         "letter": "b",
@@ -2755,7 +2496,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 159,
@@ -2765,7 +2507,7 @@
       {
         "letter": "a",
         "text": "Ein weißes Rundumlicht.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["weißes Rundumlicht"]
       },
       {
         "letter": "b",
@@ -2781,7 +2523,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 160,
@@ -2791,13 +2534,7 @@
       {
         "letter": "a",
         "text": "Es darf in der Zeit, in der die Lichterführung vorgeschrieben ist, nicht fahren, es sei denn, dass ein Notstand vorliegt.",
-        "highlighted_keywords": [
-          "dass",
-          "denn",
-          "notstand",
-          "sei",
-          "vorliegt"
-        ]
+        "highlighted_keywords": ["vorgeschrieben ist, nicht fahren", "Notstand"]
       },
       {
         "letter": "b",
@@ -2813,7 +2550,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "lichter"
   },
   {
     "id": 161,
@@ -2823,7 +2561,7 @@
       {
         "letter": "a",
         "text": "Ein langer Ton.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Ein langer Ton."]
       },
       {
         "letter": "b",
@@ -2839,7 +2577,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 162,
@@ -2854,12 +2593,7 @@
       {
         "letter": "a",
         "text": "Allgemeines \"Gefahr- und Warnsignal\".",
-        "highlighted_keywords": [
-          "allgemeines",
-          "gefahr",
-          "und",
-          "warnsignal"
-        ]
+        "highlighted_keywords": ["Gefahr- und Warnsignal"]
       },
       {
         "letter": "b",
@@ -2875,7 +2609,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 163,
@@ -2885,7 +2620,7 @@
       {
         "letter": "a",
         "text": "Zwei Gruppen von je einem langen und vier kurzen Tönen.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["einem langen und vier kurzen"]
       },
       {
         "letter": "b",
@@ -2901,7 +2636,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 164,
@@ -2911,14 +2647,7 @@
       {
         "letter": "a",
         "text": "Wenn ein Fahrzeug ein anderes Fahrzeug gefährdet oder durch dieses selbst gefährdet wird.",
-        "highlighted_keywords": [
-          "dieses",
-          "durch",
-          "gefährdet",
-          "oder",
-          "selbst",
-          "wird"
-        ]
+        "highlighted_keywords": ["gefährdet"]
       },
       {
         "letter": "b",
@@ -2934,7 +2663,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 165,
@@ -2944,13 +2674,7 @@
       {
         "letter": "a",
         "text": "Sie haben die Vorfahrt der dem Fahrwasserverlauf folgenden Fahrzeuge zu beachten.",
-        "highlighted_keywords": [
-          "beachten",
-          "dem",
-          "der",
-          "fahrwasserverlauf",
-          "folgenden"
-        ]
+        "highlighted_keywords": ["Vorfahrt der"]
       },
       {
         "letter": "b",
@@ -2966,7 +2690,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 166,
@@ -2976,9 +2701,7 @@
       {
         "letter": "a",
         "text": "Sie haben untereinander nach den Regeln der KVR auszuweichen, wenn sie dadurch vorfahrtberechtigte Fahrzeuge nicht gefährden oder behindern.",
-        "highlighted_keywords": [
-          "kvr"
-        ]
+        "highlighted_keywords": ["KVR"]
       },
       {
         "letter": "b",
@@ -2994,7 +2717,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 167,
@@ -3004,9 +2728,7 @@
       {
         "letter": "a",
         "text": "Die Regeln der KVR.",
-        "highlighted_keywords": [
-          "kvr"
-        ]
+        "highlighted_keywords": ["KVR"]
       },
       {
         "letter": "b",
@@ -3022,7 +2744,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 168,
@@ -3032,7 +2755,7 @@
       {
         "letter": "a",
         "text": "An Engstellen, unübersichtlichen Krümmungen, in Schleusenbereichen, innerhalb durch Überholverbotszeichen gekennzeichneter Strecken, in der Nähe nicht frei fahrender Fähren in Fahrt.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Fähren in Fahrt."]
       },
       {
         "letter": "b",
@@ -3048,7 +2771,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 169,
@@ -3058,7 +2782,7 @@
       {
         "letter": "a",
         "text": "Außerhalb des Fahrwassers, wenn es nicht von der Generaldirektion Wasserstraßen und Schifffahrt (GDWS) durch Bekanntmachung verboten ist. Im Fahrwasser auf Abschnitten, die durch die GDWS bekanntgemacht oder durch blaue Tafeln mit dem weißen Symbol eines Wasserskiläufers, eines Wassermotorrades oder eines Segelsurfers bezeichnet sind.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Außerhalb des Fahrwassers", "Im Fahrwasser auf Abschnitten"]
       },
       {
         "letter": "b",
@@ -3074,7 +2798,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 170,
@@ -3084,9 +2809,7 @@
       {
         "letter": "a",
         "text": "Sie haben auszuweichen.",
-        "highlighted_keywords": [
-          "auszuweichen"
-        ]
+        "highlighted_keywords": ["auszuweichen"]
       },
       {
         "letter": "b",
@@ -3102,7 +2825,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 171,
@@ -3112,7 +2836,7 @@
       {
         "letter": "a",
         "text": "Im Fahrwasser, an Engstellen und in unübersichtlichen Krümmungen; im Umkreis von 300 m von schwimmenden Geräten, Wracks und sonstigen Schifffahrtshindernissen, Kabeltonnen und sonstigen Stellen für militärische und zivile Zwecke; vor Hafeneinfahrten, Schleusen, Anlegestellen und Sielen sowie in den Zufahrten des Nord-Ostsee-Kanals; innerhalb von Fähr- und Brückenstrecken; 300 m vor und hinter Ankerverbotszeichen.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Im Fahrwasser, an Engstellen", "Wracks", "Ankerverbotszeichen"]
       },
       {
         "letter": "b",
@@ -3128,7 +2852,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 172,
@@ -3138,9 +2863,7 @@
       {
         "letter": "a",
         "text": "Man informiert die Schifffahrtspolizeibehörde und gibt nach Möglichkeit die Position an.",
-        "highlighted_keywords": [
-          "schifffahrtspolizeibehörde"
-        ]
+        "highlighted_keywords": ["Schifffahrtspolizeibehörde"]
       },
       {
         "letter": "b",
@@ -3156,7 +2879,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 173,
@@ -3166,10 +2890,7 @@
       {
         "letter": "a",
         "text": "Wenn ein weißes unterbrochenes Licht gezeigt wird.",
-        "highlighted_keywords": [
-          "licht",
-          "unterbrochenes"
-        ]
+        "highlighted_keywords": ["weißes unterbrochenes"]
       },
       {
         "letter": "b",
@@ -3185,7 +2906,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 174,
@@ -3195,14 +2917,7 @@
       {
         "letter": "a",
         "text": "Ergänzende Vorschriften für den NOK in der Seeschifffahrtsstraßen-Ordnung sowie in den Bekanntmachungen der Generaldirektion Wasserstraßen und Schifffahrt (GDWS).",
-        "highlighted_keywords": [
-          "bekanntmachungen",
-          "gdws",
-          "generaldirektion",
-          "schifffahrt",
-          "und",
-          "wasserstraßen"
-        ]
+        "highlighted_keywords": ["Bekanntmachungen der Generaldirektion"]
       },
       {
         "letter": "b",
@@ -3218,7 +2933,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "recht"
   },
   {
     "id": 175,
@@ -3228,16 +2944,7 @@
       {
         "letter": "a",
         "text": "Ausfahren für alle Fahrzeuge verboten; Aufhebung des Signals abwarten.",
-        "highlighted_keywords": [
-          "abwarten",
-          "alle",
-          "aufhebung",
-          "ausfahren",
-          "des",
-          "fahrzeuge",
-          "für",
-          "signals"
-        ]
+        "highlighted_keywords": ["Ausfahren für alle Fahrzeuge verboten"]
       },
       {
         "letter": "b",
@@ -3253,7 +2960,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 176,
@@ -3268,9 +2976,7 @@
       {
         "letter": "a",
         "text": "Die Geschwindigkeit durch das Wasser inkm/h, auf dem Nord-Ostsee-Kanal (NOK) über Grund in km/h, die nicht überschritten werden darf.",
-        "highlighted_keywords": [
-          "inkm"
-        ]
+        "highlighted_keywords": ["km/h"]
       },
       {
         "letter": "b",
@@ -3286,7 +2992,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 177,
@@ -3305,10 +3012,7 @@
       {
         "letter": "a",
         "text": "Schutzbedürftige Anlage.",
-        "highlighted_keywords": [
-          "anlage",
-          "schutzbedürftige"
-        ]
+        "highlighted_keywords": ["Schutzbedürftige Anlage"]
       },
       {
         "letter": "b",
@@ -3324,7 +3028,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 178,
@@ -3339,16 +3044,7 @@
       {
         "letter": "a",
         "text": "Brücke, Sperrwerk, Schleuse kann vorübergehend nicht geöffnet werden; Fahrt unterbrechen, Freigabe abwarten.",
-        "highlighted_keywords": [
-          "abwarten",
-          "freigabe",
-          "geöffnet",
-          "kann",
-          "nicht",
-          "unterbrechen",
-          "vorübergehend",
-          "werden"
-        ]
+        "highlighted_keywords": ["nicht geöffnet", "Freigabe abwarten"]
       },
       {
         "letter": "b",
@@ -3364,7 +3060,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 179,
@@ -3379,9 +3076,7 @@
       {
         "letter": "a",
         "text": "Geschwindigkeit von 8 km/h Fahrt durch das Wasser, die innerhalb eines Bereiches von 500 m von der jeweiligen Uferlinie wegen Badebetriebs nicht überschritten werden darf.",
-        "highlighted_keywords": [
-          "bereiches"
-        ]
+        "highlighted_keywords": ["8 km/h", "innerhalb eines Bereiches"]
       },
       {
         "letter": "b",
@@ -3397,7 +3092,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 180,
@@ -3412,13 +3108,7 @@
       {
         "letter": "a",
         "text": "Gesperrt für alle Maschinenfahrzeuge und Wassermotorräder wegen Badebetriebs.",
-        "highlighted_keywords": [
-          "alle",
-          "für",
-          "gesperrt",
-          "maschinenfahrzeuge",
-          "wassermotorräder"
-        ]
+        "highlighted_keywords": ["Gesperrt für alle Maschinenfahrzeuge"]
       },
       {
         "letter": "b",
@@ -3434,7 +3124,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "betonnung"
   },
   {
     "id": 181,
@@ -3444,7 +3135,7 @@
       {
         "letter": "a",
         "text": "4,3 Knoten.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["4,3"]
       },
       {
         "letter": "b",
@@ -3460,7 +3151,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "regeln"
   },
   {
     "id": 182,
@@ -3475,12 +3167,7 @@
       {
         "letter": "a",
         "text": "Kennzeichnung von besonderen Gebieten und Stellen.",
-        "highlighted_keywords": [
-          "besonderen",
-          "gebieten",
-          "stellen",
-          "und"
-        ]
+        "highlighted_keywords": ["besonderen Gebieten"]
       },
       {
         "letter": "b",
@@ -3496,7 +3183,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "betonnung"
   },
   {
     "id": 183,
@@ -3506,9 +3194,7 @@
       {
         "letter": "a",
         "text": "An bestimmten Tag- und Nachtsignalen, die nach der Sperr- und Warngebietsverordnung der Generaldirektion Wasserstraßen und Schifffahrt (GDWS) für militärische Sperr- und Warngebiete an entsprechenden Signalstellen und auf Sicherungsfahrzeugen gezeigt werden.",
-        "highlighted_keywords": [
-          "warngebietsverordnung"
-        ]
+        "highlighted_keywords": ["Sperr- und Warngebietsverordnung"]
       },
       {
         "letter": "b",
@@ -3524,7 +3210,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 184,
@@ -3547,7 +3234,7 @@
       {
         "letter": "a",
         "text": "Sperrgebiet.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Sperrgebiet."]
       },
       {
         "letter": "b",
@@ -3563,7 +3250,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "betonnung"
   },
   {
     "id": 185,
@@ -3578,9 +3266,7 @@
       {
         "letter": "a",
         "text": "Anhalten.",
-        "highlighted_keywords": [
-          "anhalten"
-        ]
+        "highlighted_keywords": ["Anhalten."]
       },
       {
         "letter": "b",
@@ -3596,7 +3282,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 186,
@@ -3611,12 +3298,7 @@
       {
         "letter": "a",
         "text": "Polizeifahrzeug fordert zum Anhalten auf.",
-        "highlighted_keywords": [
-          "anhalten",
-          "fordert",
-          "polizeifahrzeug",
-          "zum"
-        ]
+        "highlighted_keywords": ["Polizeifahrzeug", "Anhalten"]
       },
       {
         "letter": "b",
@@ -3632,7 +3314,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 187,
@@ -3651,13 +3334,7 @@
       {
         "letter": "a",
         "text": "Dauernde Sperrung der Seeschifffahrtsstraße. Weiterfahrt verboten.",
-        "highlighted_keywords": [
-          "dauernde",
-          "der",
-          "seeschifffahrtsstraße",
-          "sperrung",
-          "verboten"
-        ]
+        "highlighted_keywords": ["Dauernde Sperrung"]
       },
       {
         "letter": "b",
@@ -3673,7 +3350,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 188,
@@ -3688,13 +3366,7 @@
       {
         "letter": "a",
         "text": "Sperrung der Seeschifffahrtsstraße, Weiterfahrt verboten.",
-        "highlighted_keywords": [
-          "der",
-          "seeschifffahrtsstraße",
-          "sperrung",
-          "verboten",
-          "weiterfahrt"
-        ]
+        "highlighted_keywords": ["Sperrung der Seeschifffahrtsstraße"]
       },
       {
         "letter": "b",
@@ -3710,7 +3382,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 189,
@@ -3729,10 +3402,7 @@
       {
         "letter": "a",
         "text": "Außergewöhnliche Schifffahrtsbehinderung.",
-        "highlighted_keywords": [
-          "außergewöhnliche",
-          "schifffahrtsbehinderung"
-        ]
+        "highlighted_keywords": ["Außergewöhnliche"]
       },
       {
         "letter": "b",
@@ -3748,7 +3418,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "zeichen"
   },
   {
     "id": 190,
@@ -3763,10 +3434,7 @@
       {
         "letter": "a",
         "text": "Kennzeichnung der Mitte von Schifffahrtswegen.",
-        "highlighted_keywords": [
-          "mitte",
-          "schifffahrtswegen"
-        ]
+        "highlighted_keywords": ["Mitte"]
       },
       {
         "letter": "b",
@@ -3782,7 +3450,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "betonnung"
   },
   {
     "id": 191,
@@ -3797,9 +3466,7 @@
       {
         "letter": "a",
         "text": "Die Steuerbordseite des Fahrwassers.",
-        "highlighted_keywords": [
-          "steuerbordseite"
-        ]
+        "highlighted_keywords": ["Steuerbordseite"]
       },
       {
         "letter": "b",
@@ -3815,7 +3482,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "betonnung"
   },
   {
     "id": 192,
@@ -3830,9 +3498,7 @@
       {
         "letter": "a",
         "text": "Die Backbordseite des Fahrwassers.",
-        "highlighted_keywords": [
-          "backbordseite"
-        ]
+        "highlighted_keywords": ["Backbordseite"]
       },
       {
         "letter": "b",
@@ -3848,7 +3514,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "betonnung"
   },
   {
     "id": 193,
@@ -3863,9 +3530,7 @@
       {
         "letter": "a",
         "text": "Die Steuerbordseite des Fahrwassers.",
-        "highlighted_keywords": [
-          "steuerbordseite"
-        ]
+        "highlighted_keywords": ["Steuerbordseite"]
       },
       {
         "letter": "b",
@@ -3881,7 +3546,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "betonnung"
   },
   {
     "id": 194,
@@ -3896,9 +3562,7 @@
       {
         "letter": "a",
         "text": "Die Backbordseite des Fahrwassers.",
-        "highlighted_keywords": [
-          "backbordseite"
-        ]
+        "highlighted_keywords": ["Backbordseite"]
       },
       {
         "letter": "b",
@@ -3914,7 +3578,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "betonnung"
   },
   {
     "id": 195,
@@ -3929,7 +3594,7 @@
       {
         "letter": "a",
         "text": "Steuerbordseite des durchgehenden Fahrwassers/Backbordseite des abzweigenden oder einmündenden Fahrwassers.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Steuerbordseite des durchgehenden", "Backbordseite des abzweigenden"]
       },
       {
         "letter": "b",
@@ -3945,7 +3610,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "betonnung"
   },
   {
     "id": 196,
@@ -3960,7 +3626,7 @@
       {
         "letter": "a",
         "text": "Backbordseite des durchgehenden Fahrwassers, Steuerbordseite des abzweigenden oder einmündenden Fahrwassers.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Backbordseite des durchgehenden", "Steuerbordseite des abzweigenden"]
       },
       {
         "letter": "b",
@@ -3976,7 +3642,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "betonnung"
   },
   {
     "id": 197,
@@ -3986,10 +3653,7 @@
       {
         "letter": "a",
         "text": "Unterbrochen (2) rot, Heultonne.",
-        "highlighted_keywords": [
-          "heultonne",
-          "unterbrochen"
-        ]
+        "highlighted_keywords": ["Unterbrochen", "Heultonne"]
       },
       {
         "letter": "b",
@@ -4005,7 +3669,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "leuchtfeuer"
   },
   {
     "id": 198,
@@ -4015,11 +3680,7 @@
       {
         "letter": "a",
         "text": "Grünes Blitzfeuer, Funkelfeuer oder unterbrochenes Feuer in Gruppen.",
-        "highlighted_keywords": [
-          "feuer",
-          "gruppen",
-          "unterbrochenes"
-        ]
+        "highlighted_keywords": ["unterbrochenes Feuer in Gruppen"]
       },
       {
         "letter": "b",
@@ -4035,7 +3696,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "leuchtfeuer"
   },
   {
     "id": 199,
@@ -4045,11 +3707,7 @@
       {
         "letter": "a",
         "text": "Rotes Blitzfeuer, Funkelfeuer oder unterbrochenes Feuer in Gruppen.",
-        "highlighted_keywords": [
-          "feuer",
-          "gruppen",
-          "unterbrochenes"
-        ]
+        "highlighted_keywords": ["unterbrochenes Feuer in Gruppen"]
       },
       {
         "letter": "b",
@@ -4065,7 +3723,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "leuchtfeuer"
   },
   {
     "id": 200,
@@ -4080,9 +3739,7 @@
       {
         "letter": "a",
         "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, Nordquadrant.",
-        "highlighted_keywords": [
-          "nordquadrant"
-        ]
+        "highlighted_keywords": ["Nordquadrant"]
       },
       {
         "letter": "b",
@@ -4098,7 +3755,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "betonnung"
   },
   {
     "id": 201,
@@ -4113,9 +3771,7 @@
       {
         "letter": "a",
         "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, Ostquadrant.",
-        "highlighted_keywords": [
-          "ostquadrant"
-        ]
+        "highlighted_keywords": ["Ostquadrant"]
       },
       {
         "letter": "b",
@@ -4131,7 +3787,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "betonnung"
   },
   {
     "id": 202,
@@ -4146,9 +3803,7 @@
       {
         "letter": "a",
         "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, Südquadrant.",
-        "highlighted_keywords": [
-          "südquadrant"
-        ]
+        "highlighted_keywords": ["Südquadrant"]
       },
       {
         "letter": "b",
@@ -4164,7 +3819,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "betonnung"
   },
   {
     "id": 203,
@@ -4179,9 +3835,7 @@
       {
         "letter": "a",
         "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, Westquadrant.",
-        "highlighted_keywords": [
-          "westquadrant"
-        ]
+        "highlighted_keywords": ["Westquadrant"]
       },
       {
         "letter": "b",
@@ -4197,7 +3851,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "betonnung"
   },
   {
     "id": 204,
@@ -4212,9 +3867,7 @@
       {
         "letter": "a",
         "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, die nördlich zu passieren ist.",
-        "highlighted_keywords": [
-          "nördlich"
-        ]
+        "highlighted_keywords": ["nördlich"]
       },
       {
         "letter": "b",
@@ -4230,7 +3883,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "leuchtfeuer"
   },
   {
     "id": 205,
@@ -4245,9 +3899,7 @@
       {
         "letter": "a",
         "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, die östlich zu passieren ist.",
-        "highlighted_keywords": [
-          "östlich"
-        ]
+        "highlighted_keywords": ["östlich"]
       },
       {
         "letter": "b",
@@ -4263,7 +3915,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "leuchtfeuer"
   },
   {
     "id": 206,
@@ -4278,9 +3931,7 @@
       {
         "letter": "a",
         "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, Südquadrant.",
-        "highlighted_keywords": [
-          "südquadrant"
-        ]
+        "highlighted_keywords": ["Südquadrant"]
       },
       {
         "letter": "b",
@@ -4296,7 +3947,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "leuchtfeuer"
   },
   {
     "id": 207,
@@ -4311,10 +3963,7 @@
       {
         "letter": "a",
         "text": "Kennzeichnung einer allgemeinen Gefahrenstelle, Westquadrant. Sie ist westlich zu passieren.",
-        "highlighted_keywords": [
-          "westlich",
-          "westquadrant"
-        ]
+        "highlighted_keywords": ["Westquadrant", "westlich"]
       },
       {
         "letter": "b",
@@ -4330,7 +3979,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "leuchtfeuer"
   },
   {
     "id": 208,
@@ -4345,13 +3995,7 @@
       {
         "letter": "a",
         "text": "Eine Einzelgefahrenstelle, die an allen Seiten passiert werden kann.",
-        "highlighted_keywords": [
-          "allen",
-          "eine",
-          "einzelgefahrenstelle",
-          "kann",
-          "seiten"
-        ]
+        "highlighted_keywords": ["Einzelgefahrenstelle", "allen Seiten"]
       },
       {
         "letter": "b",
@@ -4367,7 +4011,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "betonnung"
   },
   {
     "id": 209,
@@ -4377,13 +4022,7 @@
       {
         "letter": "a",
         "text": "Eine Einzelgefahrenstelle, die an allen Seiten passiert werden kann.",
-        "highlighted_keywords": [
-          "allen",
-          "eine",
-          "einzelgefahrenstelle",
-          "kann",
-          "seiten"
-        ]
+        "highlighted_keywords": ["Einzelgefahrenstelle", "allen Seiten"]
       },
       {
         "letter": "b",
@@ -4399,7 +4038,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "leuchtfeuer"
   },
   {
     "id": 210,
@@ -4409,10 +4049,7 @@
       {
         "letter": "a",
         "text": "Sektorenfeuer, das ein Fahrwasser bezeichnet.",
-        "highlighted_keywords": [
-          "bezeichnet",
-          "ein"
-        ]
+        "highlighted_keywords": ["ein Fahrwasser bezeichnet"]
       },
       {
         "letter": "b",
@@ -4428,7 +4065,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "leuchtfeuer"
   },
   {
     "id": 211,
@@ -4438,9 +4076,7 @@
       {
         "letter": "a",
         "text": "In Fahrtrichtung an der rechten Seite des weißen Leitsektors halten.",
-        "highlighted_keywords": [
-          "rechten"
-        ]
+        "highlighted_keywords": ["rechten Seite"]
       },
       {
         "letter": "b",
@@ -4456,7 +4092,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "leuchtfeuer"
   },
   {
     "id": 212,
@@ -4466,12 +4103,7 @@
       {
         "letter": "a",
         "text": "Ober- und Unterfeuer, die in Deckung zu bringen sind.",
-        "highlighted_keywords": [
-          "bringen",
-          "deckung",
-          "die",
-          "sind"
-        ]
+        "highlighted_keywords": ["in Deckung zu bringen"]
       },
       {
         "letter": "b",
@@ -4487,7 +4119,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "leuchtfeuer"
   },
   {
     "id": 213,
@@ -4497,12 +4130,7 @@
       {
         "letter": "a",
         "text": "Sektorenfeuer, das auf eine Kursänderung im Fahrwasser hinweist.",
-        "highlighted_keywords": [
-          "auf",
-          "eine",
-          "hinweist",
-          "kursänderung"
-        ]
+        "highlighted_keywords": ["Kursänderung"]
       },
       {
         "letter": "b",
@@ -4518,7 +4146,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "leuchtfeuer"
   },
   {
     "id": 214,
@@ -4528,12 +4157,7 @@
       {
         "letter": "a",
         "text": "Beim Übergang vom Ankündigungssektor in den Kursänderungssektor die Kursänderung vornehmen.",
-        "highlighted_keywords": [
-          "ankündigungssektor",
-          "kursänderungssektor",
-          "vom",
-          "übergang"
-        ]
+        "highlighted_keywords": ["Beim Übergang"]
       },
       {
         "letter": "b",
@@ -4549,7 +4173,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "leuchtfeuer"
   },
   {
     "id": 215,
@@ -4559,9 +4184,7 @@
       {
         "letter": "a",
         "text": "Die Lichterscheinung ist stets länger als die Verdunkelung.",
-        "highlighted_keywords": [
-          "länger"
-        ]
+        "highlighted_keywords": ["länger"]
       },
       {
         "letter": "b",
@@ -4577,7 +4200,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "leuchtfeuer"
   },
   {
     "id": 216,
@@ -4587,16 +4211,7 @@
       {
         "letter": "a",
         "text": "In Seekarten und Sportschifffahrtskarten des Bundesamtes für Seeschifffahrt und Hydrographie.",
-        "highlighted_keywords": [
-          "bundesamtes",
-          "des",
-          "für",
-          "hydrographie",
-          "seekarten",
-          "seeschifffahrt",
-          "sportschifffahrtskarten",
-          "und"
-        ]
+        "highlighted_keywords": ["Seekarten und Sportschifffahrtskarten"]
       },
       {
         "letter": "b",
@@ -4612,7 +4227,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 217,
@@ -4622,16 +4238,7 @@
       {
         "letter": "a",
         "text": "In Seekarten und Sportschifffahrtskarten des Bundesamtes für Seeschifffahrt und Hydrographie.",
-        "highlighted_keywords": [
-          "bundesamtes",
-          "des",
-          "für",
-          "hydrographie",
-          "seekarten",
-          "seeschifffahrt",
-          "sportschifffahrtskarten",
-          "und"
-        ]
+        "highlighted_keywords": ["Seekarten und Sportschifffahrtskarten"]
       },
       {
         "letter": "b",
@@ -4647,7 +4254,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 218,
@@ -4657,15 +4265,7 @@
       {
         "letter": "a",
         "text": "Die Tiere sollen nicht gestört oder vertrieben werden.",
-        "highlighted_keywords": [
-          "die",
-          "gestört",
-          "oder",
-          "sollen",
-          "tiere",
-          "vertrieben",
-          "werden"
-        ]
+        "highlighted_keywords": ["nicht gestört"]
       },
       {
         "letter": "b",
@@ -4681,7 +4281,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 219,
@@ -4691,10 +4292,7 @@
       {
         "letter": "a",
         "text": "300mbis 500 m.",
-        "highlighted_keywords": [
-          "300mbis",
-          "500"
-        ]
+        "highlighted_keywords": ["300mbis 500 m"]
       },
       {
         "letter": "b",
@@ -4710,7 +4308,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 220,
@@ -4720,9 +4319,7 @@
       {
         "letter": "a",
         "text": "Lichterscheinung kürzer als Verdunkelung, Blink mindestens 2slang.",
-        "highlighted_keywords": [
-          "2slang"
-        ]
+        "highlighted_keywords": ["kürzer", "mindestens"]
       },
       {
         "letter": "b",
@@ -4738,7 +4335,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "leuchtfeuer"
   },
   {
     "id": 221,
@@ -4748,7 +4346,7 @@
       {
         "letter": "a",
         "text": "Lichterscheinung kürzer als Verdunkelung, Blitz weniger als 2 s lang.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["kürzer", "weniger"]
       },
       {
         "letter": "b",
@@ -4764,7 +4362,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "leuchtfeuer"
   },
   {
     "id": 222,
@@ -4774,7 +4373,7 @@
       {
         "letter": "a",
         "text": "50 bis 60 aufeinanderfolgende Lichterscheinungen pro Minute.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["50 bis 60"]
       },
       {
         "letter": "b",
@@ -4790,7 +4389,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "leuchtfeuer"
   },
   {
     "id": 223,
@@ -4800,12 +4400,7 @@
       {
         "letter": "a",
         "text": "Lichterscheinung und Verdunkelung von gleicher Länge.",
-        "highlighted_keywords": [
-          "gleicher",
-          "länge",
-          "und",
-          "von"
-        ]
+        "highlighted_keywords": ["gleicher Länge"]
       },
       {
         "letter": "b",
@@ -4821,7 +4416,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "leuchtfeuer"
   },
   {
     "id": 224,
@@ -4831,7 +4427,7 @@
       {
         "letter": "a",
         "text": "Zeitraum vom Einsetzen der Taktkennung bis zum Einsetzen der nächsten gleichen Taktkennung.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["vom Einsetzen der Taktkennung bis zum Einsetzen"]
       },
       {
         "letter": "b",
@@ -4847,7 +4443,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "leuchtfeuer"
   },
   {
     "id": 225,
@@ -4857,7 +4454,7 @@
       {
         "letter": "a",
         "text": "Befahrensregelungen beachten.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Befahrensregelungen beachten."]
       },
       {
         "letter": "b",
@@ -4873,7 +4470,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 226,
@@ -4883,14 +4481,7 @@
       {
         "letter": "a",
         "text": "Befahrensverbote, Befahrensbeschränkungen, Geschwindigkeitsbeschränkungen, besondere Regelungen für das Wasserskilaufen, das Fahren mit Wassermotorrädern und das Segelsurfen.",
-        "highlighted_keywords": [
-          "fahren",
-          "mit",
-          "segelsurfen",
-          "und",
-          "wassermotorrädern",
-          "wasserskilaufen"
-        ]
+        "highlighted_keywords": ["Wasserskilaufen", "Segelsurfen"]
       },
       {
         "letter": "b",
@@ -4906,7 +4497,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 227,
@@ -4916,9 +4508,7 @@
       {
         "letter": "a",
         "text": "Bestimmte Wassersportgeräte.",
-        "highlighted_keywords": [
-          "wassersportgeräte"
-        ]
+        "highlighted_keywords": ["Wassersportgeräte"]
       },
       {
         "letter": "b",
@@ -4934,7 +4524,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 228,
@@ -4944,11 +4535,7 @@
       {
         "letter": "a",
         "text": "Ausgewiesene Wasserflächen für den gewerblichen Verkehr.",
-        "highlighted_keywords": [
-          "den",
-          "gewerblichen",
-          "verkehr"
-        ]
+        "highlighted_keywords": ["gewerblichen Verkehr"]
       },
       {
         "letter": "b",
@@ -4964,7 +4551,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 229,
@@ -4974,7 +4562,7 @@
       {
         "letter": "a",
         "text": "12 Knoten über Grund.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["12 Knoten über Grund"]
       },
       {
         "letter": "b",
@@ -4990,7 +4578,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 230,
@@ -5000,17 +4589,7 @@
       {
         "letter": "a",
         "text": "Sämtliche Abfälle einschließlich Öle und Betriebsstoffe an Bord in geeigneten Behältern sammeln und an Land vorschriftsmäßig entsorgen.",
-        "highlighted_keywords": [
-          "behältern",
-          "betriebsstoffe",
-          "bord",
-          "einschließlich",
-          "geeigneten",
-          "land",
-          "sammeln",
-          "sämtliche",
-          "vorschriftsmäßig"
-        ]
+        "highlighted_keywords": ["Sämtliche Abfälle", "an Land"]
       },
       {
         "letter": "b",
@@ -5026,7 +4605,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 231,
@@ -5036,7 +4616,7 @@
       {
         "letter": "a",
         "text": "Seekarten, Leuchtfeuerverzeichnis, Seehandbücher, Gezeitentafeln oder -kalender, Funkdienst für die Klein- und Sportschifffahrt, Nachrichten für Seefahrer (NfS), Bekanntmachungen für Seefahrer (BfS).",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Seekarten, Leuchtfeuerverzeichnis", "Bekanntmachungen für Seefahrer"]
       },
       {
         "letter": "b",
@@ -5052,7 +4632,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "navigation"
   },
   {
     "id": 232,
@@ -5062,11 +4643,7 @@
       {
         "letter": "a",
         "text": "Sie enthalten alle Veränderungen hinsichtlich Betonnung, Befeuerung, Wracks, Untiefen sowie andere die Schifffahrt betreffende Maßnahmen und Ereignisse.",
-        "highlighted_keywords": [
-          "ereignisse",
-          "maßnahmen",
-          "und"
-        ]
+        "highlighted_keywords": ["Maßnahmen und Ereignisse"]
       },
       {
         "letter": "b",
@@ -5082,7 +4659,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "navigation"
   },
   {
     "id": 233,
@@ -5092,13 +4670,7 @@
       {
         "letter": "a",
         "text": "Steile und aufbäumende Seen (Brecher).",
-        "highlighted_keywords": [
-          "aufbäumende",
-          "brecher",
-          "seen",
-          "steile",
-          "und"
-        ]
+        "highlighted_keywords": ["Brecher"]
       },
       {
         "letter": "b",
@@ -5114,7 +4686,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 234,
@@ -5124,10 +4697,7 @@
       {
         "letter": "a",
         "text": "In den See- und Hafenhandbüchern.",
-        "highlighted_keywords": [
-          "hafenhandbüchern",
-          "see"
-        ]
+        "highlighted_keywords": ["See- und Hafenhandbüchern"]
       },
       {
         "letter": "b",
@@ -5143,7 +4713,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "navigation"
   },
   {
     "id": 235,
@@ -5153,13 +4724,7 @@
       {
         "letter": "a",
         "text": "Dass die Karte auf den neuesten Stand berichtigt ist.",
-        "highlighted_keywords": [
-          "berichtigt",
-          "den",
-          "karte",
-          "neuesten",
-          "stand"
-        ]
+        "highlighted_keywords": ["neuesten Stand"]
       },
       {
         "letter": "b",
@@ -5175,7 +4740,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "navigation"
   },
   {
     "id": 236,
@@ -5185,7 +4751,7 @@
       {
         "letter": "a",
         "text": "In Meter und Dezimeter.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Meter und Dezimeter"]
       },
       {
         "letter": "b",
@@ -5201,7 +4767,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "navigation"
   },
   {
     "id": 237,
@@ -5211,11 +4778,7 @@
       {
         "letter": "a",
         "text": "In der INT1/Karte 1.",
-        "highlighted_keywords": [
-          "der",
-          "int1",
-          "karte"
-        ]
+        "highlighted_keywords": ["INT1"]
       },
       {
         "letter": "b",
@@ -5231,7 +4794,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "navigation"
   },
   {
     "id": 238,
@@ -5241,9 +4805,7 @@
       {
         "letter": "a",
         "text": "Leuchtfeuerverzeichnis, Seehandbuch, Seekarten.",
-        "highlighted_keywords": [
-          "seekarten"
-        ]
+        "highlighted_keywords": ["Seekarten"]
       },
       {
         "letter": "b",
@@ -5259,7 +4821,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "navigation"
   },
   {
     "id": 239,
@@ -5269,10 +4832,7 @@
       {
         "letter": "a",
         "text": "Am rechten oder linken Kartenrand in Höhe des Standortes.",
-        "highlighted_keywords": [
-          "linken",
-          "rechten"
-        ]
+        "highlighted_keywords": ["rechten oder linken"]
       },
       {
         "letter": "b",
@@ -5288,7 +4848,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "navigation"
   },
   {
     "id": 240,
@@ -5298,12 +4859,7 @@
       {
         "letter": "a",
         "text": "Die Länge einer Bogenminute auf einem größten Kreis der Erdkugel, 1.852 m.",
-        "highlighted_keywords": [
-          "852",
-          "erdkugel",
-          "größten",
-          "kreis"
-        ]
+        "highlighted_keywords": ["größten Kreis", "1.852"]
       },
       {
         "letter": "b",
@@ -5319,7 +4875,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "navigation"
   },
   {
     "id": 241,
@@ -5329,7 +4886,7 @@
       {
         "letter": "a",
         "text": "Das sind die in einer Stunde zurückgelegten Seemeilen.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["in einer Stunde", "Seemeilen"]
       },
       {
         "letter": "b",
@@ -5345,7 +4902,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "navigation"
   },
   {
     "id": 242,
@@ -5355,13 +4913,7 @@
       {
         "letter": "a",
         "text": "Aus der für das betreffende Schiff aufgestellten Deviationstabelle.",
-        "highlighted_keywords": [
-          "aufgestellten",
-          "betreffende",
-          "das",
-          "deviationstabelle",
-          "schiff"
-        ]
+        "highlighted_keywords": ["Deviationstabelle"]
       },
       {
         "letter": "b",
@@ -5377,7 +4929,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "navigation"
   },
   {
     "id": 243,
@@ -5387,11 +4940,7 @@
       {
         "letter": "a",
         "text": "Das Feststellen der Richtung eines bekannten feststehenden Objektes durch Winkelmessung.",
-        "highlighted_keywords": [
-          "eines",
-          "objektes",
-          "richtung"
-        ]
+        "highlighted_keywords": ["Richtung eines bekannten"]
       },
       {
         "letter": "b",
@@ -5407,7 +4956,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "navigation"
   },
   {
     "id": 244,
@@ -5417,12 +4967,7 @@
       {
         "letter": "a",
         "text": "Durch die Peilung eines bekannten feststehenden Objektes und Eintragung der rechtweisenden Peilung in die Seekarte.",
-        "highlighted_keywords": [
-          "bekannten",
-          "feststehenden",
-          "objektes",
-          "und"
-        ]
+        "highlighted_keywords": ["Peilung eines bekannten", "rechtweisenden Peilung"]
       },
       {
         "letter": "b",
@@ -5438,7 +4983,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "navigation"
   },
   {
     "id": 245,
@@ -5448,10 +4994,7 @@
       {
         "letter": "a",
         "text": "Die Versetzung des Schiffes über Grund in Richtung und Distanz.",
-        "highlighted_keywords": [
-          "grund",
-          "über"
-        ]
+        "highlighted_keywords": ["über Grund"]
       },
       {
         "letter": "b",
@@ -5467,7 +5010,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "navigation"
   },
   {
     "id": 246,
@@ -5477,10 +5021,7 @@
       {
         "letter": "a",
         "text": "Die Versetzung des Schiffes über Grund in Richtung und Distanz.",
-        "highlighted_keywords": [
-          "grund",
-          "über"
-        ]
+        "highlighted_keywords": ["über Grund"]
       },
       {
         "letter": "b",
@@ -5496,7 +5037,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "navigation"
   },
   {
     "id": 247,
@@ -5506,13 +5048,7 @@
       {
         "letter": "a",
         "text": "Schiffsort, der unter Berücksichtigung der gesteuerten Kurse und zurückgelegten Distanzen und aller vorhersehbaren Einflüsse rechnerisch und zeichnerisch ermittelt wird.",
-        "highlighted_keywords": [
-          "aller",
-          "einflüsse",
-          "rechnerisch",
-          "vorhersehbaren",
-          "zeichnerisch"
-        ]
+        "highlighted_keywords": ["aller vorhersehbaren Einflüsse"]
       },
       {
         "letter": "b",
@@ -5528,7 +5064,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "navigation"
   },
   {
     "id": 248,
@@ -5538,7 +5075,7 @@
       {
         "letter": "a",
         "text": "Der Steuerstrich muss parallel zur Kiellinie verlaufen. Der Kompass muss gut ablesbar sein und darf nicht in der Nähe von Eisenteilen aufgestellt werden.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Steuerstrich", "gut ablesbar sein"]
       },
       {
         "letter": "b",
@@ -5554,7 +5091,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "navigation"
   },
   {
     "id": 249,
@@ -5564,12 +5102,7 @@
       {
         "letter": "a",
         "text": "Das Fallen des Wassers vom Hochwasser zum folgenden Niedrigwasser.",
-        "highlighted_keywords": [
-          "das",
-          "des",
-          "fallen",
-          "wassers"
-        ]
+        "highlighted_keywords": ["Fallen des Wassers"]
       },
       {
         "letter": "b",
@@ -5585,7 +5118,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 250,
@@ -5595,12 +5129,7 @@
       {
         "letter": "a",
         "text": "Das Steigen des Wassers vom Niedrigwasser zum folgenden Hochwasser.",
-        "highlighted_keywords": [
-          "das",
-          "des",
-          "steigen",
-          "wassers"
-        ]
+        "highlighted_keywords": ["Steigen des Wassers"]
       },
       {
         "letter": "b",
@@ -5616,7 +5145,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 251,
@@ -5626,7 +5156,7 @@
       {
         "letter": "a",
         "text": "Der Zeitraum zwischen einem Niedrigwasser und dem nächstfolgenden Niedrigwasser.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Niedrigwasser und dem nächstfolgenden Niedrigwasser"]
       },
       {
         "letter": "b",
@@ -5642,7 +5172,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 252,
@@ -5652,7 +5183,7 @@
       {
         "letter": "a",
         "text": "Eintritt des niedrigsten Wasserstands beim Übergang vom Fallen zum Steigen.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["niedrigsten Wasserstands beim Übergang"]
       },
       {
         "letter": "b",
@@ -5668,7 +5199,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 253,
@@ -5678,7 +5210,7 @@
       {
         "letter": "a",
         "text": "Eintritt des höchsten Wasserstands beim Übergang vom Steigen zum Fallen.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["höchsten Wasserstands beim Übergang"]
       },
       {
         "letter": "b",
@@ -5694,7 +5226,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 254,
@@ -5704,11 +5237,7 @@
       {
         "letter": "a",
         "text": "Unterschied zwischen den Höhen des Hoch- und des Niedrigwassers.",
-        "highlighted_keywords": [
-          "des",
-          "hoch",
-          "niedrigwassers"
-        ]
+        "highlighted_keywords": ["Hoch- und des Niedrigwassers"]
       },
       {
         "letter": "b",
@@ -5724,7 +5253,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 255,
@@ -5734,13 +5264,7 @@
       {
         "letter": "a",
         "text": "In den Gezeitentafeln oder dem Gezeitenkalender des Bundesamtes für Seeschifffahrt und Hydrographie.",
-        "highlighted_keywords": [
-          "dem",
-          "den",
-          "gezeitenkalender",
-          "gezeitentafeln",
-          "oder"
-        ]
+        "highlighted_keywords": ["Gezeitentafeln", "Gezeitenkalender"]
       },
       {
         "letter": "b",
@@ -5756,7 +5280,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 256,
@@ -5766,9 +5291,7 @@
       {
         "letter": "a",
         "text": "Mindestens zwei- oder dreifache Wellenlänge.",
-        "highlighted_keywords": [
-          "wellenlänge"
-        ]
+        "highlighted_keywords": ["Wellenlänge"]
       },
       {
         "letter": "b",
@@ -5784,7 +5307,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 257,
@@ -5794,7 +5318,7 @@
       {
         "letter": "a",
         "text": "Die Schleppleine ist den Seegangsverhältnissen anzupassen. Die Schleppgeschwindigkeit darf nicht größer sein als die Geschwindigkeit, die der Anhang frei fahrend bei Verdrängerfahrt erreichen kann. Ein ruckartiges Steifkommen der Schleppleine ist zu vermeiden.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["der Anhang", "Verdrängerfahrt"]
       },
       {
         "letter": "b",
@@ -5810,7 +5334,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 258,
@@ -5820,9 +5345,7 @@
       {
         "letter": "a",
         "text": "Mit dem Treibanker oder anderen geeigneten schwimmfähigen Gegenständen.",
-        "highlighted_keywords": [
-          "dem"
-        ]
+        "highlighted_keywords": ["Mit dem Treibanker"]
       },
       {
         "letter": "b",
@@ -5838,7 +5361,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 259,
@@ -5848,11 +5372,7 @@
       {
         "letter": "a",
         "text": "Um Schäden durch Seeschlag zu vermeiden.",
-        "highlighted_keywords": [
-          "durch",
-          "schäden",
-          "seeschlag"
-        ]
+        "highlighted_keywords": ["Seeschlag"]
       },
       {
         "letter": "b",
@@ -5868,7 +5388,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 260,
@@ -5883,7 +5404,7 @@
       {
         "letter": "a",
         "text": "Wind aus Richtung Nordwest; Stärke:Bft. 3; wolkenlos.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Wind aus Richtung"]
       },
       {
         "letter": "b",
@@ -5899,7 +5420,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 261,
@@ -5909,9 +5431,7 @@
       {
         "letter": "a",
         "text": "Windstärken von 0 bis 12 und die Auswirkungen auf die See.",
-        "highlighted_keywords": [
-          "see"
-        ]
+        "highlighted_keywords": ["auf die See"]
       },
       {
         "letter": "b",
@@ -5927,7 +5447,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 262,
@@ -5937,7 +5458,7 @@
       {
         "letter": "a",
         "text": "Durch Isobaren und in Hektopascal.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Isobaren und in Hektopascal"]
       },
       {
         "letter": "b",
@@ -5953,7 +5474,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 263,
@@ -5963,10 +5485,7 @@
       {
         "letter": "a",
         "text": "Mit Starkwind oder Sturm.",
-        "highlighted_keywords": [
-          "starkwind",
-          "sturm"
-        ]
+        "highlighted_keywords": ["Starkwind oder Sturm"]
       },
       {
         "letter": "b",
@@ -5982,7 +5501,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 264,
@@ -5992,10 +5512,7 @@
       {
         "letter": "a",
         "text": "Orte gleichen Luftdrucks.",
-        "highlighted_keywords": [
-          "gleichen",
-          "luftdrucks"
-        ]
+        "highlighted_keywords": ["Luftdrucks"]
       },
       {
         "letter": "b",
@@ -6011,7 +5528,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 265,
@@ -6026,9 +5544,7 @@
       {
         "letter": "a",
         "text": "Abbildung eines Hochdruckgebietes auf der Nordhalbkugel, Isobaren mit Angabe des Luftdrucks inhPa.",
-        "highlighted_keywords": [
-          "inhpa"
-        ]
+        "highlighted_keywords": ["Nordhalbkugel", "inhPa"]
       },
       {
         "letter": "b",
@@ -6044,7 +5560,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 266,
@@ -6059,9 +5576,7 @@
       {
         "letter": "a",
         "text": "Abbildung eines Tiefdruckgebietes auf der Nordhalbkugel mit Warm- und Kaltfront, Isobaren mit Angabe des Luftdrucks in hPa, warme und kalte Luftströmung.",
-        "highlighted_keywords": [
-          "warm"
-        ]
+        "highlighted_keywords": ["Nordhalbkugel mit Warm- und Kaltfront"]
       },
       {
         "letter": "b",
@@ -6077,7 +5592,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 267,
@@ -6087,7 +5603,7 @@
       {
         "letter": "a",
         "text": "Windstärke 6 und 7 der Beaufortskala.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["6 und 7"]
       },
       {
         "letter": "b",
@@ -6103,7 +5619,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 268,
@@ -6113,7 +5630,7 @@
       {
         "letter": "a",
         "text": "Windstärke 8 und mehr der Beaufortskala.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["8 und mehr"]
       },
       {
         "letter": "b",
@@ -6129,7 +5646,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 269,
@@ -6139,7 +5657,7 @@
       {
         "letter": "a",
         "text": "Windstärke 5 der Beaufortskala.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Windstärke 5"]
       },
       {
         "letter": "b",
@@ -6155,7 +5673,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 270,
@@ -6165,7 +5684,7 @@
       {
         "letter": "a",
         "text": "Windstärken 10, 11 und 12 der Beaufortskala.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["10, 11 und 12"]
       },
       {
         "letter": "b",
@@ -6181,7 +5700,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "umwelt"
   },
   {
     "id": 271,
@@ -6191,12 +5711,7 @@
       {
         "letter": "a",
         "text": "Das Fahrwasser verlassen und wenn möglich, Flachwassergebiet aufsuchen und ankern. Wenn dies nicht möglich ist, im Fahrwasser äußerst rechts halten.",
-        "highlighted_keywords": [
-          "aufsuchen",
-          "das",
-          "flachwassergebiet",
-          "verlassen"
-        ]
+        "highlighted_keywords": ["Flachwassergebiet", "äußerst rechts"]
       },
       {
         "letter": "b",
@@ -6212,7 +5727,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 272,
@@ -6222,9 +5738,7 @@
       {
         "letter": "a",
         "text": "Der Kollisionsverhütung.",
-        "highlighted_keywords": [
-          "kollisionsverhütung"
-        ]
+        "highlighted_keywords": ["Kollisionsverhütung"]
       },
       {
         "letter": "b",
@@ -6240,7 +5754,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 273,
@@ -6250,7 +5765,7 @@
       {
         "letter": "a",
         "text": "Schiffsdaten (statisch und dynamisch), reisebezogene Daten.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["statisch und dynamisch", "reisebezogene"]
       },
       {
         "letter": "b",
@@ -6266,7 +5781,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 274,
@@ -6276,9 +5792,7 @@
       {
         "letter": "a",
         "text": "Insbesondere alle Navigationsanlagen sorgfältig gebrauchen, die Sichtbarkeit des eigenen Fahrzeugs erhöhen (z. B. Radarreflektor, AIS) und in einem Revier mit Landradarberatung die Radarberatung über UKW-Sprechfunk mithören.",
-        "highlighted_keywords": [
-          "mithören"
-        ]
+        "highlighted_keywords": ["Navigationsanlagen sorgfältig", "mithören"]
       },
       {
         "letter": "b",
@@ -6294,7 +5808,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 275,
@@ -6304,14 +5819,7 @@
       {
         "letter": "a",
         "text": "Verschlusszustand herbeiführen, lose Gegenstände festzurren, Rettungsweste anlegen und andere Rettungsmittel bereithalten; wenn erforderlich und möglich Schutzhafen anlaufen.",
-        "highlighted_keywords": [
-          "anlaufen",
-          "anlegen",
-          "erforderlich",
-          "möglich",
-          "schutzhafen",
-          "wenn"
-        ]
+        "highlighted_keywords": ["Rettungsweste anlegen", "Schutzhafen"]
       },
       {
         "letter": "b",
@@ -6327,7 +5835,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 276,
@@ -6337,7 +5846,7 @@
       {
         "letter": "a",
         "text": "Leinenverbindung, Rettungsschlaufe, Bergenetz, Talje, Badeleiter, Großbaum.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Rettungsschlaufe, Bergenetz, Talje, Badeleiter, Großbaum"]
       },
       {
         "letter": "b",
@@ -6353,7 +5862,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 277,
@@ -6363,7 +5873,7 @@
       {
         "letter": "a",
         "text": "Möglichst am Fahrzeug bleiben und die Besatzung zusammenhalten; unnötigen Kräfteverschleiß vermeiden und Aufmerksamkeit zur Hilfeleistung erregen.",
-        "highlighted_keywords": []
+        "highlighted_keywords": ["Besatzung zusammenhalten; unnötigen", "Aufmerksamkeit zur Hilfeleistung"]
       },
       {
         "letter": "b",
@@ -6379,7 +5889,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 278,
@@ -6389,12 +5900,7 @@
       {
         "letter": "a",
         "text": "Sicherheitsleinen bzw. -gurte spannen, Sicherheitsgurt anlegen und an den dafür vorgesehenen Stellen einpicken.",
-        "highlighted_keywords": [
-          "dafür",
-          "den",
-          "stellen",
-          "vorgesehenen"
-        ]
+        "highlighted_keywords": ["spannen, Sicherheitsgurt anlegen", "vorgesehenen Stellen"]
       },
       {
         "letter": "b",
@@ -6410,7 +5916,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 279,
@@ -6420,9 +5927,7 @@
       {
         "letter": "a",
         "text": "Leuchtrakete mit rotem Leuchtstern oder rot brennende Handfackel, anhaltendes Ertönen eines Nebelsignalgerätes, dreimaliges Gebenper Licht oder Ton, dreimal das Wort MAYDAY über Sprechfunk, seitliches Heben und Senken der Arme, FlaggensignalNC,EPIRB,DSC, Radartransponder.",
-        "highlighted_keywords": [
-          "flaggensignalnc"
-        ]
+        "highlighted_keywords": ["rotem Leuchtstern", "MAYDAY"]
       },
       {
         "letter": "b",
@@ -6438,7 +5943,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 280,
@@ -6448,9 +5954,7 @@
       {
         "letter": "a",
         "text": "Fahrzeug in Seenot.",
-        "highlighted_keywords": [
-          "seenot"
-        ]
+        "highlighted_keywords": ["Seenot"]
       },
       {
         "letter": "b",
@@ -6466,7 +5970,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 281,
@@ -6476,9 +5981,7 @@
       {
         "letter": "a",
         "text": "Fahrzeug in Seenot.",
-        "highlighted_keywords": [
-          "seenot"
-        ]
+        "highlighted_keywords": ["Seenot"]
       },
       {
         "letter": "b",
@@ -6494,7 +5997,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 282,
@@ -6509,9 +6013,7 @@
       {
         "letter": "a",
         "text": "Seenotsignal.",
-        "highlighted_keywords": [
-          "seenotsignal"
-        ]
+        "highlighted_keywords": ["Seenotsignal"]
       },
       {
         "letter": "b",
@@ -6527,7 +6029,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 283,
@@ -6537,9 +6040,7 @@
       {
         "letter": "a",
         "text": "Seenotfall.",
-        "highlighted_keywords": [
-          "seenotfall"
-        ]
+        "highlighted_keywords": ["Seenotfall"]
       },
       {
         "letter": "b",
@@ -6555,7 +6056,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 284,
@@ -6570,9 +6072,7 @@
       {
         "letter": "a",
         "text": "Fahrzeug in Seenot.",
-        "highlighted_keywords": [
-          "seenot"
-        ]
+        "highlighted_keywords": ["Seenot"]
       },
       {
         "letter": "b",
@@ -6588,7 +6088,8 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   },
   {
     "id": 285,
@@ -6603,9 +6104,7 @@
       {
         "letter": "a",
         "text": "Fahrzeug in Seenot.",
-        "highlighted_keywords": [
-          "seenot"
-        ]
+        "highlighted_keywords": ["Seenot"]
       },
       {
         "letter": "b",
@@ -6621,6 +6120,7 @@
       }
     ],
     "correct_answer": "a",
-    "category": "Basisfragen"
+    "category": "Basisfragen",
+    "subcategory": "sicherheit"
   }
 ]

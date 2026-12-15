@@ -9,6 +9,7 @@ from pathlib import Path
 import random
 import uuid
 import os
+from datetime import datetime
 
 app = Flask(__name__)
 app.secret_key = 'quiz_app_secret_key_change_in_production'
@@ -18,6 +19,25 @@ QUESTIONS_DIR = Path(__file__).parent
 QUESTION_FILES = {
     'basisfragen': QUESTIONS_DIR / 'basisfragen.json',
     'speziell': QUESTIONS_DIR / 'Spezifische Fragen See.json',
+}
+
+# Unterkategorien (Feld "subcategory" in den Fragen-JSONs), in Anzeigereihenfolge
+SUBCATEGORIES = {
+    'recht': 'Recht & Definitionen',
+    'zeichen': 'Schifffahrtszeichen & Schallsignale',
+    'umwelt': 'Wetter - Natur - Umweltschutz',
+    'motor': 'Seemannschaft & Motorkunde',
+    'sicherheit': 'Sicherheit & Notfall',
+    'regeln': 'Fahr- und Ausweichregeln',
+    'lichter': 'Lichterführung & Signalkörper',
+    'betonnung': 'Betonnung',
+    'leuchtfeuer': 'Leuchtfeuer',
+    'navigation': 'Navigation',
+}
+
+CATEGORY_NAMES = {
+    'basisfragen': 'Basisfragen',
+    'speziell': 'Spezifische Fragen See',
 }
 
 # Pfad für die persistente Statistik-Datenbank
@@ -90,6 +110,14 @@ for cat_questions in QUESTIONS.values():
     for q in cat_questions:
         if 'id' in q:
             QUESTIONS_BY_ID[str(q['id'])] = q
+
+# Fragen je Unterkategorie
+QUESTIONS_BY_SUBCATEGORY = {key: [] for key in SUBCATEGORIES}
+for cat_questions in QUESTIONS.values():
+    for q in cat_questions:
+        sub = q.get('subcategory')
+        if sub in QUESTIONS_BY_SUBCATEGORY:
+            QUESTIONS_BY_SUBCATEGORY[sub].append(q)
 
 def get_struggling_ids():
     """Hilfsfunktion: Holt alle IDs der echten Wackelkandidaten als Strings"""
@@ -167,7 +195,10 @@ def start_quiz():
             
     elif category and category in QUESTIONS:
         chosen_questions = QUESTIONS[category].copy()
-        display_category_name = category
+        display_category_name = CATEGORY_NAMES.get(category, category)
+    elif category and category in SUBCATEGORIES:
+        chosen_questions = QUESTIONS_BY_SUBCATEGORY[category].copy()
+        display_category_name = SUBCATEGORIES[category]
     else:
         chosen_questions = []
         for cat_questions in QUESTIONS.values():
@@ -304,8 +335,8 @@ def results():
 
 @app.route('/quiz')
 def quiz():
-    if 'questions' not in session:
-        return redirect('/')
+    # Das Quiz wird von quiz.html selbst über /api/start-quiz gestartet,
+    # daher ist hier keine bestehende Sitzung nötig.
     return render_template('quiz.html')
 
 @app.route('/questions')
@@ -327,13 +358,15 @@ def get_all_questions():
     """Gebe alle Fragen mit Antworten und korrekter Markierung zurück"""
     result = []
     
-    for cat_questions in QUESTIONS.values():
+    for category, cat_questions in QUESTIONS.items():
         for q in cat_questions:
             original_correct = q.get('correct_answer') or q.get('correct') or 'a'
             correct_idx = ord(str(original_correct).lower()) - ord('a')
-            
+
             question_data = {
                 'id': q['id'],
+                'category': category,
+                'subcategory': q.get('subcategory'),
                 'question': clean_question_text(q['question']),
                 'images': q.get('images', []),
                 'answers': q['answers'],
@@ -343,8 +376,8 @@ def get_all_questions():
             result.append(question_data)
     
     return jsonify(result)
-    
-    return jsonify(result)
+
+@app.route('/api/struggling-questions')
 def get_struggling_questions():
     s_ids = get_struggling_ids()
     result = []
@@ -398,24 +431,204 @@ def get_stats():
             'learning': learning
         }
 
-    categories = list(QUESTIONS.keys())
+    # Reihenfolge der Schlüssel = Anzeigereihenfolge im Frontend.
+    # 'group' sagt dem Frontend, in welchem Abschnitt die Karte erscheint.
     stats_data = {}
-    
-    all_questions = []
-    for category in categories:
-        cat_q = QUESTIONS[category]
-        all_questions.extend(cat_q)
-        stats_data[category] = {
-            'name': 'Spezifische Fragen See' if category == 'speziell' else category.capitalize(),
-            'metrics': calc_category_stats(cat_q)
-        }
-        
+
+    all_questions = [q for cat_q in QUESTIONS.values() for q in cat_q]
     stats_data['all'] = {
         'name': 'Alle Fragen',
+        'group': 'all',
         'metrics': calc_category_stats(all_questions)
     }
-    
-    return jsonify(stats_data)
+
+    for category, cat_q in QUESTIONS.items():
+        stats_data[category] = {
+            'name': CATEGORY_NAMES.get(category, category.capitalize()),
+            'group': 'main',
+            'metrics': calc_category_stats(cat_q)
+        }
+
+    for sub_key, sub_name in SUBCATEGORIES.items():
+        stats_data[sub_key] = {
+            'name': sub_name,
+            'group': 'sub',
+            'metrics': calc_category_stats(QUESTIONS_BY_SUBCATEGORY[sub_key])
+        }
+
+    # Flask sortiert JSON-Schlüssel standardmäßig alphabetisch; die Reihenfolge
+    # wird deshalb zusätzlich als Liste mitgeschickt.
+    return jsonify({'order': list(stats_data.keys()), 'categories': stats_data})
+
+# ---------------------------------------------------------------------------
+# Prüfungsmodus: 15 feste Fragebögen (7 Basisfragen + 23 spezifische Fragen See)
+# ---------------------------------------------------------------------------
+EXAM_FILE = QUESTIONS_DIR / 'pruefungsboegen.json'
+EXAM_RESULTS_FILE = QUESTIONS_DIR / 'exam_results.json'
+
+with open(EXAM_FILE, 'r', encoding='utf-8') as f:
+    EXAM_CONFIG = json.load(f)
+EXAM_SHEETS = EXAM_CONFIG['boegen']
+
+
+def is_basis_question(question_id):
+    return int(question_id) <= 72
+
+
+def load_exam_results():
+    if EXAM_RESULTS_FILE.exists():
+        try:
+            with open(EXAM_RESULTS_FILE, 'r', encoding='utf-8') as f:
+                return json.load(f)
+        except Exception:
+            return []
+    return []
+
+
+def save_exam_result(result):
+    results = load_exam_results()
+    results.append(result)
+    with open(EXAM_RESULTS_FILE, 'w', encoding='utf-8') as f:
+        json.dump(results, f, ensure_ascii=False, indent=2)
+
+
+@app.route('/pruefung')
+def exam_page():
+    return render_template('exam.html')
+
+
+@app.route('/api/exam/sheets')
+def exam_sheets():
+    """Übersicht der 15 Bögen mit letztem und bestem Ergebnis"""
+    results = load_exam_results()
+    sheets = []
+    for number in range(1, len(EXAM_SHEETS) + 1):
+        attempts = [r for r in results if r['sheet'] == number]
+        sheets.append({
+            'number': number,
+            'attempts': len(attempts),
+            'passed_count': sum(1 for r in attempts if r['passed']),
+            'last': attempts[-1] if attempts else None,
+        })
+    return jsonify({
+        'sheets': sheets,
+        'duration_minutes': EXAM_CONFIG['dauer_minuten'],
+        'pass_basis': EXAM_CONFIG['bestehen']['basis'],
+        'pass_see': EXAM_CONFIG['bestehen']['see'],
+    })
+
+
+@app.route('/api/exam/start', methods=['POST'])
+def exam_start():
+    """Startet einen Fragebogen. Reihenfolge der Fragen ist fest, die Antworten werden gemischt."""
+    data = request.json or {}
+    try:
+        sheet = int(data.get('sheet'))
+    except (TypeError, ValueError):
+        sheet = random.randint(1, len(EXAM_SHEETS))
+    if not 1 <= sheet <= len(EXAM_SHEETS):
+        return jsonify({'error': 'Diesen Fragebogen gibt es nicht.'}), 400
+
+    questions = []
+    correct = {}
+    for qid in EXAM_SHEETS[sheet - 1]:
+        shuffled = shuffle_answers(QUESTIONS_BY_ID[str(qid)])
+        correct[str(qid)] = shuffled['correct_answer']
+        questions.append({
+            'id': qid,
+            'part': 'basis' if is_basis_question(qid) else 'see',
+            'question': clean_question_text(shuffled['question']),
+            'images': shuffled.get('images', []),
+            # ohne highlighted_keywords, damit die Lösung nicht durchscheint
+            'answers': [{'letter': a['letter'], 'text': a['text']} for a in shuffled['answers']],
+        })
+
+    session['exam'] = {'sheet': sheet, 'correct': correct}
+    return jsonify({
+        'sheet': sheet,
+        'questions': questions,
+        'duration_minutes': EXAM_CONFIG['dauer_minuten'],
+    })
+
+
+@app.route('/api/exam/submit', methods=['POST'])
+def exam_submit():
+    """Wertet den Fragebogen aus, aktualisiert die Lernstatistik und speichert das Ergebnis"""
+    exam = session.get('exam')
+    if not exam:
+        return jsonify({'error': 'Keine laufende Prüfung gefunden.'}), 400
+
+    data = request.json or {}
+    given = {str(k): str(v).lower() for k, v in (data.get('answers') or {}).items()}
+
+    details = []
+    basis_correct = see_correct = basis_total = see_total = 0
+    for qid in EXAM_SHEETS[exam['sheet'] - 1]:
+        qid = str(qid)
+        orig = QUESTIONS_BY_ID[qid]
+        correct_idx = ord(str(orig.get('correct_answer') or 'a').lower()) - ord('a')
+        correct_orig = orig['answers'][correct_idx]
+        user_answer = given.get(qid)
+        is_correct = user_answer == exam['correct'][qid]
+
+        if is_basis_question(qid):
+            basis_total += 1
+            basis_correct += is_correct
+        else:
+            see_total += 1
+            see_correct += is_correct
+
+        # Nur beantwortete Fragen fließen in die Lernstatistik ein
+        if user_answer:
+            update_question_stat(qid, is_correct)
+
+        details.append({
+            'id': int(qid),
+            'part': 'basis' if is_basis_question(qid) else 'see',
+            'user_answer': user_answer,
+            'correct_answer': exam['correct'][qid],
+            'is_correct': is_correct,
+            'correct_text': correct_orig['text'],
+            'highlighted_keywords': correct_orig.get('highlighted_keywords', []),
+        })
+
+    passed = (basis_correct >= EXAM_CONFIG['bestehen']['basis']
+              and see_correct >= EXAM_CONFIG['bestehen']['see'])
+    result = {
+        'sheet': exam['sheet'],
+        'date': datetime.now().isoformat(timespec='seconds'),
+        'basis_correct': basis_correct,
+        'basis_total': basis_total,
+        'see_correct': see_correct,
+        'see_total': see_total,
+        'passed': passed,
+        'duration_seconds': data.get('duration_seconds'),
+    }
+    save_exam_result(result)
+    session.pop('exam', None)
+
+    return jsonify({**result, 'details': details,
+                    'pass_basis': EXAM_CONFIG['bestehen']['basis'],
+                    'pass_see': EXAM_CONFIG['bestehen']['see']})
+
+
+@app.route('/api/exam/reset', methods=['POST'])
+def exam_reset():
+    """Löscht die Ergebnisse der Prüfungsbögen (alle oder nur einen Bogen).
+    Der Lernstand pro Frage (user_stats.json) bleibt dabei erhalten."""
+    data = request.json or {}
+    sheet = data.get('sheet')
+    try:
+        if sheet is None:
+            remaining = []
+        else:
+            remaining = [r for r in load_exam_results() if r['sheet'] != int(sheet)]
+        with open(EXAM_RESULTS_FILE, 'w', encoding='utf-8') as f:
+            json.dump(remaining, f, ensure_ascii=False, indent=2)
+        return jsonify({'success': True})
+    except Exception as e:
+        return jsonify({'error': f'Fehler beim Zurücksetzen: {str(e)}'}), 500
+
 
 @app.route('/api/reset-stats', methods=['POST'])
 def reset_stats():

@@ -142,6 +142,21 @@
         .inspect-image-title {
             display: none; /* Verstecke Bild-Captions */
         }
+
+        .stats-section-title {
+            margin: 30px 0 10px;
+            color: var(--text-color);
+        }
+        .stat-learn-link {
+            float: right;
+            font-size: 14px;
+            font-weight: bold;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+        .stat-learn-link:hover {
+            text-decoration: underline;
+        }
     </style>
 </head>
 <body>
@@ -189,21 +204,34 @@
             }
         }
 
+        const SECTION_TITLES = {
+            main: 'Fragenkataloge',
+            sub: 'Themen'
+        };
+
         function renderStats(data) {
             const container = document.getElementById('statsContainer');
             container.innerHTML = '';
+            let lastGroup = null;
 
-            const sortedKeys = ['all', ...Object.keys(data).filter(k => k !== 'all')];
-
-            sortedKeys.forEach(key => {
-                if (!data[key]) return;
-                const cat = data[key];
+            data.order.forEach(key => {
+                const cat = data.categories[key];
                 const m = cat.metrics;
+
+                if (cat.group !== lastGroup && SECTION_TITLES[cat.group]) {
+                    const title = document.createElement('h2');
+                    title.className = 'stats-section-title';
+                    title.textContent = SECTION_TITLES[cat.group];
+                    container.appendChild(title);
+                }
+                lastGroup = cat.group;
 
                 const block = document.createElement('div');
                 block.className = 'category-stat-block';
                 block.innerHTML = `
-                    <h2>${cat.name}</h2>
+                    <h2>${cat.name}
+                        <a href="/quiz?category=${encodeURIComponent(key === 'all' ? '' : key)}" class="stat-learn-link">Lernen →</a>
+                    </h2>
                     <div class="stat-grid">
                         <div class="stat-box box-total">
                             <span class="num">${m.total}</span>
@@ -306,25 +334,9 @@
         }
 
         // Startet das Spezial-Quiz mit Kategorie 'struggling'
-        async function startStrugglingQuiz() {
-            try {
-                const response = await fetch('/api/start-quiz', {
-                    method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json'
-                    },
-                    body: JSON.stringify({ category: 'struggling' })
-                });
-                
-                if (response.ok) {
-                    window.location.href = '/quiz';
-                } else {
-                    alert('Fehler beim Erstellen des Wackelkandidaten-Quizzes.');
-                }
-            } catch (error) {
-                console.error('Fehler:', error);
-                alert('Serverfehler beim Starten.');
-            }
+        // quiz.html liest die Kategorie aus der URL und startet das Quiz selbst
+        function startStrugglingQuiz() {
+            window.location.href = '/quiz?category=struggling';
         }
 
         // Setzt alle Statistiken via API-Call zurück

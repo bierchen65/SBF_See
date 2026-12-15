@@ -338,6 +338,19 @@
                     <button class="filter-btn active" onclick="filterQuestions('all')">Alle</button>
                     <button class="filter-btn" onclick="filterQuestions('basisfragen')">Basisfragen</button>
                     <button class="filter-btn" onclick="filterQuestions('speziell')">Spezifische</button>
+                    <select id="subcategoryFilter" class="filter-btn" onchange="renderQuestions()">
+                        <option value="">Alle Themen</option>
+                        <option value="recht">Recht &amp; Definitionen</option>
+                        <option value="zeichen">Schifffahrtszeichen &amp; Schallsignale</option>
+                        <option value="umwelt">Wetter - Natur - Umweltschutz</option>
+                        <option value="motor">Seemannschaft &amp; Motorkunde</option>
+                        <option value="sicherheit">Sicherheit &amp; Notfall</option>
+                        <option value="regeln">Fahr- und Ausweichregeln</option>
+                        <option value="lichter">Lichterführung &amp; Signalkörper</option>
+                        <option value="betonnung">Betonnung</option>
+                        <option value="leuchtfeuer">Leuchtfeuer</option>
+                        <option value="navigation">Navigation</option>
+                    </select>
                 </div>
             </div>
 
@@ -390,17 +403,44 @@
         
             // Filter nach Kategorie
             if (currentFilter !== 'all') {
-                // Wir filtern hier nach der Position in den original JSON-Kategorien
-                // Da wir das info nicht haben, zeigen wir alle für 'all' und implementieren 
-                // später ein besseres system
+                filteredQuestions = filteredQuestions.filter(q => q.category === currentFilter);
             }
-        
+
+            // Filter nach Thema (Unterkategorie)
+            const subcategory = document.getElementById('subcategoryFilter').value;
+            if (subcategory) {
+                filteredQuestions = filteredQuestions.filter(q => q.subcategory === subcategory);
+            }
+
             // Filter nach Suchtext
             if (searchTerm) {
-                filteredQuestions = filteredQuestions.filter(q => 
+                filteredQuestions = filteredQuestions.filter(q =>
                     q.question.toLowerCase().includes(searchTerm)
                 );
             }
+
+            if (filteredQuestions.length === 0) {
+                container.innerHTML = '<div class="no-results">Keine Fragen gefunden.</div>';
+                return;
+            }
+
+            container.innerHTML = filteredQuestions
+                .map((q, index) => createQuestionHTML(q, index + 1))
+                .join('');
+
+            // Event Listener für Collapse/Expand
+            document.querySelectorAll('.question-item.collapsed').forEach(item => {
+                item.addEventListener('click', function() {
+                    toggleQuestion(this);
+                });
+            });
+
+            // Zeige Anzahl
+            const countDiv = document.createElement('div');
+            countDiv.className = 'results-count';
+            countDiv.textContent = `${filteredQuestions.length} Frage(n) gefunden`;
+            container.appendChild(countDiv);
+        }
 
         function createQuestionHTML(question, number) {
             let imagesHtml = '';
@@ -471,7 +511,7 @@
             currentFilter = category;
 
             // Update Button Styles
-            document.querySelectorAll('.filter-btn').forEach(btn => {
+            document.querySelectorAll('button.filter-btn').forEach(btn => {
                 btn.classList.remove('active');
             });
             event.target.classList.add('active');
