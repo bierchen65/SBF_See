@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anmelden - SBF See Quiz</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .login-card {
+            background: white;
+            border-radius: 16px;
+            padding: 36px 30px;
+            width: 100%;
+            max-width: 380px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+        .login-card img {
+            width: 84px;
+            height: 84px;
+            border-radius: 20px;
+            margin-bottom: 14px;
+        }
+        .login-card h1 {
+            margin: 0 0 6px;
+            font-size: 26px;
+        }
+        .login-card p {
+            color: #666;
+            margin: 0 0 24px;
+        }
+        .login-card input {
+            width: 100%;
+            padding: 14px;
+            font-size: 17px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            box-sizing: border-box;
+            margin-bottom: 14px;
+        }
+        .login-card input:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+        .login-card button {
+            width: 100%;
+            padding: 14px;
+            font-size: 17px;
+            font-weight: bold;
+            color: white;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        .login-card button:disabled {
+            opacity: 0.6;
+            cursor: wait;
+        }
+        .login-message {
+            min-height: 22px;
+            margin-top: 14px;
+            font-weight: bold;
+            color: var(--error-color);
+        }
+        .login-message.info {
+            color: #666;
+            font-weight: normal;
+        }
+    </style>
+</head>
+<body>
+    <form class="login-card" id="loginForm">
+        <img src="icons/icon-192.png" alt="">
+        <h1>SBF See Quiz</h1>
+        <p>Bitte gib das Passwort ein.</p>
+        <input type="password" id="password" autocomplete="current-password" placeholder="Passwort" required autofocus>
+        <button type="submit" id="loginBtn">Anmelden</button>
+        <div class="login-message" id="message"></div>
+    </form>
+
+    <script>
+        const params = new URLSearchParams(location.search);
+        const message = document.getElementById('message');
+
+        function nextPage() {
+            const next = params.get('next') || '';
+            // nur Seiten dieser App zulassen
+            return /^[a-z]+\.html(\?[^\/]*)?$/.test(next) && !next.startsWith('login.html') ? next : 'index.html';
+        }
+
+        if (window.sbfAuth.isLoggedIn()) {
+            location.replace(nextPage());
+        }
+        if (params.get('grund') === 'neu') {
+            message.className = 'login-message info';
+            message.textContent = 'Die App wurde aktualisiert. Bitte melde dich erneut an.';
+        }
+
+        document.getElementById('loginForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const button = document.getElementById('loginBtn');
+            const input = document.getElementById('password');
+            button.disabled = true;
+            button.textContent = 'Prüfe …';
+            message.className = 'login-message';
+            message.textContent = '';
+            try {
+                if (await window.sbfAuth.login(input.value)) {
+                    location.replace(nextPage());
+                    return;
+                }
+                message.textContent = 'Falsches Passwort.';
+                input.select();
+            } catch (err) {
+                message.textContent = 'Anmelden nicht möglich. Bist du online? (' + err.message + ')';
+            }
+            button.disabled = false;
+            button.textContent = 'Anmelden';
+        });
+    </script>
+</body>
+</html>

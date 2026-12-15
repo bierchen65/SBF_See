@@ -16,16 +16,86 @@
     const EXAM_KEY = 'sbf_exam_results';
     const SESSION_KEY = 'sbf_session';
 
+    const KEY_STORE = 'sbf_key';
+    const ENC_FILE = 'data/app.enc.json';
+    const IS_LOGIN_PAGE = /login\.html$/.test(location.pathname);
+
     const realFetch = window.fetch.bind(window);
+
+    // ------------------------------------------------------------ Anmeldung
+    /*
+     * Fragen, Prüfungsbögen und Bilder liegen nur verschlüsselt in data/app.enc.json.
+     * Beim Anmelden wird aus dem Passwort per PBKDF2 der Schlüssel abgeleitet. Gespeichert
+     * wird nur dieser Schlüssel (nicht das Passwort), damit die App offline ohne
+     * erneute Eingabe startet.
+     */
+    const b64ToBytes = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+    const bytesToB64 = b => btoa(String.fromCharCode(...new Uint8Array(b)));
+
+    let encPromise = null;
+    const loadEncrypted = () => encPromise || (encPromise = realFetch(ENC_FILE).then(r => {
+        if (!r.ok) throw new Error('Daten nicht gefunden (' + r.status + ')');
+        return r.json();
+    }));
+
+    async function deriveKey(password, enc) {
+        const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveBits']);
+        const bits = await crypto.subtle.deriveBits(
+            {name: 'PBKDF2', hash: 'SHA-256', salt: b64ToBytes(enc.salt), iterations: enc.iterations},
+            base, 256);
+        return new Uint8Array(bits);
+    }
+
+    async function decrypt(rawKey, enc) {
+        const key = await crypto.subtle.importKey('raw', rawKey, 'AES-GCM', false, ['decrypt']);
+        const plain = await crypto.subtle.decrypt({name: 'AES-GCM', iv: b64ToBytes(enc.iv)}, key, b64ToBytes(enc.data));
+        return JSON.parse(new TextDecoder().decode(plain));
+    }
+
+    function goToLogin(reason) {
+        const next = location.pathname.split('/').pop() + location.search;
+        location.replace('login.html?next=' + encodeURIComponent(next) + (reason ? '&grund=' + reason : ''));
+    }
+
+    window.sbfAuth = {
+        isLoggedIn: () => !!localStorage.getItem(KEY_STORE),
+        /* true bei richtigem Passwort; der Schlüssel wird dann gespeichert */
+        async login(password) {
+            const enc = await loadEncrypted();
+            const rawKey = await deriveKey(password, enc);
+            try {
+                await decrypt(rawKey, enc);
+            } catch (e) {
+                return false;
+            }
+            localStorage.setItem(KEY_STORE, bytesToB64(rawKey));
+            return true;
+        },
+        logout() {
+            localStorage.removeItem(KEY_STORE);
+            sessionStorage.clear();
+            location.replace('login.html');
+        },
+    };
+
+    if (!IS_LOGIN_PAGE && !window.sbfAuth.isLoggedIn()) {
+        goToLogin();
+    }
 
     // ---------------------------------------------------------------- Daten
     let dataPromise = null;
     function loadData() {
         if (!dataPromise) {
-            dataPromise = Promise.all([
-                realFetch('data/questions.json').then(r => r.json()),
-                realFetch('data/pruefungsboegen.json').then(r => r.json()),
-            ]).then(([q, exam]) => {
+            dataPromise = loadEncrypted().then(async enc => {
+                try {
+                    return await decrypt(b64ToBytes(localStorage.getItem(KEY_STORE) || ''), enc);
+                } catch (e) {
+                    // Passwort wurde beim Neubau geändert oder Schlüssel fehlt
+                    localStorage.removeItem(KEY_STORE);
+                    goToLogin('neu');
+                    throw e;
+                }
+            }).then(({questions: q, exam}) => {
                 const byId = {};
                 const bySub = {};
                 Object.keys(q.subcategories).forEach(k => bySub[k] = []);
@@ -385,7 +455,24 @@
     };
 
     // Daten schon beim Laden der Seite anfordern
-    loadData();
+    if (!IS_LOGIN_PAGE && window.sbfAuth.isLoggedIn()) {
+        loadData().catch(() => {});
+    }
+
+    // "Abmelden" auf der Startseite einblenden
+    if (/(\/|index\.html)$/.test(location.pathname)) {
+        document.addEventListener('DOMContentLoaded', () => {
+            const link = document.createElement('a');
+            link.href = '#';
+            link.textContent = '🔒 Abmelden';
+            link.style.cssText = 'display:block;text-align:center;margin:30px auto 20px;color:rgba(255,255,255,.85);font-weight:bold;text-decoration:none;';
+            link.onclick = e => {
+                e.preventDefault();
+                if (confirm('Abmelden? Dein Lernstand bleibt auf diesem Gerät gespeichert.')) window.sbfAuth.logout();
+            };
+            document.body.appendChild(link);
+        });
+    }
 
     // ------------------------------------------------- Service Worker
     if ('serviceWorker' in navigator) {

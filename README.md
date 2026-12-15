@@ -50,15 +50,29 @@ Der Lernstand wird in `user_stats.json` gespeichert, die Prüfungsergebnisse in 
 
 ## Offline-App fürs Handy (PWA)
 
-Die PWA ist dieselbe App ohne Server: `pwa/api.js` beantwortet die API-Aufrufe der Seiten direkt im Browser. Den Lernstand speichert sie im Speicher des Geräts. Ein Service Worker hält alle Seiten, Fragen und Bilder (ca. 1,2 MB) offline vor.
+Die PWA ist dieselbe App ohne Server: `pwa/api.js` beantwortet die API-Aufrufe der Seiten direkt im Browser. Den Lernstand speichert sie im Speicher des Geräts. Ein Service Worker hält alle Seiten, Fragen und Bilder (ca. 1,5 MB) offline vor.
 
 ### Bauen
 
 ```powershell
-uv run --no-project --with flask --with truststore python build_pwa.py
+uv run --no-project --with flask --with truststore --with cryptography python build_pwa.py
 ```
 
-`build_pwa.py` erzeugt den Ordner `docs/` aus den Templates, den Fragen-JSONs, `pruefungsboegen.json` und `static/style.css`. Die Bilder lädt es einmalig von elwis.de nach `docs/images/`.
+`build_pwa.py` fragt nach dem **Passwort für die App** (mindestens 8 Zeichen, zweimal eingeben) und erzeugt den Ordner `docs/` aus den Templates, den Fragen-JSONs, `pruefungsboegen.json` und `static/style.css`. Die Bilder lädt es einmalig von elwis.de in den Cache `.pwa_cache/images/`.
+
+Statt der Eingabe kann das Passwort auch in der Umgebungsvariable `SBF_PWA_PASSWORD` stehen.
+
+### Passwortschutz
+
+Die Handy-App ist durch ein Passwort geschützt:
+
+- Fragen, Prüfungsbögen und Bilder liegen in `docs/` **nur verschlüsselt** vor (`data/app.enc.json`, AES-256-GCM, Schlüssel per PBKDF2-SHA256 mit 600.000 Runden). Ohne Passwort ist die App nicht nutzbar.
+- Beim ersten Öffnen erscheint die Anmeldeseite. Danach merkt sich das Gerät den Schlüssel, nicht das Passwort. Die App startet dann ohne erneute Eingabe, auch offline.
+- Abmelden geht über „🔒 Abmelden“ unten auf der Startseite. Der Lernstand bleibt dabei erhalten.
+- **Passwort ändern:** einfach mit neuem Passwort neu bauen und `docs/` pushen. Alle Geräte müssen sich danach neu anmelden.
+- Das Passwort wird nirgends gespeichert. Wer es vergisst, baut einfach mit einem neuen.
+
+Was der Schutz **nicht** abdeckt: Die Seiten selbst und der Code sind sichtbar. Und bei öffentlichem Repo kann jeder die Fragen-JSONs im Repo ansehen. Ein starkes Passwort ist wichtig, weil die verschlüsselte Datei öffentlich herunterladbar ist und Angreifer Passwörter offline durchprobieren können.
 
 **Nach jeder Änderung an Fragen, Keywords oder Seiten neu bauen** und `docs/` committen. Sonst zeigt die Handy-App den alten Stand.
 
@@ -95,8 +109,10 @@ pwa/                          Quellen nur für die Offline-App
   api.js                        API der Flask-App in JavaScript (Lernstand im Browser)
   sw.js                         Service Worker (Offline-Speicher)
   results.html                  Ergebnisseite ohne Server-Rendering
+  login.html                    Anmeldeseite (Passwortschutz)
+  salt.txt                      Salt für die Schlüsselableitung (nicht geheim, bitte nicht löschen)
   manifest.webmanifest, icons/  App-Name und Icons für den Home-Bildschirm
-docs/                         fertige Offline-App (generiert, nicht von Hand ändern)
+docs/                         fertige Offline-App, verschlüsselt (generiert, nicht von Hand ändern)
 
 praser.py                     liest die Fragen aus den ELWIS-HTML-Seiten ein
 basisfragen.html              ELWIS-Seite der Basisfragen (Eingabe für praser.py)

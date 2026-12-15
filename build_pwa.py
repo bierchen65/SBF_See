@@ -9,15 +9,26 @@ Die Flask-App bleibt unverändert die Quelle: Dieses Skript nimmt
 und erzeugt daraus statische Seiten, die ohne Server laufen. Die API-Aufrufe
 der Seiten (fetch('/api/...')) beantwortet pwa/api.js direkt im Browser.
 
+Fragen, Prüfungsbögen und Bilder werden mit einem Passwort verschlüsselt
+(AES-256-GCM, Schlüssel per PBKDF2-SHA256). Ohne Passwort ist die App nicht nutzbar.
+Das Passwort wird beim Bauen abgefragt oder aus der Umgebungsvariable
+SBF_PWA_PASSWORD gelesen; gespeichert wird es nirgends.
+
 Nach jeder Änderung an Fragen, Keywords oder Templates neu ausführen:
-    python build_pwa.py
+    uv run --no-project --with flask --with truststore --with cryptography python build_pwa.py
 und danach docs/ committen und pushen (GitHub Pages veröffentlicht docs/).
 """
 
+import base64
+import getpass
 import hashlib
 import json
+import mimetypes
+import os
 import re
+import secrets
 import shutil
+import sys
 import urllib.request
 from pathlib import Path
 from urllib.parse import urlparse
@@ -33,7 +44,10 @@ import app  # lädt Fragen, Unterkategorien und Prüfungsbögen genau wie die Fl
 ROOT = Path(__file__).parent
 PWA_SRC = ROOT / 'pwa'
 OUT = ROOT / 'docs'
-IMAGES = OUT / 'images'
+IMAGES = ROOT / '.pwa_cache' / 'images'   # heruntergeladene Bilder (nicht im Repo)
+SALT_FILE = PWA_SRC / 'salt.txt'           # bleibt gleich, damit Anmeldungen nach einem Neubau gültig bleiben
+KDF_ITERATIONS = 600_000
+MIN_PASSWORD_LENGTH = 8
 
 # Template -> Dateiname in der PWA
 PAGES = {
@@ -43,6 +57,7 @@ PAGES = {
     'stats.html': ROOT / 'templates' / 'stats.html',
     'pruefung.html': ROOT / 'templates' / 'exam.html',
     'results.html': PWA_SRC / 'results.html',
+    'login.html': PWA_SRC / 'login.html',
 }
 
 # Flask-Routen -> statische Seiten
@@ -84,8 +99,44 @@ def download(url, target):
     return True
 
 
+# --------------------------------------------------------- Verschlüsselung
+def get_password():
+    password = os.environ.get('SBF_PWA_PASSWORD')
+    if password is None:
+        if not sys.stdin.isatty():
+            sys.exit('Kein Passwort: SBF_PWA_PASSWORD setzen oder das Skript in einem Terminal starten.')
+        password = getpass.getpass('Passwort für die App: ')
+        if getpass.getpass('Passwort wiederholen: ') != password:
+            sys.exit('Die Passwörter stimmen nicht überein.')
+    if len(password) < MIN_PASSWORD_LENGTH:
+        sys.exit(f'Das Passwort muss mindestens {MIN_PASSWORD_LENGTH} Zeichen lang sein.')
+    return password
+
+
+def get_salt():
+    if not SALT_FILE.exists():
+        SALT_FILE.write_text(secrets.token_hex(16) + '\n')
+    return bytes.fromhex(SALT_FILE.read_text().strip())
+
+
+def encrypt(payload: bytes, password: str) -> dict:
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    salt = get_salt()
+    key = hashlib.pbkdf2_hmac('sha256', password.encode('utf-8'), salt, KDF_ITERATIONS, dklen=32)
+    iv = secrets.token_bytes(12)
+    ciphertext = AESGCM(key).encrypt(iv, payload, None)  # enthält am Ende das 16-Byte-Tag (wie WebCrypto)
+    b64 = lambda b: base64.b64encode(b).decode('ascii')
+    return {'v': 1, 'kdf': 'PBKDF2-SHA256', 'iterations': KDF_ITERATIONS,
+            'salt': b64(salt), 'iv': b64(iv), 'data': b64(ciphertext)}
+
+
 # ------------------------------------------------------------------ Daten
-def build_data():
+def data_url(path: Path) -> str:
+    mime = mimetypes.guess_type(path.name)[0] or 'image/gif'
+    return f'data:{mime};base64,' + base64.b64encode(path.read_bytes()).decode('ascii')
+
+
+def build_data(password):
     IMAGES.mkdir(parents=True, exist_ok=True)
     used, downloaded, failed = {}, 0, []
 
@@ -100,22 +151,25 @@ def build_data():
                     name = local_image_name(img['url'], used)
                     try:
                         downloaded += download(img['url'], IMAGES / name)
-                        img['url'] = f'images/{name}'
+                        img['url'] = data_url(IMAGES / name)   # Bild steckt verschlüsselt in den Daten
                     except Exception as e:  # Bild bleibt online verlinkt
                         failed.append((img['url'], str(e)))
             out.append(q)
         categories[category] = out
 
-    data = {
-        'categories': categories,
-        'category_names': app.CATEGORY_NAMES,
-        'subcategories': app.SUBCATEGORIES,
+    payload = {
+        'questions': {
+            'categories': categories,
+            'category_names': app.CATEGORY_NAMES,
+            'subcategories': app.SUBCATEGORIES,
+        },
+        'exam': json.loads(app.EXAM_FILE.read_text(encoding='utf-8')),
     }
+    encrypted = encrypt(json.dumps(payload, ensure_ascii=False).encode('utf-8'), password)
     (OUT / 'data').mkdir(exist_ok=True)
-    (OUT / 'data' / 'questions.json').write_text(json.dumps(data, ensure_ascii=False), encoding='utf-8')
-    shutil.copy(app.EXAM_FILE, OUT / 'data' / 'pruefungsboegen.json')
+    (OUT / 'data' / 'app.enc.json').write_text(json.dumps(encrypted), encoding='utf-8')
 
-    print(f'✓ Daten: {sum(len(v) for v in categories.values())} Fragen, '
+    print(f'✓ Daten verschlüsselt: {sum(len(v) for v in categories.values())} Fragen, '
           f'{len(used)} Bilder ({downloaded} neu heruntergeladen)')
     for url, err in failed:
         print(f'⚠ Bild nicht geladen (bleibt online): {url} – {err}')
@@ -172,18 +226,22 @@ def build_service_worker():
 
 
 def remove_stale_files():
-    """Alte Seiten/Daten entfernen, Bilder behalten (spart erneutes Herunterladen)"""
+    """docs/ leeren. Bilder aus früheren Builds in den Cache übernehmen (spart erneutes Herunterladen)"""
+    old_images = OUT / 'images'
+    if old_images.exists():
+        IMAGES.mkdir(parents=True, exist_ok=True)
+        for f in old_images.iterdir():
+            if not (IMAGES / f.name).exists():
+                shutil.move(str(f), IMAGES / f.name)
     if OUT.exists():
-        for p in OUT.iterdir():
-            if p.name == 'images':
-                continue
-            shutil.rmtree(p) if p.is_dir() else p.unlink()
-    OUT.mkdir(exist_ok=True)
+        shutil.rmtree(OUT)
+    OUT.mkdir()
 
 
 if __name__ == '__main__':
+    password = get_password()
     remove_stale_files()
-    build_data()
+    build_data(password)
     build_pages()
     build_static()
     build_service_worker()
